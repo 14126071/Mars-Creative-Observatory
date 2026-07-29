@@ -1,0 +1,21 @@
+---
+import { ui, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = ui[locale];
+---
+
+<footer class="border-t border-white/5 py-8">
+  <div class="mx-auto max-w-7xl px-6 text-center">
+    <p class="font-mono text-xs tracking-widest text-text-secondary">
+      {t.footer.tagline}
+    </p>
+    <p class="mt-2 font-mono text-[10px] tracking-[0.2em] text-text-secondary/50">
+      {t.footer.copyright}
+    </p>
+  </div>
+</footer>

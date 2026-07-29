@@ -1,0 +1,16 @@
+# Cloudflare Pages headers
+# Cache static assets aggressively
+/images/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# HTML pages - short cache, revalidate
+/*.html
+  Cache-Control: public, max-age=3600, must-revalidate
+
+# Fonts
+*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+
+# CSS/JS hashed assets
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable

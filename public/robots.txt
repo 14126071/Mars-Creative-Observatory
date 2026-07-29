@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mars-creative-observatory.pages.dev/sitemap-index.xml

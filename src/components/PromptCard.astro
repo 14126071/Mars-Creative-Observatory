@@ -1,0 +1,40 @@
+---
+import { type Locale } from '../i18n/ui';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  prompt: CollectionEntry<'prompts'>;
+  locale: Locale;
+}
+
+const { prompt, locale } = Astro.props;
+const title = locale === 'zh' ? prompt.data.title_cn : prompt.data.title;
+const promptText = locale === 'zh' ? prompt.data.prompt_cn : prompt.data.prompt_en;
+---
+
+<a
+  href={`/${locale}/prompts/${prompt.id.replace(/\.md$/, '')}`}
+  class="card-glow group block border border-white/10 bg-white/[0.03] p-6"
+>
+  <div class="flex items-start justify-between gap-4">
+    <div class="flex-1 min-w-0">
+      <h3 class="font-mono text-base tracking-wide text-white group-hover:text-nebula-blue transition-colors">
+        {title}
+      </h3>
+      <p class="mt-2 line-clamp-2 font-mono text-xs leading-relaxed text-text-secondary/70">
+        {promptText}
+      </p>
+    </div>
+  </div>
+
+  <div class="mt-4 flex flex-wrap items-center gap-2">
+    <span class="inline-block border border-nebula-blue/40 px-2 py-0.5 font-mono text-[10px] tracking-wider text-nebula-blue/70">
+      {prompt.data.model}
+    </span>
+    {prompt.data.tags.slice(0, 3).map((tag) => (
+      <span class="inline-block font-mono text-[10px] tracking-wider text-text-secondary/50">
+        #{tag}
+      </span>
+    ))}
+  </div>
+</a>

@@ -1,0 +1,66 @@
+---
+import { type Locale } from '../i18n/ui';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  mission: CollectionEntry<'missions'>;
+  locale: Locale;
+  t: {
+    viewMission: string;
+    model: string;
+    category: string;
+    date: string;
+  };
+}
+
+const { mission, locale, t } = Astro.props;
+const title = locale === 'zh' ? mission.data.title_cn : mission.data.title;
+const formattedDate = mission.data.date.toLocaleDateString(
+  locale === 'zh' ? 'zh-CN' : 'en-US',
+  { year: 'numeric', month: 'short', day: 'numeric' }
+);
+---
+
+<a
+  href={`/${locale}/missions/${mission.id.replace(/\.md$/, '')}`}
+  class="card-glow group block overflow-hidden border border-white/10 bg-white/[0.03]"
+>
+  <!-- Cover Image -->
+  <div class="aspect-video overflow-hidden bg-space-black">
+    <img
+      src={mission.data.cover}
+      alt={title}
+      class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+      loading="lazy"
+    />
+  </div>
+
+  <!-- Info -->
+  <div class="p-5">
+    <h3 class="font-mono text-lg tracking-wide text-white group-hover:text-nebula-blue transition-colors">
+      {title}
+    </h3>
+
+    <div class="mt-4 flex flex-wrap gap-2">
+      {mission.data.model.map((m) => (
+        <span class="inline-block border border-mars-red/40 px-2 py-0.5 font-mono text-[10px] tracking-wider text-mars-red/80">
+          {m}
+        </span>
+      ))}
+      {mission.data.category.map((c) => (
+        <span class="inline-block border border-nebula-blue/30 px-2 py-0.5 font-mono text-[10px] tracking-wider text-nebula-blue/70">
+          {c}
+        </span>
+      ))}
+    </div>
+
+    <div class="mt-3 flex items-center justify-between">
+      <span class="font-mono text-xs tracking-wider text-text-secondary/60">
+        {formattedDate}
+      </span>
+      <span class="font-mono text-xs tracking-wider text-nebula-blue/60 opacity-0 transition-opacity group-hover:opacity-100">
+        {t.viewMission} →
+      </span>
+    </div>
+  </div>
+</a>

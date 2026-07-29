@@ -1,0 +1,102 @@
+---
+import { ui, type Locale } from '../i18n/ui';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+
+interface Props {
+  locale: Locale;
+  currentPath: string;
+}
+
+const { locale, currentPath } = Astro.props;
+const t = ui[locale];
+
+const navItems: { key: keyof typeof t.nav; path: string }[] = [
+  { key: 'home', path: '' },
+  { key: 'missions', path: 'missions' },
+  { key: 'prompts', path: 'prompts' },
+];
+---
+
+<nav class="fixed top-0 left-0 right-0 z-50 border-b border-white/5 bg-space-black/80 backdrop-blur-md">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+    <!-- Logo -->
+    <a
+      href={`/${locale}`}
+      class="font-mono text-lg tracking-[0.3em] text-nebula-blue transition-colors hover:text-white"
+    >
+      <span class="text-mars-red">M</span>ARS
+    </a>
+
+    <!-- Desktop nav -->
+    <div class="hidden items-center gap-8 md:flex">
+      {navItems.map((item) => {
+        const href = item.path ? `/${locale}/${item.path}` : `/${locale}`;
+        const isActive = item.path
+          ? currentPath.startsWith(`/${locale}/${item.path}`)
+          : currentPath === `/${locale}` || currentPath === `/${locale}/`;
+
+        return (
+          <a
+            href={href}
+            class:list={[
+              'font-mono text-sm tracking-wider transition-colors',
+              isActive ? 'text-nebula-blue' : 'text-text-secondary hover:text-white',
+            ]}
+          >
+            {isActive ? `[ ${t.nav[item.key]} ]` : t.nav[item.key]}
+          </a>
+        );
+      })}
+
+      <LanguageSwitcher locale={locale} currentPath={currentPath} />
+    </div>
+
+    <!-- Mobile menu button -->
+    <div class="flex items-center gap-4 md:hidden">
+      <LanguageSwitcher locale={locale} currentPath={currentPath} />
+      <button
+        id="mobile-menu-btn"
+        class="font-mono text-sm text-nebula-blue"
+        aria-label="Toggle menu"
+        type="button"
+      >
+        ☰
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu (hidden by default, shown via client JS) -->
+  <div id="mobile-menu" class="hidden border-t border-white/5 bg-space-black/95 backdrop-blur-md md:hidden">
+    <div class="flex flex-col gap-2 px-6 py-4">
+      {navItems.map((item) => {
+        const href = item.path ? `/${locale}/${item.path}` : `/${locale}`;
+        const isActive = item.path
+          ? currentPath.startsWith(`/${locale}/${item.path}`)
+          : currentPath === `/${locale}` || currentPath === `/${locale}/`;
+
+        return (
+          <a
+            href={href}
+            class:list={[
+              'py-2 font-mono text-sm tracking-wider transition-colors',
+              isActive ? 'text-nebula-blue' : 'text-text-secondary hover:text-white',
+            ]}
+          >
+            {isActive ? `[ ${t.nav[item.key]} ]` : t.nav[item.key]}
+          </a>
+        );
+      })}
+    </div>
+  </div>
+</nav>
+
+<script>
+  const btn = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  if (btn && menu) {
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+      btn.textContent = menu.classList.contains('hidden') ? '☰' : '✕';
+    });
+  }
+</script>
