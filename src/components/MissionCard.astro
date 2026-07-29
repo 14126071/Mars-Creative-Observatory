@@ -15,6 +15,7 @@ interface Props {
 
 const { mission, locale, t } = Astro.props;
 const title = locale === 'zh' ? mission.data.title_cn : mission.data.title;
+const base = import.meta.env.BASE_URL;
 const formattedDate = mission.data.date.toLocaleDateString(
   locale === 'zh' ? 'zh-CN' : 'en-US',
   { year: 'numeric', month: 'short', day: 'numeric' }
@@ -22,7 +23,7 @@ const formattedDate = mission.data.date.toLocaleDateString(
 ---
 
 <a
-  href={`/${locale}/missions/${mission.id.replace(/\.md$/, '')}`}
+  href={`${base}${locale}/missions/${mission.id.replace(/\.md$/, '')}`}
   class="card-glow group block overflow-hidden border border-white/10 bg-white/[0.03]"
 >
   <!-- Cover Image -->

@@ -4,7 +4,8 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://mars-creative-observatory.pages.dev',
+  site: 'https://14126071.github.io',
+  base: '/Mars-Creative-Observatory/',
 
   vite: {
     plugins: [tailwindcss()],

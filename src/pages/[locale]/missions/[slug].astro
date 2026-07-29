@@ -15,12 +15,13 @@ export async function getStaticPaths() {
 const locale = Astro.params.locale as Locale;
 const slug = Astro.params.slug as string;
 const t = ui[locale];
+const base = import.meta.env.BASE_URL;
 
 const missions = await getCollection('missions');
 const mission = missions.find((m) => m.id.replace(/\.md$/, '') === slug);
 
 if (!mission) {
-  return Astro.redirect(`/${locale}/missions`);
+  return Astro.redirect(`${base}${locale}/missions`);
 }
 
 const title = locale === 'zh' ? mission.data.title_cn : mission.data.title;
@@ -30,7 +31,7 @@ const { Content } = await mission.render();
 
 <BaseLayout locale={locale} title={pageTitle} description={title}>
   <article class="mx-auto max-w-3xl px-6 pt-24 pb-16">
-    <a href={`/${locale}/missions`}
+    <a href={`${base}${locale}/missions`}
       class="inline-block font-mono text-sm tracking-wider text-text-secondary hover:text-nebula-blue transition-colors mb-8">
       {t.missions.backToList}
     </a>

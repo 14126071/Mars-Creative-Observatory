@@ -10,10 +10,11 @@ interface Props {
 const { prompt, locale } = Astro.props;
 const title = locale === 'zh' ? prompt.data.title_cn : prompt.data.title;
 const promptText = locale === 'zh' ? prompt.data.prompt_cn : prompt.data.prompt_en;
+const base = import.meta.env.BASE_URL;
 ---
 
 <a
-  href={`/${locale}/prompts/${prompt.id.replace(/\.md$/, '')}`}
+  href={`${base}${locale}/prompts/${prompt.id.replace(/\.md$/, '')}`}
   class="card-glow group block border border-white/10 bg-white/[0.03] p-6"
 >
   <div class="flex items-start justify-between gap-4">

@@ -7,6 +7,7 @@ interface Props {
 
 const { locale } = Astro.props;
 const t = ui[locale];
+const base = import.meta.env.BASE_URL;
 ---
 
 <section class="relative flex min-h-screen flex-col items-center justify-center overflow-hidden px-6">
@@ -35,7 +36,7 @@ const t = ui[locale];
     <!-- CTA Button -->
     <div class="animate-fade-in animate-fade-in-delay-3 mt-12">
       <a
-        href={`/${locale}/missions`}
+        href={`${base}${locale}/missions`}
         class="inline-block border border-nebula-blue/50 px-8 py-3 font-mono text-sm tracking-widest text-nebula-blue transition-all hover:border-nebula-blue hover:bg-nebula-blue/10 hover:text-white hover:shadow-[0_0_20px_rgba(76,201,240,0.2)]"
       >
         {t.hero.cta}

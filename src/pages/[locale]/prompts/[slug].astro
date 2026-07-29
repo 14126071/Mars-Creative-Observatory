@@ -15,12 +15,13 @@ export async function getStaticPaths() {
 const locale = Astro.params.locale as Locale;
 const slug = Astro.params.slug as string;
 const t = ui[locale];
+const base = import.meta.env.BASE_URL;
 
 const prompts = await getCollection('prompts');
 const prompt = prompts.find((p) => p.id.replace(/\.md$/, '') === slug);
 
 if (!prompt) {
-  return Astro.redirect(`/${locale}/prompts`);
+  return Astro.redirect(`${base}${locale}/prompts`);
 }
 
 const title = locale === 'zh' ? prompt.data.title_cn : prompt.data.title;
@@ -31,7 +32,7 @@ const { Content } = await prompt.render();
 
 <BaseLayout locale={locale} title={pageTitle} description={title}>
   <article class="mx-auto max-w-3xl px-6 pt-24 pb-16">
-    <a href={`/${locale}/prompts`}
+    <a href={`${base}${locale}/prompts`}
       class="inline-block font-mono text-sm tracking-wider text-text-secondary hover:text-nebula-blue transition-colors mb-8">
       {t.prompts.backToList}
     </a>
@@ -50,7 +51,7 @@ const { Content } = await prompt.render();
 
     <div class="mt-4 flex flex-wrap gap-2">
       {prompt.data.tags.map((tag) => (
-        <a href={`/${locale}/prompts?tag=${tag}`}
+        <a href={`${base}${locale}/prompts?tag=${tag}`}
           class="font-mono text-[11px] tracking-wider text-text-secondary/50 hover:text-nebula-blue transition-colors">
           #{tag}
         </a>
