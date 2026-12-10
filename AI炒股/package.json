@@ -1,0 +1,13 @@
+{
+  "name": "mars-creative-observatory",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test scripts/*.test.mjs",
+    "report": "node scripts/ledger.mjs"
+  },
+  "engines": {
+    "node": ">=22.15.0"
+  }
+}

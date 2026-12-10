@@ -1,0 +1,77 @@
+---
+import '../styles/ledger.css';
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>持仓简报 · 知间</title>
+</head>
+<body>
+<div id="journal">
+  <header class="topbar">
+    <nav class="topbar-inner channels" aria-label="空间导航">
+      <div class="channel-group">
+        <button class="channel-trigger" type="button" aria-expanded="false" aria-controls="market-channels">知间</button>
+        <div id="market-channels" class="channel-menu" hidden>
+          <a href="#briefs">持仓简报</a>
+          <a href="#sources">来源复盘</a>
+        </div>
+      </div>
+      <div class="channel-group">
+        <button class="channel-trigger" type="button" aria-expanded="false" aria-controls="reading-channels">纸间</button>
+        <div id="reading-channels" class="channel-menu" hidden>
+          <a href="../../AI读书/website/dist/index.html#/">我的书架</a>
+          <a href="../../AI读书/website/dist/index.html#/writing">写书与专题</a>
+          <a href="../../AI读书/website/dist/index.html#/saved">我的收藏</a>
+          <a href="../../AI读书/website/dist/index.html#/journey">阅读足迹</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="journal-content">
+    <div class="data-bar">
+      <a class="home-link" href="../../index.html"><span aria-hidden="true">←</span> 返回首页</a>
+      <span id="dataset" class="badge">未加载数据</span>
+      <label class="file-control">
+        <span aria-hidden="true">↑</span> 打开历史快照
+        <input type="file" id="file" accept=".json,application/json" aria-describedby="load-help">
+      </label>
+      <span id="load-help" class="sr-only">打开以前导出的本机 JSON 账本供临时查看。日常更新自动读取本机账本。</span>
+    </div>
+    <p id="status" aria-live="polite"></p>
+    <section id="brief-panel" aria-labelledby="brief-title">
+      <div class="sectionhead">
+        <div>
+          <h1 id="brief-title" tabindex="-1">持仓简报</h1>
+          <p class="help">记录股票相关消息及原始判断，下一档用实际涨跌核验。</p>
+        </div>
+        <div class="filters">
+          <label>标的
+            <span class="select-wrap"><select id="symbol"><option value="">全部标的</option></select></span>
+          </label>
+          <label>日期
+            <span class="select-wrap"><select id="date"><option value="">全部日期</option></select></span>
+          </label>
+        </div>
+      </div>
+      <div id="cards"></div>
+      <details id="briefings" open><summary>已归档简报</summary><div id="briefing-rows"></div></details>
+    </section>
+    <section id="source-panel" aria-labelledby="sources-title" hidden>
+      <div class="sectionhead">
+        <div>
+          <h1 id="sources-title" tabindex="-1">来源复盘</h1>
+          <p class="help">按来源、事件类型、市场和观察窗口分组。</p>
+        </div>
+      </div>
+      <p class="help">以相对基准方向计算历史吻合度。每组至少有 20 个已核验、去重样本才显示参考权重。</p>
+      <div class="tablewrap"><table><thead><tr><th>来源</th><th>类型／市场</th><th>窗口</th><th>样本</th><th>吻合／不符／不足</th><th>待核验</th><th>参考权重</th></tr></thead><tbody id="source-rows"></tbody></table></div>
+    </section>
+  </main>
+</div>
+<script src="../ui.ts"></script>
+</body>
+</html>

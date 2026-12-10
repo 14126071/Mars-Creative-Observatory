@@ -1,0 +1,384 @@
+{
+  "id": "ming-dynasty",
+  "title": "明朝那些事儿",
+  "cover_title": "明朝\n那些事儿",
+  "author": "当年明月",
+  "description": "从朱元璋求生、创业与建国，到建文削藩、靖难与朱棣夺位。\n第1册已读完，沿着人物、组织与权力变化回望明朝的开端。",
+  "category": "历史 / 通俗叙事",
+  "source_pdf": "/Users/billson/Downloads/[明朝那些事儿]全七本精编.当年明月 .pdf",
+  "source_total_pages": 1918,
+  "reading_progress": "第1册 · 全册已读（第1—31章）",
+  "parts": [
+    {
+      "title": "第1册 · 洪武大帝",
+      "note_id": "ming-dynasty-chapters-28-31",
+      "status": "第1册31章已全部整理；第2—7册未读"
+    },
+    {
+      "title": "第2册",
+      "note_id": null,
+      "status": "正文尚未阅读"
+    },
+    {
+      "title": "第3册",
+      "note_id": null,
+      "status": "正文尚未阅读"
+    },
+    {
+      "title": "第4册",
+      "note_id": null,
+      "status": "正文尚未阅读"
+    },
+    {
+      "title": "第5册",
+      "note_id": null,
+      "status": "正文尚未阅读"
+    },
+    {
+      "title": "第6册",
+      "note_id": null,
+      "status": "正文尚未阅读"
+    },
+    {
+      "title": "第7册",
+      "note_id": null,
+      "status": "正文尚未阅读"
+    }
+  ],
+  "notes": [
+    {
+      "id": "ming-dynasty-overview",
+      "file": "notes/00-overview.md",
+      "title": "开卷导读：从求生到立足",
+      "label": "开卷导读",
+      "display_title": "从求生到立足\n前七章的阅读入口",
+      "summary": "前言与引子 · 七章阅读路线 · 怎样区分事件与解释",
+      "reading_boundary": "依据第1册目录、前言与引子建立阅读入口；未通读七册。",
+      "source_ranges": [
+        {
+          "section": "第1册目录",
+          "pdf_pages": [
+            2,
+            2
+          ]
+        },
+        {
+          "section": "前言与引子",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "status": "基于本文件目录、前言与引子",
+      "version": 1
+    },
+    {
+      "id": "ming-dynasty-chapters-01-07",
+      "file": "notes/01-chapters-01-07.md",
+      "title": "第1册·第1—7章：一个人怎样获得立足之地",
+      "label": "第1册 · 第1—7章",
+      "display_title": "一个人怎样获得立足之地\n第1册 · 第1—7章",
+      "summary": "七章逐章蒸馏 · 五阶段时间线 · 人物与势力关系图",
+      "reading_boundary": "依据第1册第1—7章正文，PDF第5—30页。第31页仅用于核对第八章边界，未纳入其内容。",
+      "source_ranges": [
+        {
+          "section": "第一章·童年",
+          "pdf_pages": [
+            5,
+            7
+          ]
+        },
+        {
+          "section": "第二章·灾难",
+          "pdf_pages": [
+            7,
+            11
+          ]
+        },
+        {
+          "section": "第三章·踏上征途",
+          "pdf_pages": [
+            11,
+            15
+          ]
+        },
+        {
+          "section": "第四章·就从这里起步",
+          "pdf_pages": [
+            15,
+            19
+          ]
+        },
+        {
+          "section": "第五章·储蓄资本",
+          "pdf_pages": [
+            19,
+            23
+          ]
+        },
+        {
+          "section": "第六章·霸业的开始",
+          "pdf_pages": [
+            23,
+            25
+          ]
+        },
+        {
+          "section": "第七章·可怕的对手",
+          "pdf_pages": [
+            25,
+            30
+          ]
+        }
+      ],
+      "status": "已读第1册第1—7章正文",
+      "version": 1,
+      "part": 1,
+      "chapter_count": 7
+    },
+    {
+      "id": "ming-dynasty-chapters-08-12",
+      "file": "notes/02-chapters-08-12.md",
+      "title": "第1册·第8—12章：怎样把险局变成胜局",
+      "label": "第1册 · 第8—12章",
+      "display_title": "怎样把险局变成胜局\n第1册 · 第8—12章",
+      "summary": "龙湾解围 · 洪都守城 · 鄱阳湖决战 · 军队与土地",
+      "reading_boundary": "第1册第8—12章，PDF第31—76页；第76页止于第十三章标题前。",
+      "source_ranges": [
+        {
+          "section": "第八章·可怕的陈友谅",
+          "pdf_pages": [
+            31,
+            34
+          ]
+        },
+        {
+          "section": "第九章·决战不可避免",
+          "pdf_pages": [
+            34,
+            46
+          ]
+        },
+        {
+          "section": "第十章·等待最好的时机",
+          "pdf_pages": [
+            46,
+            51
+          ]
+        },
+        {
+          "section": "第十一章·洪都的奇迹",
+          "pdf_pages": [
+            51,
+            64
+          ]
+        },
+        {
+          "section": "第十二章·鄱阳湖！决死战！",
+          "pdf_pages": [
+            65,
+            76
+          ]
+        }
+      ],
+      "status": "已读第1册第8—12章正文",
+      "version": 1,
+      "part": 1,
+      "chapter_count": 5
+    },
+    {
+      "id": "ming-dynasty-chapters-13-17",
+      "file": "notes/03-chapters-13-17.md",
+      "title": "第1册·第13—17章：打下天下以后，怎样分配权力",
+      "label": "第1册 · 第13—17章",
+      "display_title": "打下天下以后，怎样分配权力\n第1册 · 第13—17章",
+      "summary": "平江与北伐 · 沙漠远征 · 建国选官 · 胡惟庸案与废相",
+      "reading_boundary": "第1册第13—17章，PDF第76—153页；起于第十三章标题，止于第十八章标题前。",
+      "source_ranges": [
+        {
+          "section": "第十三章·下一个目标，张士诚！",
+          "pdf_pages": [
+            76,
+            82
+          ]
+        },
+        {
+          "section": "第十四章·复仇",
+          "pdf_pages": [
+            82,
+            110
+          ]
+        },
+        {
+          "section": "第十五章·远征沙漠",
+          "pdf_pages": [
+            111,
+            115
+          ]
+        },
+        {
+          "section": "第十六章·建国",
+          "pdf_pages": [
+            116,
+            132
+          ]
+        },
+        {
+          "section": "第十七章·胡惟庸案件",
+          "pdf_pages": [
+            133,
+            153
+          ]
+        }
+      ],
+      "status": "已读第1册第13—17章正文",
+      "version": 1,
+      "part": 1,
+      "chapter_count": 5
+    },
+    {
+      "id": "ming-dynasty-chapters-18-22",
+      "file": "notes/04-chapters-18-22.md",
+      "title": "第1册·第18—22章：严厉的命令，为什么不能解决一切",
+      "label": "第1册 · 第18—22章",
+      "display_title": "严厉的命令，为什么不能解决一切\n第1册 · 第18—22章",
+      "summary": "肃贪与冤案 · 蓝玉北征及覆灭 · 制度与变化的距离",
+      "reading_boundary": "第1册第18—22章，PDF第153—208页；起于第十八章标题，止于第二十三章标题前。",
+      "source_ranges": [
+        {
+          "section": "第十八章·扫除一切腐败者",
+          "pdf_pages": [
+            153,
+            158
+          ]
+        },
+        {
+          "section": "第十九章·冤案",
+          "pdf_pages": [
+            158,
+            170
+          ]
+        },
+        {
+          "section": "第二十章·最后的名将——蓝玉",
+          "pdf_pages": [
+            170,
+            189
+          ]
+        },
+        {
+          "section": "第二十一章·蓝玉的覆灭",
+          "pdf_pages": [
+            189,
+            195
+          ]
+        },
+        {
+          "section": "第二十二章·制度后的秘密",
+          "pdf_pages": [
+            196,
+            208
+          ]
+        }
+      ],
+      "status": "已读第1册第18—22章正文",
+      "version": 1,
+      "part": 1,
+      "chapter_count": 5
+    },
+    {
+      "id": "ming-dynasty-chapters-23-27",
+      "file": "notes/05-chapters-23-27.md",
+      "title": "第1册·第23—27章：守护皇位的人，为什么成了争夺者",
+      "label": "第1册 · 第23—27章",
+      "display_title": "守护皇位的人，为什么成了争夺者\n第1册 · 第23—27章",
+      "summary": "洪武终章 · 建文削藩 · 朱棣与道衍 · 北平起兵与宁王",
+      "reading_boundary": "第1册第23—27章，PDF第208—260页；起于第二十三章标题，止于第二十八章标题前。",
+      "source_ranges": [
+        {
+          "section": "第二十三章·终点，起点",
+          "pdf_pages": [
+            208,
+            225
+          ]
+        },
+        {
+          "section": "第二十四章·建文帝",
+          "pdf_pages": [
+            226,
+            232
+          ]
+        },
+        {
+          "section": "第二十五章·等待中的朱棣",
+          "pdf_pages": [
+            232,
+            239
+          ]
+        },
+        {
+          "section": "第二十六章·准备行动",
+          "pdf_pages": [
+            240,
+            248
+          ]
+        },
+        {
+          "section": "第二十七章·不得不反了！",
+          "pdf_pages": [
+            248,
+            260
+          ]
+        }
+      ],
+      "status": "已读第1册第23—27章正文",
+      "version": 1,
+      "part": 1,
+      "chapter_count": 5
+    },
+    {
+      "id": "ming-dynasty-chapters-28-31",
+      "file": "notes/06-chapters-28-31.md",
+      "title": "第1册·第28—31章：赢得战争以后，皇位的疑问仍在",
+      "label": "第1册 · 第28—31章（终）",
+      "display_title": "赢得战争以后，皇位的疑问仍在\n第1册 · 第28—31章",
+      "summary": "北平与白沟河 · 济南与东昌 · 南下夺位 · 第1册回望",
+      "reading_boundary": "第1册第28—31章，PDF第260—310页；第260页起于第二十八章标题，第310页为第1册正文末页。第311页仅核对第二册边界。",
+      "source_ranges": [
+        {
+          "section": "第二十八章·你死我活的战争",
+          "pdf_pages": [
+            260,
+            273
+          ]
+        },
+        {
+          "section": "第二十九章·朱棣的对手",
+          "pdf_pages": [
+            273,
+            285
+          ]
+        },
+        {
+          "section": "第三十章·离胜利只差一步",
+          "pdf_pages": [
+            285,
+            299
+          ]
+        },
+        {
+          "section": "第三十一章·殉国、疑团、残暴、软弱",
+          "pdf_pages": [
+            299,
+            310
+          ]
+        }
+      ],
+      "status": "已读第1册第28—31章正文；第1册完成",
+      "version": 1,
+      "part": 1,
+      "chapter_count": 4
+    }
+  ]
+}

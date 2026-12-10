@@ -1,0 +1,693 @@
+{
+  "id": "jerusalem",
+  "title": "耶路撒冷三千年",
+  "author": "西蒙·蒙蒂菲奥里",
+  "category": "历史 / 城市传记",
+  "description": "一座小城，如何承载整个世界？\n沿着信仰、人物与家族，走进三千年的城市记忆。",
+  "cover_asset": "cover-city.svg",
+  "cover_title": "耶路撒冷\n三千年",
+  "cover_alt": "圣城建筑意象，非原书封面",
+  "source_pdf": "/Users/billson/Downloads/耶路撒冷三千年.pdf",
+  "source_total_pages": 1141,
+  "notes": [
+    {
+      "id": "jerusalem-overview",
+      "file": "notes/00-overview.md",
+      "title": "全书概览：一座小城，如何承载整个世界",
+      "source_ranges": [
+        {
+          "section": "目录",
+          "pdf_pages": [
+            6,
+            18
+          ]
+        },
+        {
+          "section": "前言",
+          "pdf_pages": [
+            21,
+            39
+          ]
+        },
+        {
+          "section": "第一部分 · 犹太教（依据既有笔记综合）",
+          "pdf_pages": [
+            60,
+            292
+          ]
+        },
+        {
+          "section": "第二部分 · 异教（依据既有笔记综合）",
+          "pdf_pages": [
+            293,
+            320
+          ]
+        },
+        {
+          "section": "第三部分 · 基督教（依据既有笔记综合）",
+          "pdf_pages": [
+            321,
+            372
+          ]
+        },
+        {
+          "section": "第四部分 · 伊斯兰教（依据既有笔记综合）",
+          "pdf_pages": [
+            373,
+            450
+          ]
+        },
+        {
+          "section": "第五部分 · 十字军东征（依据既有笔记综合）",
+          "pdf_pages": [
+            451,
+            588
+          ]
+        },
+        {
+          "section": "第六部分 · 马木鲁克（依据既有笔记综合）",
+          "pdf_pages": [
+            589,
+            618
+          ]
+        },
+        {
+          "section": "第七部分 · 奥斯曼（依据既有笔记综合）",
+          "pdf_pages": [
+            619,
+            667
+          ]
+        },
+        {
+          "section": "第八部分 · 帝国（依据既有笔记综合）",
+          "pdf_pages": [
+            668,
+            797
+          ]
+        },
+        {
+          "section": "第九部分 · 犹太复国主义（依据既有笔记综合）",
+          "pdf_pages": [
+            798,
+            1061
+          ]
+        },
+        {
+          "section": "后记 · 从那时到今晨（依据既有笔记综合）",
+          "pdf_pages": [
+            1062,
+            1107
+          ]
+        }
+      ],
+      "status": "综合九部分正文、后记与既有导读",
+      "version": 2,
+      "label": "全书概览",
+      "display_title": "一座小城，\n如何承载整个世界",
+      "summary": "九部分与后记回读地图 · 四条贯穿主线 · 控制、管理、居住与历史记忆",
+      "reading_boundary": "综合此前整理的目录、前言、九部分正文与后记笔记更新；本次未新增PDF阅读。来源PDF第6—18、21—39、60—1107页，序幕与附录等未纳入。后记保留作者写作时的历史语境。"
+    },
+    {
+      "id": "jerusalem-part-01",
+      "file": "notes/01-judaism.md",
+      "title": "第一部分 · 犹太教：王城、圣殿与流亡",
+      "label": "第一部分 · 犹太教",
+      "display_title": "王城、圣殿与流亡\n第一部分 · 犹太教",
+      "summary": "13章正文蒸馏 · 七阶段主线 · 圣殿与希律家族图解",
+      "reading_boundary": "依据第一部分第1—13章正文及章末注释整理。PDF第60—292页；未扩读序幕或第二部分。",
+      "source_ranges": [
+        {
+          "section": "第一部分题辞",
+          "pdf_pages": [
+            60,
+            61
+          ]
+        },
+        {
+          "section": "第1—13章正文及注释",
+          "pdf_pages": [
+            62,
+            292
+          ]
+        }
+      ],
+      "status": "依据第1—13章正文",
+      "version": 1,
+      "part": 1,
+      "chapter_count": 13
+    },
+    {
+      "id": "jerusalem-part-02",
+      "file": "notes/02-paganism.md",
+      "title": "第二部分 · 异教：一座城，三种延续",
+      "label": "第二部分 · 异教",
+      "display_title": "一座城，三种延续\n第二部分 · 异教",
+      "summary": "第14章图文蒸馏 · 六节点时间线 · 罗马、犹太人与基督徒的并行线索",
+      "reading_boundary": "仅依据第二部分题辞、第14章正文及注释整理，PDF第293—320页；未扩读序幕或第三部分。",
+      "source_ranges": [
+        {
+          "section": "第二部分题辞",
+          "pdf_pages": [
+            293,
+            294
+          ]
+        },
+        {
+          "section": "第14章正文及注释",
+          "pdf_pages": [
+            295,
+            320
+          ]
+        }
+      ],
+      "status": "依据第14章正文及注释",
+      "version": 1,
+      "part": 2,
+      "chapter_count": 1
+    },
+    {
+      "id": "jerusalem-part-03",
+      "file": "notes/03-christianity.md",
+      "title": "第三部分 · 基督教：圣城的重建与裂缝",
+      "label": "第三部分 · 基督教",
+      "display_title": "圣城的重建与裂缝\n第三部分 · 基督教",
+      "summary": "第15—16章图文蒸馏 · 七节点阅读地图 · 圣城再造与战争中的权力转换",
+      "reading_boundary": "依据第三部分题辞、第15—16章正文及注释整理，PDF第321—372页；未扩读第四部分。",
+      "source_ranges": [
+        {
+          "section": "第三部分题辞",
+          "pdf_pages": [
+            321,
+            322
+          ]
+        },
+        {
+          "section": "第15章正文及注释",
+          "pdf_pages": [
+            323,
+            354
+          ]
+        },
+        {
+          "section": "第16章正文及注释",
+          "pdf_pages": [
+            355,
+            372
+          ]
+        }
+      ],
+      "status": "依据第15—16章正文及注释",
+      "version": 1,
+      "part": 3,
+      "chapter_count": 2
+    },
+    {
+      "id": "jerusalem-part-04",
+      "file": "notes/04-islam.md",
+      "title": "第四部分 · 伊斯兰教：圣地重塑与王朝更替",
+      "label": "第四部分 · 伊斯兰教",
+      "display_title": "圣地重塑与王朝更替\n第四部分 · 伊斯兰教",
+      "summary": "第17—20章图文蒸馏 · 八节点阅读地图 · 建筑辨认与社群政策的变化",
+      "reading_boundary": "依据第四部分题辞、第17—20章正文及注释整理，PDF第373—450页；未扩读第五部分。",
+      "source_ranges": [
+        {
+          "section": "第四部分题辞",
+          "pdf_pages": [
+            373,
+            374
+          ]
+        },
+        {
+          "section": "第17章正文及注释",
+          "pdf_pages": [
+            375,
+            395
+          ]
+        },
+        {
+          "section": "第18章正文及注释",
+          "pdf_pages": [
+            396,
+            417
+          ]
+        },
+        {
+          "section": "第19章正文及注释",
+          "pdf_pages": [
+            418,
+            426
+          ]
+        },
+        {
+          "section": "第20章正文及注释",
+          "pdf_pages": [
+            427,
+            450
+          ]
+        }
+      ],
+      "status": "依据第17—20章正文及注释",
+      "version": 1,
+      "part": 4,
+      "chapter_count": 4
+    },
+    {
+      "id": "jerusalem-part-05",
+      "file": "notes/05-crusades.md",
+      "title": "第五部分 · 十字军东征：圣战、王国与谈判",
+      "label": "第五部分 · 十字军东征",
+      "display_title": "圣战、王国与谈判\n第五部分 · 十字军东征",
+      "summary": "第21—28章图文蒸馏 · 八章阅读地图 · 王国生存、圣地用途与谈判安排",
+      "reading_boundary": "依据第五部分题辞、第21—28章正文及注释整理，PDF第451—588页；未扩读第六部分。",
+      "source_ranges": [
+        {
+          "section": "第五部分题辞",
+          "pdf_pages": [
+            451,
+            452
+          ]
+        },
+        {
+          "section": "第21章正文及注释",
+          "pdf_pages": [
+            453,
+            470
+          ]
+        },
+        {
+          "section": "第22章正文及注释",
+          "pdf_pages": [
+            471,
+            480
+          ]
+        },
+        {
+          "section": "第23章正文及注释",
+          "pdf_pages": [
+            481,
+            504
+          ]
+        },
+        {
+          "section": "第24章正文及注释",
+          "pdf_pages": [
+            505,
+            523
+          ]
+        },
+        {
+          "section": "第25章正文及注释",
+          "pdf_pages": [
+            524,
+            534
+          ]
+        },
+        {
+          "section": "第26章正文及注释",
+          "pdf_pages": [
+            535,
+            555
+          ]
+        },
+        {
+          "section": "第27章正文及注释",
+          "pdf_pages": [
+            556,
+            567
+          ]
+        },
+        {
+          "section": "第28章正文及注释",
+          "pdf_pages": [
+            568,
+            588
+          ]
+        }
+      ],
+      "status": "依据第21—28章正文及注释",
+      "version": 1,
+      "part": 5,
+      "chapter_count": 8
+    },
+    {
+      "id": "jerusalem-part-06",
+      "file": "notes/06-mamluks.md",
+      "title": "第六部分 · 马木鲁克：圣地营建与城市困境",
+      "label": "第六部分 · 马木鲁克",
+      "display_title": "圣地营建与城市困境\n第六部分 · 马木鲁克",
+      "summary": "第29—30章图文蒸馏 · 七节点阅读地图 · 瓦克夫与圣城三层权力",
+      "reading_boundary": "依据第六部分题辞、第29—30章正文及注释整理，PDF第589—618页；未扩读第七部分。",
+      "source_ranges": [
+        {
+          "section": "第六部分题辞",
+          "pdf_pages": [
+            589,
+            590
+          ]
+        },
+        {
+          "section": "第29章正文及注释",
+          "pdf_pages": [
+            591,
+            605
+          ]
+        },
+        {
+          "section": "第30章正文及注释",
+          "pdf_pages": [
+            606,
+            618
+          ]
+        }
+      ],
+      "status": "依据第29—30章正文及注释",
+      "version": 1,
+      "part": 6,
+      "chapter_count": 2
+    },
+    {
+      "id": "jerusalem-part-07",
+      "file": "notes/07-ottomans.md",
+      "title": "第七部分 · 奥斯曼：城墙、弥赛亚与家族",
+      "label": "第七部分 · 奥斯曼",
+      "display_title": "城墙、弥赛亚与家族\n第七部分 · 奥斯曼",
+      "summary": "第31—33章图文蒸馏 · 帝国营建 · 信仰线索与地方家族职能",
+      "reading_boundary": "依据第七部分题辞、第31—33章正文及注释整理，PDF第619—667页；未扩读第八部分。",
+      "source_ranges": [
+        {
+          "section": "第七部分题辞",
+          "pdf_pages": [
+            619,
+            620
+          ]
+        },
+        {
+          "section": "第31章正文及注释",
+          "pdf_pages": [
+            621,
+            626
+          ]
+        },
+        {
+          "section": "第32章正文及注释",
+          "pdf_pages": [
+            627,
+            654
+          ]
+        },
+        {
+          "section": "第33章正文及注释",
+          "pdf_pages": [
+            655,
+            667
+          ]
+        }
+      ],
+      "status": "依据第31—33章正文及注释",
+      "version": 1,
+      "part": 7,
+      "chapter_count": 3
+    },
+    {
+      "id": "jerusalem-part-08",
+      "file": "notes/08-empires.md",
+      "title": "第八部分 · 帝国：保护、考古与城墙之外",
+      "label": "第八部分 · 帝国",
+      "display_title": "保护、考古与城墙之外\n第八部分 · 帝国",
+      "summary": "第34—41章图文蒸馏 · 列强保护关系 · 城外扩张、考古与人群流动",
+      "reading_boundary": "依据第八部分题辞、第34—41章正文及注释整理，PDF第668—797页；未扩读第九部分。",
+      "source_ranges": [
+        {
+          "section": "第八部分题辞",
+          "pdf_pages": [
+            668,
+            669
+          ]
+        },
+        {
+          "section": "第34章正文及注释",
+          "pdf_pages": [
+            670,
+            679
+          ]
+        },
+        {
+          "section": "第35章正文及注释",
+          "pdf_pages": [
+            680,
+            696
+          ]
+        },
+        {
+          "section": "第36章正文及注释",
+          "pdf_pages": [
+            697,
+            707
+          ]
+        },
+        {
+          "section": "第37章正文及注释",
+          "pdf_pages": [
+            708,
+            747
+          ]
+        },
+        {
+          "section": "第38章正文及注释",
+          "pdf_pages": [
+            748,
+            757
+          ]
+        },
+        {
+          "section": "第39章正文及注释",
+          "pdf_pages": [
+            758,
+            771
+          ]
+        },
+        {
+          "section": "第40章正文及注释",
+          "pdf_pages": [
+            772,
+            789
+          ]
+        },
+        {
+          "section": "第41章正文及注释",
+          "pdf_pages": [
+            790,
+            797
+          ]
+        }
+      ],
+      "status": "依据第34—41章正文及注释",
+      "version": 1,
+      "part": 8,
+      "chapter_count": 8
+    },
+    {
+      "id": "jerusalem-part-09",
+      "file": "notes/09-zionism.md",
+      "title": "第九部分 · 犹太复国主义：家园、国家与分隔之城",
+      "label": "第九部分 · 犹太复国主义",
+      "display_title": "家园、国家与分隔之城\n第九部分 · 犹太复国主义",
+      "summary": "第42—53章图文蒸馏 · 战时承诺与民族家园 · 1948年战争、城市分隔与六日战争",
+      "reading_boundary": "依据第九部分题辞、第42—53章正文及注释整理，PDF第798—1061页，共264页。主线止于1967年；未扩读后记。三份历史文件的措辞及开罗会议年份另作外部核对并标注来源。",
+      "source_ranges": [
+        {
+          "section": "第九部分题辞",
+          "pdf_pages": [
+            798,
+            799
+          ]
+        },
+        {
+          "section": "第42章正文及注释",
+          "pdf_pages": [
+            800,
+            819
+          ]
+        },
+        {
+          "section": "第43章正文及注释",
+          "pdf_pages": [
+            820,
+            845
+          ]
+        },
+        {
+          "section": "第44章正文及注释",
+          "pdf_pages": [
+            846,
+            861
+          ]
+        },
+        {
+          "section": "第45章正文及注释",
+          "pdf_pages": [
+            862,
+            891
+          ]
+        },
+        {
+          "section": "第46章正文及注释",
+          "pdf_pages": [
+            892,
+            914
+          ]
+        },
+        {
+          "section": "第47章正文及注释",
+          "pdf_pages": [
+            915,
+            930
+          ]
+        },
+        {
+          "section": "第48章正文及注释",
+          "pdf_pages": [
+            931,
+            957
+          ]
+        },
+        {
+          "section": "第49章正文及注释",
+          "pdf_pages": [
+            958,
+            982
+          ]
+        },
+        {
+          "section": "第50章正文及注释",
+          "pdf_pages": [
+            983,
+            1012
+          ]
+        },
+        {
+          "section": "第51章正文及注释",
+          "pdf_pages": [
+            1013,
+            1028
+          ]
+        },
+        {
+          "section": "第52章正文及注释",
+          "pdf_pages": [
+            1029,
+            1042
+          ]
+        },
+        {
+          "section": "第53章正文及注释",
+          "pdf_pages": [
+            1043,
+            1061
+          ]
+        }
+      ],
+      "status": "依据第42—53章正文及注释",
+      "version": 1,
+      "part": 9,
+      "chapter_count": 12
+    },
+    {
+      "id": "jerusalem-epilogue",
+      "file": "notes/10-epilogue.md",
+      "title": "后记 · 谁拥有圣城，谁打开清晨",
+      "label": "后记 · 从那时到今晨",
+      "display_title": "谁拥有圣城，\n谁打开清晨",
+      "summary": "后记图文蒸馏 · 战后城市与和平谈判 · 共享的条件与三处圣地的清晨",
+      "reading_boundary": "依据后记题辞、三个小节及全部注释整理，PDF第1062—1107页，共46页。历史语境止于作者约2010—2011年写作时；未扩读附录，亦未补读序幕。谈判状态另核对原始文件。",
+      "source_ranges": [
+        {
+          "section": "后记题辞与小节标题",
+          "pdf_pages": [
+            1062,
+            1063
+          ]
+        },
+        {
+          "section": "从那时到现在（续；结尾在1081页）",
+          "pdf_pages": [
+            1064,
+            1080
+          ]
+        },
+        {
+          "section": "明天（含前节结尾）",
+          "pdf_pages": [
+            1081,
+            1092
+          ]
+        },
+        {
+          "section": "今晨（含前节结尾及注释起始）",
+          "pdf_pages": [
+            1093,
+            1102
+          ]
+        },
+        {
+          "section": "后记注释（续）",
+          "pdf_pages": [
+            1103,
+            1107
+          ]
+        }
+      ],
+      "status": "依据后记正文及注释",
+      "version": 1,
+      "parent_note_id": "jerusalem-part-09"
+    }
+  ],
+  "reading_progress": "九部分正文与后记已整理",
+  "parts": [
+    {
+      "title": "犹太教",
+      "note_id": "jerusalem-part-01",
+      "status": "已整理第1—13章"
+    },
+    {
+      "title": "异教",
+      "note_id": "jerusalem-part-02",
+      "status": "已整理第14章"
+    },
+    {
+      "title": "基督教",
+      "note_id": "jerusalem-part-03",
+      "status": "已整理第15—16章"
+    },
+    {
+      "title": "伊斯兰教",
+      "note_id": "jerusalem-part-04",
+      "status": "已整理第17—20章"
+    },
+    {
+      "title": "十字军东征",
+      "note_id": "jerusalem-part-05",
+      "status": "已整理第21—28章"
+    },
+    {
+      "title": "马木鲁克",
+      "note_id": "jerusalem-part-06",
+      "status": "已整理第29—30章"
+    },
+    {
+      "title": "奥斯曼",
+      "note_id": "jerusalem-part-07",
+      "status": "已整理第31—33章"
+    },
+    {
+      "title": "帝国",
+      "note_id": "jerusalem-part-08",
+      "status": "已整理第34—41章"
+    },
+    {
+      "title": "犹太复国主义",
+      "note_id": "jerusalem-part-09",
+      "status": "已整理第42—53章"
+    }
+  ]
+}
