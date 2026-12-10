@@ -110,13 +110,25 @@ fileInput.addEventListener('change',async ()=>{
  }catch(e){status.textContent='无法加载：'+(e instanceof Error?e.message:'格式错误');}
 });
 render();
-if(location.hostname==='127.0.0.1'||location.hostname==='localhost'){
- fetch('/api/market-snapshot',{cache:'no-store'}).then(async response=>{
-   if(!response.ok)throw new Error('本地账本暂不可用');
-   const snapshot=ensure(await response.json());
-   if(!importStarted)loadSnapshot(snapshot,'本地正式账本');
- }).catch(()=>{
-   if(!importStarted)status.textContent='本地账本暂不可用，也可以手动导入快照。';
+async function fetchSnapshot(url:string){
+ const response=await fetch(url,{cache:'no-cache'});
+ if(!response.ok)throw new Error('账本加载失败');
+ return ensure(await response.json());
+}
+async function loadDefaultSnapshot(){
+ if(location.hostname==='127.0.0.1'||location.hostname==='localhost'){
+   const local=await fetchSnapshot('/api/market-snapshot').catch(()=>null);
+   if(local && (local.events.length||local.briefings?.length)){
+     if(!importStarted)loadSnapshot(local,'本地正式账本');
+     return;
+   }
+ }
+ const published=await fetchSnapshot('./snapshot.json');
+ if(!importStarted)loadSnapshot(published,'公开账本');
+}
+if(location.protocol==='http:'||location.protocol==='https:'){
+ loadDefaultSnapshot().catch(()=>{
+   if(!importStarted)status.textContent='账本暂不可用，也可以手动打开历史快照。';
  });
 }
 

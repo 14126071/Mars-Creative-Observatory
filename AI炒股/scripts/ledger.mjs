@@ -51,17 +51,25 @@ if(cmd==='ingest'&&arg){
   });
   await append(factFile,rows,x=>x.eventId+'|'+x.checkedAt);
   console.log('已追加事实核验，不影响方向分数');
-}else if(cmd==='summary' || cmd==='export' || cmd==='show' || cmd==='snapshot'){
+}else if(cmd==='summary' || cmd==='export' || cmd==='show' || cmd==='snapshot' || cmd==='publish-snapshot'){
   const events=await load(eventFile), reviews=await load(reviewFile);
   const facts=await load(factFile), briefings=await load(briefFile);
   const result={events,reviews,facts,briefings,sources:summarize(events,reviews)};
-  if(cmd==='export'&&arg){
+  if(cmd==='publish-snapshot'){
+    const watchlist=await source(resolve(dir,'watchlist.json'));
+    const published=resolve(import.meta.dirname,'../data/snapshot.json');
+    await mkdir(dirname(published),{recursive:true});
+    const temp=published+'.'+randomUUID()+'.tmp';
+    await writeFile(temp,JSON.stringify({...result,watchlist},null,2)+'\n',{flag:'wx'});
+    await rename(temp,published);
+    console.log('已生成公开快照 data/snapshot.json');
+  }else if(cmd==='export'&&arg){
     const out=resolve(arg);
     if(!out.startsWith(dir+'/')) throw new Error('导出位置必须在私有目录内，不能写入 public/dist');
     await mkdir(dirname(out),{recursive:true,mode:0o700});
     await writeFile(out,JSON.stringify(result,null,2),{mode:0o600,flag:'wx'});
   }else console.log(JSON.stringify(cmd==='snapshot'?result:cmd==='summary'?result.sources:events,null,2));
 }else{
-  console.error('用法：npm run report -- ingest 文件.json | brief 文件.json | review 文件.json | fact 文件.json | summary | snapshot | export ledger-private/snapshot.json');
+  console.error('用法：npm run report -- ingest 文件.json | brief 文件.json | review 文件.json | fact 文件.json | summary | snapshot | publish-snapshot | export ledger-private/snapshot.json');
   process.exitCode=1;
 }

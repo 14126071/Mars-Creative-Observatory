@@ -12,7 +12,9 @@ npm test
 npm run build
 ```
 
-双击 **dist/index.html** 可独立查看知间；如需在知间和纸间之间切换，请从上一级目录运行 `node serve.mjs`，打开根首页。构建命令 `npm run build`，目录 `dist`。先确认 Cloudflare 的生产分支、原站回滚点和 Preview 的可见性；不要把实际持仓数据提交到公开 repo、public 或 dist。构建产物不含账本。双击静态页面时可以手动导入快照。若正式站必须自动显示真实快照，需要保护站点及所有 JSON 路径，并验证匿名访问失败；仅保护预览域名不等于保护生产站。
+双击 **dist/index.html** 时可手动打开历史快照。从上一级目录运行 `node serve.mjs`，可在知间和纸间之间切换，并使用本机实时账本。线上知间自动读取构建时复制的公开快照。
+
+在本目录运行 `npm run report -- publish-snapshot` 可将本机账本和跟踪清单导出为 `data/snapshot.json`。提交该文件即可更新下一次部署的数据。
 
 ## 正式简报
 
