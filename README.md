@@ -7,10 +7,12 @@
 在根目录执行以下命令，使用 Node.js 22.15 或更新版本。
 
 ```sh
-npm --prefix AI炒股 run build
-npm --prefix AI读书 ci
-npm --prefix AI读书 run build
+npm ci
+npm run build
 node serve.mjs
 ```
 
 打开 [本地首页](http://127.0.0.1:4178/)。纸间通过 HTTP 读取书架数据，两个项目的页面都可以从这一个地址访问。预览服务只监听本机，提供根首页和两个项目的构建产物，并从本机私有账本读取知间简报。
+
+
+部署时以仓库根目录为构建目录，使用 `npm run build`，输出目录为 `dist`。构建产物包含根首页和两个静态子站。在线知间可以手动打开历史快照；日常账本和定时任务仍由本机维护。
