@@ -85,6 +85,25 @@
       "url": "https://gubaposthk.eastmoney.com/news,sh513310,1807816783.html",
       "publishedAt": "2026-12-09T19:07:39+08:00",
       "id": "e6fd55340e4ccbfa792090e1"
+    },
+    {
+      "symbol": "TSLA",
+      "market": "US",
+      "eventKey": "tesla-eu-driver-assist-bilger-reuters-2026-12-09",
+      "eventType": "监管进展",
+      "publisher": "路透社（MarketScreener 转载）",
+      "title": "德国交通部长称特斯拉驾驶辅助系统有望取得欧盟共识",
+      "fact": "路透社 12 月 9 日报道，德国交通部长表示对欧盟就特斯拉驾驶辅助系统达成共识持乐观看法。报道说相关表决预计于 12 月 15 日举行。",
+      "reason": "属监管进程信号，尚未取得审批结果。消息后已有美股常规交易，按历史补录归档。",
+      "confidence": "low",
+      "direction": "unclear",
+      "basis": "未复权",
+      "benchmark": "纳斯达克100指数",
+      "url": "https://in.marketscreener.com/news/germany-expects-eu-agreement-tesla-assisted-driving-tech-coming-days-ce7850dbd880f626",
+      "publishedAt": "2026-12-09T20:35:00+05:30",
+      "assessedAt": "2026-12-10T15:59:53+08:00",
+      "retroactive": true,
+      "id": "161f8d70346fa0ecfaae32c3"
     }
   ],
   "reviews": [
@@ -160,6 +179,16 @@
       "stockBps": 14,
       "state": "neutral",
       "relativeState": "pending"
+    },
+    {
+      "eventId": "7a656542685f33dc47c85f81",
+      "window": "same-session",
+      "checkedAt": "2026-12-10T15:59:53+08:00",
+      "endpointAt": "2026-12-10T15:00:00+08:00",
+      "endpointSession": "2026-12-10",
+      "ordinal": 0,
+      "reason": "缺少同口径的基准报价",
+      "state": "pending"
     }
   ],
   "facts": [],
@@ -193,6 +222,12 @@
       "sentAt": "2026-12-10T12:17:11+08:00",
       "slot": "12:15 档｜午间简报",
       "content": "12 月 10 日 12:15 档。A 股取 11:30，港股取 12:00。纽约行情单独注明交易日。\n\n上一档复盘\n泡泡玛特（09992）：公司披露回购 30 万股，原判断偏正面，判断置信度低。09:30 至 12:00，132.50 → 133.60 港元，实际 +0.83%，方向吻合；同期恒指 +0.41%，超额 +0.42 个百分点，相对方向也吻合。\n黄金ETF华安（518880）：美联储加息 25 个基点，原判断偏负面，判断置信度低。09:30 至 11:30，7.710 → 7.721 元，实际 +0.14%，低于预设 0.25% 幅度阈值，判定幅度不足。未取得同口径同时间的 Au99.99 报价，相对结果待核验。\n数据：腾讯财经同口径分时。https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk09992\nhttps://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hkHSI\nhttps://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh518880\n\n六只标的\n智谱（02513）：港股午盘 408.60 港元，较前收 +7.19%。本档未查到可核实的新增公司公告，行情变化未归因。\n泡泡玛特（09992）：港股午盘 133.60 港元，较前收 +0.83%。本档未见前述回购有新进展。\n特斯拉（TSLA）：腾讯与 FinancialContent 的带收盘时间报价一致，纽约 12 月 9 日常规收盘为 349.02 美元，较前一交易日 -4.30%。本档未发现可核实的新增公司公告。\n黄金ETF华安（518880）：A 股午盘 7.721 元，较前收 +0.86%。美联储消息已建档，未发现基金新增公告。同点参考净值未核实，暂不报溢价。\n中国电影（600977）：A 股午盘 15.53 元，与前收持平。本档未查到可核实的新增公司公告。\n中韩半导体ETF（513310）：A 股午盘 3.960 元，较前收 +6.17%。腾讯分时出现当日上午成交，基金早盘溢价提示继续跟踪；本档未查到新的停牌公告或经核实的同点 IOPV 与标的指数分时，暂不报溢价和归因。\n\n本档未录入新的方向事件。\n腾讯行情 https://qt.gtimg.cn/q=sh518880,hk09992,hkHSI,sh513310,hk02513,sh600977,usTSLA\n特斯拉收盘交叉来源 https://markets.financialcontent.com/clarkebroadcasting.mycentraloregon/quote?Symbol=NQ%3ATSLA\n中韩半导体ETF管理人公告转载 https://gubaposthk.eastmoney.com/news,sh513310,1807816783.html"
+    },
+    {
+      "id": "market-2026-12-10-close",
+      "sentAt": "2026-12-10T15:59:53+08:00",
+      "slot": "16:00 档｜收盘简报",
+      "content": "12 月 10 日收盘档。A 股取 15:00 收盘，港股取腾讯 15:59 分时，港股最终收盘价留待下一档。纽约行情单独注明交易日。\n\n复盘\n午间无新增方向判断，本档没有新的方向结算。\n泡泡玛特（09992）：回购 30 万股的偏正面判断已在午档完成。开盘至 12:00 实际 +0.83%，较恒指超额 +0.42 个百分点，绝对和相对方向均吻合；15:59 行情不替换原锁定终点。\n黄金ETF华安（518880）：加息事件原判断偏负面，置信度低。上一档开盘至 11:30 实际 +0.14%，未达 0.25% 门槛，幅度不足。开盘至 15:00 的补充观察为 7.710 → 7.709 元（约 -0.01%），午间与收盘时段均缺同源同时间 Au99.99 分时，基准结果待核验。上金所日行情不能代替分时。\n\n六只标的\n智谱（02513）：15:59 报 398.40 港元，较前收约 +4.51%。本档未发现可核实的新公司公告，暂不归因。\n泡泡玛特（09992）：15:59 报 133.70 港元，较前收约 +0.91%。本档未发现可核实的新增回购披露。\n特斯拉（TSLA）：纽约 12 月 9 日常规时段收于 349.02 美元（-4.30%）。补录路透社关于德国交通部长对欧盟驾驶辅助系统审批前景的报道，表决预计 12 月 15 日。报道时间早于本档，且当日美股已交易，只补记录，不计方向分。\n黄金ETF华安（518880）：收于 7.709 元，较前收 +0.71%。本档未发现基金自身新公告，同点参考净值未核实，暂不计算折溢价。\n中国电影（600977）：收于 15.46 元，较前收 -0.45%。本档未发现可核实的新增公司公告。\n中韩半导体ETF（513310）：收于 3.810 元，较前收 +2.14%，较午盘 3.960 元回落。开盘和收盘分时均有成交，本档未发现新增临停公告。管理人此前的溢价风险提示仍在跟踪。同点 IOPV 与中韩半导体标的指数未核实，暂不报收盘溢价或把场内波动归因于标的指数。\n\nA 股市场参考：上证指数 +0.49%，深证成指 +1.20%，创业板指 +1.52%。\n腾讯行情 https://qt.gtimg.cn/q=sh518880,hk09992,hkHSI,sh513310,hk02513,sh600977,usTSLA,sh000001,sz399001,sz399006\n泡泡玛特分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk09992\n智谱分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk02513\n黄金ETF分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh518880\n上海黄金交易所 https://www.sge.com.cn/sjzx/yshqbg\n路透社转载 https://in.marketscreener.com/news/germany-expects-eu-agreement-tesla-assisted-driving-tech-coming-days-ce7850dbd880f626\n基金管理人公告转载 https://gubaposthk.eastmoney.com/news,sh513310,1807816783.html"
     }
   ],
   "sources": [
