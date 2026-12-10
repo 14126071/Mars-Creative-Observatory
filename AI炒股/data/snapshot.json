@@ -96,6 +96,70 @@
       "endpointSession": "2026-12-10",
       "reason": "目标时点尚未到达",
       "state": "pending"
+    },
+    {
+      "eventId": "289588925aefeba46f4dc7b2",
+      "window": "next-run",
+      "checkedAt": "2026-12-10T12:17:11+08:00",
+      "endpointAt": "2026-12-10T12:00:00+08:00",
+      "endpointSession": "2026-12-10",
+      "start": {
+        "symbol": "09992",
+        "benchmark": "恒生指数",
+        "basis": "未复权",
+        "provider": "腾讯财经分时行情",
+        "currency": "HKD",
+        "asOf": "2026-12-10T09:30:00+08:00",
+        "session": "2026-12-10",
+        "value": 132.5,
+        "benchmarkValue": 22348.38
+      },
+      "end": {
+        "symbol": "09992",
+        "benchmark": "恒生指数",
+        "basis": "未复权",
+        "provider": "腾讯财经分时行情",
+        "currency": "HKD",
+        "asOf": "2026-12-10T12:00:00+08:00",
+        "session": "2026-12-10",
+        "value": 133.6,
+        "benchmarkValue": 22439.6
+      },
+      "stockBps": 83,
+      "benchmarkBps": 41,
+      "excessBps": 42,
+      "state": "hit",
+      "relativeState": "hit"
+    },
+    {
+      "eventId": "7a656542685f33dc47c85f81",
+      "window": "next-run",
+      "checkedAt": "2026-12-10T12:17:11+08:00",
+      "endpointAt": "2026-12-10T11:30:00+08:00",
+      "endpointSession": "2026-12-10",
+      "start": {
+        "symbol": "518880",
+        "benchmark": "上海黄金交易所 Au99.99",
+        "basis": "未复权",
+        "provider": "腾讯财经分时行情",
+        "currency": "CNY",
+        "asOf": "2026-12-10T09:30:00+08:00",
+        "session": "2026-12-10",
+        "value": 7.71
+      },
+      "end": {
+        "symbol": "518880",
+        "benchmark": "上海黄金交易所 Au99.99",
+        "basis": "未复权",
+        "provider": "腾讯财经分时行情",
+        "currency": "CNY",
+        "asOf": "2026-12-10T11:30:00+08:00",
+        "session": "2026-12-10",
+        "value": 7.721
+      },
+      "stockBps": 14,
+      "state": "neutral",
+      "relativeState": "pending"
     }
   ],
   "facts": [],
@@ -123,6 +187,12 @@
       "sentAt": "2026-12-10T09:05:29+08:00",
       "slot": "08:45 档｜盘前简报",
       "content": "上一档复盘\n泡泡玛特（09992）回购 30 万股，原判断偏正面、低把握。锁定的港股 12:00 报价未到，标的涨跌和相对恒生指数结果留至 12:15 档核验。特斯拉终止潜在合并谈判为历史补录，不计分。\n\n隔夜市场\n美联储上调联邦基金利率目标区间 25 个基点至 4.00%–4.25%。纽约 12 月 9 日常规收盘，标普 500 微涨，纳斯达克综合指数涨约 0.2%。\n美联储声明 https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\n美股收盘 https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca\n\n六只标的\n智谱（02513）：未发现可核实的新增公司公告或实质消息。\n泡泡玛特（09992）：未发现该次回购的新增进展，午盘待核验。\n特斯拉（TSLA）：未发现可核实的新增公司公告。公开行情源对纽约 12 月 9 日的最终收盘价口径不一致，具体点位与涨幅待核验。\n黄金ETF华安（518880）：跟踪美联储加息。未发现基金自身新增公告。偏负面、低把握，锁定 11:30 报价、Au99.99 基准和 0.25% 阈值。 场内溢价待同一时点报价及参考净值。\n中国电影（600977）：未发现可核实的新增公司公告或与个股明确相关的行业事件。\n中韩半导体ETF（513310）：管理人续发溢价风险提示，本公告未宣布当日已实施停牌。场内溢价、标的资产及停复牌状态待盘中核验。方向不明。\n华泰柏瑞公告转载 https://gubaposthk.eastmoney.com/news,sh513310,1807816783.html\n特斯拉报价对照 https://finance.yahoo.com/quote/TSLA/history/\n特斯拉报价对照 https://www.macroaxis.com/tesla-inc-stock-price-history"
+    },
+    {
+      "id": "market-2026-12-10-midday",
+      "sentAt": "2026-12-10T12:17:11+08:00",
+      "slot": "12:15 档｜午间简报",
+      "content": "12 月 10 日 12:15 档。A 股取 11:30，港股取 12:00。纽约行情单独注明交易日。\n\n上一档复盘\n泡泡玛特（09992）：公司披露回购 30 万股，原判断偏正面，判断置信度低。09:30 至 12:00，132.50 → 133.60 港元，实际 +0.83%，方向吻合；同期恒指 +0.41%，超额 +0.42 个百分点，相对方向也吻合。\n黄金ETF华安（518880）：美联储加息 25 个基点，原判断偏负面，判断置信度低。09:30 至 11:30，7.710 → 7.721 元，实际 +0.14%，低于预设 0.25% 幅度阈值，判定幅度不足。未取得同口径同时间的 Au99.99 报价，相对结果待核验。\n数据：腾讯财经同口径分时。https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk09992\nhttps://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hkHSI\nhttps://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh518880\n\n六只标的\n智谱（02513）：港股午盘 408.60 港元，较前收 +7.19%。本档未查到可核实的新增公司公告，行情变化未归因。\n泡泡玛特（09992）：港股午盘 133.60 港元，较前收 +0.83%。本档未见前述回购有新进展。\n特斯拉（TSLA）：腾讯与 FinancialContent 的带收盘时间报价一致，纽约 12 月 9 日常规收盘为 349.02 美元，较前一交易日 -4.30%。本档未发现可核实的新增公司公告。\n黄金ETF华安（518880）：A 股午盘 7.721 元，较前收 +0.86%。美联储消息已建档，未发现基金新增公告。同点参考净值未核实，暂不报溢价。\n中国电影（600977）：A 股午盘 15.53 元，与前收持平。本档未查到可核实的新增公司公告。\n中韩半导体ETF（513310）：A 股午盘 3.960 元，较前收 +6.17%。腾讯分时出现当日上午成交，基金早盘溢价提示继续跟踪；本档未查到新的停牌公告或经核实的同点 IOPV 与标的指数分时，暂不报溢价和归因。\n\n本档未录入新的方向事件。\n腾讯行情 https://qt.gtimg.cn/q=sh518880,hk09992,hkHSI,sh513310,hk02513,sh600977,usTSLA\n特斯拉收盘交叉来源 https://markets.financialcontent.com/clarkebroadcasting.mycentraloregon/quote?Symbol=NQ%3ATSLA\n中韩半导体ETF管理人公告转载 https://gubaposthk.eastmoney.com/news,sh513310,1807816783.html"
     }
   ],
   "sources": [
@@ -131,12 +201,12 @@
       "eventType": "股份回购",
       "market": "HK",
       "window": "next-run",
-      "n": 0,
-      "hits": 0,
+      "n": 1,
+      "hits": 1,
       "misses": 0,
       "weak": 0,
-      "pending": 1,
-      "rate": null,
+      "pending": 0,
+      "rate": 1,
       "weight": null
     },
     {
