@@ -10,6 +10,7 @@
     "AI读书"
   ],
   "scripts": {
-    "build": "npm run build --workspaces && node build.mjs"
+    "build": "npm run build --workspaces && node build.mjs",
+    "publish:market": "node publish-market.mjs"
   }
 }

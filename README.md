@@ -17,4 +17,4 @@ node serve.mjs
 
 Cloudflare Workers Builds 使用仓库根目录，构建命令为 `npm run build`，部署命令为 `npx wrangler deploy`。根目录的 `wrangler.jsonc` 将 `dist/` 声明为静态资产目录。
 
-构建产物包含根首页、两个静态子站和知间的公开快照。运行 `npm --prefix AI炒股 run report -- publish-snapshot` 可导出本机账本及跟踪清单。提交 `AI炒股/data/snapshot.json` 到 `main` 后，Cloudflare 会在下一次构建发布该版本。
+构建产物包含根首页、两个静态子站和知间的公开快照。三档简报归档后运行 `npm run publish:market`，将本机账本及跟踪清单导出为 `AI炒股/data/snapshot.json`，并把该文件推送至 GitHub `main`。Cloudflare 在下一次构建发布该版本。相同快照会跳过重复提交。
