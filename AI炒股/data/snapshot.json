@@ -104,6 +104,54 @@
       "assessedAt": "2026-12-10T15:59:53+08:00",
       "retroactive": true,
       "id": "161f8d70346fa0ecfaae32c3"
+    },
+    {
+      "market": "HK",
+      "symbol": "09992",
+      "eventKey": "pop-mart-share-buyback-2026-12-10",
+      "eventType": "股份回购",
+      "publisher": "泡泡玛特（港交所披露易）",
+      "title": "泡泡玛特披露回购 29 万股",
+      "fact": "12 月 10 日回购 29 万股普通股，单价 133.50–135.30 港元，总代价 3890.29 万港元，拟全部注销。该批约占已发行股份 0.0218%。",
+      "reason": "回购延续既有计划，规模略低于上一交易日的 30 万股。可能对情绪有支撑，边际信息有限，方向不明，判断置信度低。记录下一档观察窗口，此事件不计方向命中。",
+      "confidence": "low",
+      "direction": "unclear",
+      "benchmark": "恒生指数",
+      "basis": "未复权",
+      "thresholdBps": 25,
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121000636.pdf",
+      "publishedAt": "2026-12-10T17:01:00+08:00",
+      "assessedAt": "2026-12-11T08:44:35+08:00",
+      "firstTradableAt": "2026-12-11T09:30:00+08:00",
+      "entryCalendar": "港交所证券市场持续交易时段（香港时间）",
+      "scoreWindow": "next-run",
+      "nextQuoteAt": "2026-12-11T12:00:00+08:00",
+      "nextQuoteSession": "2026-12-11",
+      "id": "4650931bde3524f31a317b77"
+    },
+    {
+      "market": "CN",
+      "symbol": "518880",
+      "eventKey": "us-november-cpi-2026-12-10",
+      "eventType": "宏观数据",
+      "publisher": "美国劳工统计局",
+      "title": "美国 11 月 CPI 同比上涨 3.7%，环比下降 0.1%",
+      "fact": "纽约时间 12 月 10 日 08:30 发布。11 月整体 CPI 同比 +3.7%，经季调环比 -0.1%；核心 CPI 同比 +2.9%、环比 +0.2%。数据发布时 A 股已收盘。",
+      "reason": "整体通胀环比回落与核心价格上涨并存。利率、美元兑人民币和避险需求均可能影响境内金价，方向不明，判断置信度低。锁定下一档观测窗口，不计方向命中。",
+      "confidence": "low",
+      "direction": "unclear",
+      "benchmark": "上海黄金交易所 Au99.99",
+      "basis": "未复权",
+      "thresholdBps": 25,
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "publishedAt": "2026-12-10T08:30:00-05:00",
+      "assessedAt": "2026-12-11T08:44:35+08:00",
+      "firstTradableAt": "2026-12-11T09:30:00+08:00",
+      "entryCalendar": "上海证券交易所 2026 年交易日历及竞价交易时段（北京时间）",
+      "scoreWindow": "next-run",
+      "nextQuoteAt": "2026-12-11T11:30:00+08:00",
+      "nextQuoteSession": "2026-12-11",
+      "id": "03455c031ec2522f3b9fecb8"
     }
   ],
   "reviews": [
@@ -228,6 +276,12 @@
       "sentAt": "2026-12-10T15:59:53+08:00",
       "slot": "16:00 档｜收盘简报",
       "content": "12 月 10 日收盘档。A 股取 15:00 收盘，港股取腾讯 15:59 分时，港股最终收盘价留待下一档。纽约行情单独注明交易日。\n\n复盘\n午间无新增方向判断，本档没有新的方向结算。\n泡泡玛特（09992）：回购 30 万股的偏正面判断已在午档完成。开盘至 12:00 实际 +0.83%，较恒指超额 +0.42 个百分点，绝对和相对方向均吻合；15:59 行情不替换原锁定终点。\n黄金ETF华安（518880）：加息事件原判断偏负面，置信度低。上一档开盘至 11:30 实际 +0.14%，未达 0.25% 门槛，幅度不足。开盘至 15:00 的补充观察为 7.710 → 7.709 元（约 -0.01%），午间与收盘时段均缺同源同时间 Au99.99 分时，基准结果待核验。上金所日行情不能代替分时。\n\n六只标的\n智谱（02513）：15:59 报 398.40 港元，较前收约 +4.51%。本档未发现可核实的新公司公告，暂不归因。\n泡泡玛特（09992）：15:59 报 133.70 港元，较前收约 +0.91%。本档未发现可核实的新增回购披露。\n特斯拉（TSLA）：纽约 12 月 9 日常规时段收于 349.02 美元（-4.30%）。补录路透社关于德国交通部长对欧盟驾驶辅助系统审批前景的报道，表决预计 12 月 15 日。报道时间早于本档，且当日美股已交易，只补记录，不计方向分。\n黄金ETF华安（518880）：收于 7.709 元，较前收 +0.71%。本档未发现基金自身新公告，同点参考净值未核实，暂不计算折溢价。\n中国电影（600977）：收于 15.46 元，较前收 -0.45%。本档未发现可核实的新增公司公告。\n中韩半导体ETF（513310）：收于 3.810 元，较前收 +2.14%，较午盘 3.960 元回落。开盘和收盘分时均有成交，本档未发现新增临停公告。管理人此前的溢价风险提示仍在跟踪。同点 IOPV 与中韩半导体标的指数未核实，暂不报收盘溢价或把场内波动归因于标的指数。\n\nA 股市场参考：上证指数 +0.49%，深证成指 +1.20%，创业板指 +1.52%。\n腾讯行情 https://qt.gtimg.cn/q=sh518880,hk09992,hkHSI,sh513310,hk02513,sh600977,usTSLA,sh000001,sz399001,sz399006\n泡泡玛特分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk09992\n智谱分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk02513\n黄金ETF分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh518880\n上海黄金交易所 https://www.sge.com.cn/sjzx/yshqbg\n路透社转载 https://in.marketscreener.com/news/germany-expects-eu-agreement-tesla-assisted-driving-tech-coming-days-ce7850dbd880f626\n基金管理人公告转载 https://gubaposthk.eastmoney.com/news,sh513310,1807816783.html"
+    },
+    {
+      "id": "market-2026-12-11-morning",
+      "sentAt": "2026-12-11T08:44:35+08:00",
+      "slot": "08:45 档｜盘前简报",
+      "content": "12 月 11 日盘前｜核查窗口自 12 月 10 日收盘档至本档实际执行时点。按各交易所日历，12 月 11 日为 A 股、港股及美股当地交易日。美股 12 月 10 日常规时段已经结束，本文不混用盘后报价。\n\n复盘\n• 特斯拉没有事先锁定在纽约 12 月 10 日收盘核验的方向判断。前档补录的欧洲驾驶辅助审批报道继续跟踪。12 月 10 日常规收盘 347.87 美元（-0.33%），纳斯达克综合指数 -3.03%，两者日涨跌差约 +2.70 个百分点，仅作市场对照。\n• 泡泡玛特此前披露的 30 万股回购，原判断偏正面。锁定 12 月 10 日 12:00，实际 +0.83%，恒指 +0.41%，超额 +0.42 个百分点，方向均吻合，沿用原结算。\n• 黄金ETF华安的加息事件原判断偏负面。锁定 12 月 10 日 11:30，实际较开盘 +0.14%，幅度低于 0.25% 门槛。原窗口及 15:00 补充观察均未找到同源、同时间的 Au99.99 分时，相对结果继续待核验。本档无新的方向结算。\n\n六只标的\n• 智谱（02513）：12 月 10 日最终收盘 396.40 港元（+3.99%）。港交所公告列表未见本档新公司披露。第三方汇总的 GLM 既有定价不能确认是本档新变动，未用于解释股价。\n• 泡泡玛特（09992）：12 月 10 日最终收盘 133.50 港元（+0.75%）。公司 17:01 在港交所披露，当日回购 29 万股、耗资 3890.29 万港元，拟全部注销。规模接近此前每日回购，新增信息有限，方向不明，置信度低。下一档观察港股 12:00。\n• 特斯拉（TSLA）：核查 Tesla 投资者关系、SEC 文件和新闻，未发现本档新增可核实的重大公司披露。市场层面，美国劳工统计局公布 11 月整体 CPI 同比 +3.7%、环比 -0.1%，核心 CPI 同比 +2.9%。市场跌幅不用于推断公司消息的影响。\n• 黄金ETF华安（518880）：12 月 10 日收于 7.709 元（+0.71%），同日单位净值 7.7023 元，两者相比约溢价 0.09%。该数为收盘价与同日公布净值的比较。跟踪资产为上海黄金交易所 Au99.99；当日延时行情页面显示报价 812.01 元/克，不作锁定时点的分时基准。未查到新的基金停复牌公告。晚间美国通胀数据已归档，方向不明，下一档观察 A 股 11:30。\n• 中国电影（600977）：12 月 10 日收盘 15.46 元（-0.45%）。上交所公司公告及公开报道未发现本档新增可核实的公司消息。\n• 中韩半导体ETF（513310）：12 月 10 日收盘 3.810 元（+2.14%），同日单位净值 3.5147 元（+1.58%），收盘价较净值约溢价 8.40%。跟踪中证韩交所中韩半导体指数，本档未取得该指数同点报价或可核实的盘中 IOPV。此前管理人发布溢价风险提示及 12 月 9 日临停公告，未查到 12 月 11 日新增临停公告，开市前后仍须留意。\n\n来源\n腾讯行情 https://qt.gtimg.cn/q=sh518880,hk09992,hkHSI,sh513310,hk02513,sh600977,usTSLA,us.IXIC\n泡泡玛特翌日披露 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121000636.pdf\n智谱公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&lang=EN&market=SEHK&stockId=1000286748\nTesla SEC 文件 https://ir.tesla.com/sec-filings\n美国劳工统计局 CPI https://www.bls.gov/news.release/archives/cpi_12102026.htm\n美股收盘综述 https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919\n黄金 ETF 净值 https://www.etf88.com/jj/518880/jjjz.shtml\n上金所延时行情 https://www.sge.com.cn/sjzx/yshqbg?type=history\n中国电影上交所公告 https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600977\n中韩半导体 ETF 净值 https://www.etf88.com/jj/513310/jjjz.shtml\n管理人溢价风险提示及临停公告 https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-12-09/513310_20261209_P3DT.pdf\n交易日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-11&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar"
     }
   ],
   "sources": [
