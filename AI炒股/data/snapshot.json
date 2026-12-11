@@ -152,6 +152,69 @@
       "nextQuoteAt": "2026-12-11T11:30:00+08:00",
       "nextQuoteSession": "2026-12-11",
       "id": "03455c031ec2522f3b9fecb8"
+    },
+    {
+      "market": "CN",
+      "symbol": "600977",
+      "eventKey": "china-film-2026-q3-investor-briefing-notice",
+      "eventType": "投资者交流",
+      "publisher": "中国电影",
+      "title": "中国电影拟于 12 月 15 日召开三季度业绩说明会",
+      "fact": "公告编号 2026-034。公司定于北京时间 12 月 15 日 14:00—15:00 进行网络文字交流，问题征集至 12 月 14 日 18:00。原公告标注 12 月 11 日，中财网全文转载时间为 12 月 10 日 16:07:38。",
+      "reason": "说明会安排提供进一步了解经营情况的机会，公告无新增业绩数字。A 股上午已交易，历史补录，不计方向分。",
+      "confidence": "low",
+      "direction": "unclear",
+      "benchmark": "上证指数",
+      "basis": "未复权",
+      "thresholdBps": 25,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225717796.PDF",
+      "publishedAt": "2026-12-10T16:07:38+08:00",
+      "assessedAt": "2026-12-11T12:21:27+08:00",
+      "retroactive": true,
+      "publicationTimeSource": "https://cfi.net.cn/p20261210000620.html",
+      "id": "e85f450add709a1da1270637"
+    },
+    {
+      "market": "US",
+      "symbol": "TSLA",
+      "eventKey": "tesla-cybercab-miami-launch-2026-12-10",
+      "eventType": "业务进展",
+      "publisher": "Tesla Robotaxi",
+      "title": "特斯拉在迈阿密上线 Cybercab 乘车服务",
+      "fact": "纽约时间 12 月 10 日 11:00，Tesla Robotaxi 宣布迈阿密用户可通过应用预约 Cybercab。迈阿密此前已有 Model Y Robotaxi。",
+      "reason": "新车型进入已有市场，后续仍需观察车队覆盖和经营规模。消息公开后美股已完成当日常规交易，历史补录，不计方向分。",
+      "confidence": "low",
+      "direction": "unclear",
+      "benchmark": "纳斯达克综合指数",
+      "basis": "未复权",
+      "thresholdBps": 25,
+      "url": "https://x.com/robotaxi/status/2131056484650037700",
+      "publishedAt": "2026-12-10T11:00:00-05:00",
+      "assessedAt": "2026-12-11T12:21:27+08:00",
+      "retroactive": true,
+      "publicationTimeSource": "https://theelectricstandard.ca/news/tesla-cybercab-rides-miami-launch",
+      "id": "6502d32922ea350f29e6a42c"
+    },
+    {
+      "market": "CN",
+      "symbol": "513310",
+      "eventKey": "huatai-pb-513310-premium-warning-2026-12-11",
+      "eventType": "溢价风险提示",
+      "publisher": "华泰柏瑞基金",
+      "title": "中韩半导体ETF再发溢价风险提示",
+      "fact": "12 月 11 日公告提示场内价格显著高于基金份额参考净值，若溢价未有效回落可申请临停或延长停牌。公告未确认实际停牌，也未给出特定时点的 IOPV。原文只列日期，时间字段为日期占位。",
+      "reason": "场内价格可能与净值分化。午盘已交易且公告时分未核实，历史补录，不计方向分。",
+      "confidence": "low",
+      "direction": "unclear",
+      "benchmark": "中证韩交所中韩半导体指数",
+      "basis": "未复权",
+      "thresholdBps": 25,
+      "url": "https://money.finance.sina.com.cn/fund/go.php/vAkFundInfo_JJGKXX/q/5771805.phtml",
+      "publishedAt": "2026-12-11T00:00:00+08:00",
+      "assessedAt": "2026-12-11T12:21:27+08:00",
+      "retroactive": true,
+      "publishedAtPrecision": "date",
+      "id": "d3a9dc4960073062a14f819b"
     }
   ],
   "reviews": [
@@ -237,6 +300,24 @@
       "ordinal": 0,
       "reason": "缺少同口径的基准报价",
       "state": "pending"
+    },
+    {
+      "eventId": "4650931bde3524f31a317b77",
+      "window": "next-run",
+      "checkedAt": "2026-12-11T12:20:32+08:00",
+      "endpointAt": "2026-12-11T12:00:00+08:00",
+      "endpointSession": "2026-12-11",
+      "reason": "原判断没有明确方向",
+      "state": "unscored"
+    },
+    {
+      "eventId": "03455c031ec2522f3b9fecb8",
+      "window": "next-run",
+      "checkedAt": "2026-12-11T12:20:32+08:00",
+      "endpointAt": "2026-12-11T11:30:00+08:00",
+      "endpointSession": "2026-12-11",
+      "reason": "原判断没有明确方向",
+      "state": "unscored"
     }
   ],
   "facts": [],
@@ -282,6 +363,12 @@
       "sentAt": "2026-12-11T08:44:35+08:00",
       "slot": "08:45 档｜盘前简报",
       "content": "12 月 11 日盘前｜核查窗口自 12 月 10 日收盘档至本档实际执行时点。按各交易所日历，12 月 11 日为 A 股、港股及美股当地交易日。美股 12 月 10 日常规时段已经结束，本文不混用盘后报价。\n\n复盘\n• 特斯拉没有事先锁定在纽约 12 月 10 日收盘核验的方向判断。前档补录的欧洲驾驶辅助审批报道继续跟踪。12 月 10 日常规收盘 347.87 美元（-0.33%），纳斯达克综合指数 -3.03%，两者日涨跌差约 +2.70 个百分点，仅作市场对照。\n• 泡泡玛特此前披露的 30 万股回购，原判断偏正面。锁定 12 月 10 日 12:00，实际 +0.83%，恒指 +0.41%，超额 +0.42 个百分点，方向均吻合，沿用原结算。\n• 黄金ETF华安的加息事件原判断偏负面。锁定 12 月 10 日 11:30，实际较开盘 +0.14%，幅度低于 0.25% 门槛。原窗口及 15:00 补充观察均未找到同源、同时间的 Au99.99 分时，相对结果继续待核验。本档无新的方向结算。\n\n六只标的\n• 智谱（02513）：12 月 10 日最终收盘 396.40 港元（+3.99%）。港交所公告列表未见本档新公司披露。第三方汇总的 GLM 既有定价不能确认是本档新变动，未用于解释股价。\n• 泡泡玛特（09992）：12 月 10 日最终收盘 133.50 港元（+0.75%）。公司 17:01 在港交所披露，当日回购 29 万股、耗资 3890.29 万港元，拟全部注销。规模接近此前每日回购，新增信息有限，方向不明，置信度低。下一档观察港股 12:00。\n• 特斯拉（TSLA）：核查 Tesla 投资者关系、SEC 文件和新闻，未发现本档新增可核实的重大公司披露。市场层面，美国劳工统计局公布 11 月整体 CPI 同比 +3.7%、环比 -0.1%，核心 CPI 同比 +2.9%。市场跌幅不用于推断公司消息的影响。\n• 黄金ETF华安（518880）：12 月 10 日收于 7.709 元（+0.71%），同日单位净值 7.7023 元，两者相比约溢价 0.09%。该数为收盘价与同日公布净值的比较。跟踪资产为上海黄金交易所 Au99.99；当日延时行情页面显示报价 812.01 元/克，不作锁定时点的分时基准。未查到新的基金停复牌公告。晚间美国通胀数据已归档，方向不明，下一档观察 A 股 11:30。\n• 中国电影（600977）：12 月 10 日收盘 15.46 元（-0.45%）。上交所公司公告及公开报道未发现本档新增可核实的公司消息。\n• 中韩半导体ETF（513310）：12 月 10 日收盘 3.810 元（+2.14%），同日单位净值 3.5147 元（+1.58%），收盘价较净值约溢价 8.40%。跟踪中证韩交所中韩半导体指数，本档未取得该指数同点报价或可核实的盘中 IOPV。此前管理人发布溢价风险提示及 12 月 9 日临停公告，未查到 12 月 11 日新增临停公告，开市前后仍须留意。\n\n来源\n腾讯行情 https://qt.gtimg.cn/q=sh518880,hk09992,hkHSI,sh513310,hk02513,sh600977,usTSLA,us.IXIC\n泡泡玛特翌日披露 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121000636.pdf\n智谱公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&lang=EN&market=SEHK&stockId=1000286748\nTesla SEC 文件 https://ir.tesla.com/sec-filings\n美国劳工统计局 CPI https://www.bls.gov/news.release/archives/cpi_12102026.htm\n美股收盘综述 https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919\n黄金 ETF 净值 https://www.etf88.com/jj/518880/jjjz.shtml\n上金所延时行情 https://www.sge.com.cn/sjzx/yshqbg?type=history\n中国电影上交所公告 https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600977\n中韩半导体 ETF 净值 https://www.etf88.com/jj/513310/jjjz.shtml\n管理人溢价风险提示及临停公告 https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-12-09/513310_20261209_P3DT.pdf\n交易日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-11&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar"
+    },
+    {
+      "id": "market-2026-12-11-midday",
+      "sentAt": "2026-12-11T12:21:27+08:00",
+      "slot": "12:15 档｜午间简报",
+      "content": "12 月 11 日午间｜A 股采用 11:30、港股采用 12:00 的腾讯分时。上交所、港交所和纳斯达克日历显示各市场 12 月 11 日均为交易日。美国 12 月 11 日常规时段尚未开始。\n\n早盘观察复核\n• 泡泡玛特 29 万股回购，原判断方向不明。09:30 至 12:00 从 131.80 降至 131.60 港元（−0.15%），恒指由 22044.12 升至 22190.36（+0.66%），相差约 −0.82 个百分点。记录实际表现，不计命中。此前 30 万股回购是独立事件，沿用 12 月 10 日结算。\n• 美国 11 月通胀数据，原判断对黄金 ETF 的方向不明。09:30 至 11:30 从 7.475 降至 7.449 元（−0.35%）。没有同源同点 Au99.99 报价，相对走势待核，不计命中。此前美联储加息事件 12 月 10 日 11:30 窗口的 ETF 涨幅仍为 +0.14%，低于 0.25% 阈值，原基准待核。\n\n六只标的\n• 智谱（02513）午收 418.00 港元，较昨收 +5.45%。港交所披露易及本档公开报道未查到可核实的新公司消息，涨幅暂不归因。\n• 泡泡玛特（09992）午收 131.60 港元，较昨收 −1.42%。港交所未见本档新增披露，媒体继续转述昨日的 29 万股回购。\n• 特斯拉（TSLA）纽约 12 月 10 日常规收盘 347.87 美元（−0.33%）。补录 Tesla Robotaxi 宣布迈阿密上线 Cybercab，属于既有 Robotaxi 市场增加车型，不能从收盘波动判断该消息作用。\n• 黄金ETF华安（518880）午收 7.449 元，较昨收 −3.37%。上金所 12 月 11 日延时报价页显示跟踪资产 Au99.99 为 785 元/克，页面无同步时点，不能用于相对复核。本档未查到新增停复牌公告，缺少午间 IOPV，盘中折溢价待核。\n• 中国电影（600977）午收 15.17 元，较昨收 −1.88%。补录公司公告，12 月 15 日 14:00—15:00 召开三季度业绩说明会，本次通知无新增业绩数字。\n• 中韩半导体ETF（513310）午收 3.664 元，较昨收 −3.83%。12 月 11 日管理人续发溢价风险提示，保留申请盘中临停的权利。腾讯分时显示早盘有成交，本档未核实当天新增实际临停。跟踪中证韩交所中韩半导体指数，缺少指数同点报价与午间 IOPV。昨收较昨日日终净值溢价约 8.40%，不能直接用于今天盘中。\n\n来源\n腾讯分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk09992\n恒指分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hkHSI\n黄金 ETF 分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh518880\n智谱公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n泡泡玛特公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000068054\nTesla 官方 https://www.youtube.com/watch?v=ReU-yZ01OZo\n上海黄金交易所 https://www.sge.com.cn/sjzx/yshqbg\n中国电影公告 https://static.cninfo.com.cn/finalpage/2026-12-11/1225717796.PDF\n华泰柏瑞公告全文（新浪转载） https://money.finance.sina.com.cn/fund/go.php/vAkFundInfo_JJGKXX/q/5771805.phtml\n交易日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-11&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar"
     }
   ],
   "sources": [
