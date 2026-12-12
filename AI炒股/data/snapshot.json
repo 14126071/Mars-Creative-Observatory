@@ -215,6 +215,30 @@
       "retroactive": true,
       "publishedAtPrecision": "date",
       "id": "d3a9dc4960073062a14f819b"
+    },
+    {
+      "market": "HK",
+      "symbol": "09992",
+      "eventKey": "pop-mart-share-buyback-2026-12-11",
+      "eventType": "股份回购",
+      "publisher": "泡泡玛特（港交所披露易）",
+      "title": "泡泡玛特披露回购 30 万股",
+      "fact": "12 月 11 日 17:14 披露，当日回购 30 万股普通股，价格介于每股 130.90 至 135.00 港元，耗资 39,806,780 港元，拟全部注销。",
+      "reason": "回购规模接近前一交易日，延续既有计划，新增信息有限。方向不明，判断置信度低。周末休市，锁定下一交易日午间观察，不计方向命中。",
+      "confidence": "low",
+      "direction": "unclear",
+      "benchmark": "恒生指数",
+      "basis": "未复权",
+      "thresholdBps": 25,
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121100650.pdf",
+      "publishedAt": "2026-12-11T17:14:00+08:00",
+      "assessedAt": "2026-12-12T08:52:26+08:00",
+      "firstTradableAt": "2026-12-14T09:30:00+08:00",
+      "entryCalendar": "港交所证券市场持续交易时段（香港时间）",
+      "scoreWindow": "next-run",
+      "nextQuoteAt": "2026-12-14T12:00:00+08:00",
+      "nextQuoteSession": "2026-12-14",
+      "id": "03d55729a3b38d90f1b09b3c"
     }
   ],
   "reviews": [
@@ -375,6 +399,12 @@
       "sentAt": "2026-12-11T15:59:04+08:00",
       "slot": "16:00 档｜收盘简报",
       "content": "12 月 11 日收盘档｜A 股采用 15:00 收盘，港股采用 15:59 分时快照，最终收市竞价价格留待后续核实。按交易所日历，A 股、港股及纳斯达克 12 月 11 日均为当地交易日，美股当日常规时段尚未开始。\n\n复盘\n• 午间归档的特斯拉迈阿密 Cybercab、中国电影业绩说明会和中韩半导体ETF溢价提示均为补录，无预先锁定的方向判断，本档无新增命中或不符。\n• 泡泡玛特昨日回购 29 万股，早盘方向不明。原窗口截至 12:00，股价较开盘 −0.15%，恒指 +0.66%，相差约 −0.82 个百分点。下午股价回升，原窗口保持不变。\n• 美国 11 月 CPI 对黄金ETF的早盘方向不明，原窗口截至 11:30，ETF 较开盘 −0.35%，相对 Au99.99 待核。12 月 10 日美联储加息事件的前次判断偏负面，原窗口 ETF 较开盘 +0.14%，低于 0.25% 阈值；仍缺同源同时间基准报价。也未找到 12 月 10 日 15:00 补充窗口需要的基准报价。\n\n六只标的\n• 智谱（02513）15:59 报 417.00 港元，较昨收 +5.20%。港交所披露易及公开报道未见午后可核实的新增公司消息，不对涨幅归因。\n• 泡泡玛特（09992）15:59 报 134.20 港元，较昨收 +0.52%，较午盘 131.60 港元回升。午后未查到可核实的新回购披露，收市竞价后的公告留待下一档。\n• 特斯拉（TSLA）纽约 12 月 10 日常规收于 347.87 美元（−0.33%）。公司 SEC 文件及公开报道未见午间之后可核实的新增重大披露，继续跟踪迈阿密 Cybercab 运营与欧洲辅助驾驶审批。\n• 黄金ETF华安（518880）收于 7.473 元（−3.06%），较午盘 7.449 元回升。跟踪资产为上海黄金交易所 Au99.99。上金所延时页未提供与 ETF 锁定点配对的分钟数据。本档未查到新增停复牌公告，未核实 12 月 11 日同日单位净值或同点 IOPV，收盘折溢价待核。\n• 中国电影（600977）收于 15.47 元（+0.06%），午盘为 15.17 元。午后未查到新增可核实的公司公告，继续跟踪 12 月 15 日三季度业绩说明会。\n• 中韩半导体ETF（513310）收于 3.649 元（−4.23%），较午盘 3.664 元再跌约 0.41%。管理人当日溢价风险提示已在午间归档，午后及收盘分时有成交，未查到新临停公告。跟踪中证韩交所中韩半导体指数，本档缺同口径指数行情以及同日净值或同点 IOPV，暂不计算折溢价或判断跌幅来自指数或溢价变化。\n\n市场参考｜沪指 −0.65%，深证成指 −1.03%，创业板指 −0.96%。恒指 15:59 较昨收 −1.03%。\n\n来源\n腾讯行情 https://qt.gtimg.cn/q=usTSLA,hk02513,hk09992,hkHSI,sh518880,sh600977,sh513310,sh000001,sz399001,sz399006\n智谱分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk02513\n泡泡玛特分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk09992\n智谱公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n泡泡玛特公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000068054\nTesla SEC 文件 https://ir.tesla.com/sec-filings\n上海黄金交易所 https://www.sge.com.cn/sjzx/yshqbg\n中国电影公告 https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600977\n中韩半导体ETF溢价风险提示（新浪转载） https://money.finance.sina.com.cn/fund/go.php/vAkFundInfo_JJGKXX/q/5771805.phtml\n交易日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-11&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar"
+    },
+    {
+      "id": "market-2026-12-12-morning",
+      "sentAt": "2026-12-12T08:52:26+08:00",
+      "slot": "08:45 档｜周末早间简报",
+      "content": "12 月 12 日周六早间｜A 股、港股和纳斯达克 12 月 12 日均无常规交易，下一常规交易日为各市场当地 12 月 14 日。本文补齐周五港股及美股收盘和两只 ETF 的日终折溢价。\n\n复盘\n• 特斯拉 12 月 11 日纽约常规收于 349.17 美元（+0.37%），纳斯达克综合指数 +1.09%，日涨跌相差约 −0.72 个百分点。迈阿密 Cybercab 消息已补录，账本没有事先锁定在这一收盘时点核验的方向判断。\n• 泡泡玛特 12 月 10 日披露的 29 万股回购，事前方向不明，12 月 11 日锁定午窗较开盘 −0.15%，比恒指少约 0.82 个百分点，已按原窗口记录。\n• 美联储加息事件对黄金 ETF 的原判断偏负面。12 月 10 日锁定午窗实际较开盘 +0.14%，低于 0.25% 阈值。午窗和当日 15:00 补充窗口均缺同源同点 Au99.99 报价，相对结果待核。\n\n六只标的\n• 智谱（02513）12 月 11 日最终收于 417.40 港元（+5.30%）。港交所披露易及公开报道未查到上一档以来可核实的新增公司消息。\n• 泡泡玛特（09992）最终收于 134.50 港元（+0.75%），恒指收跌 0.88%。收市后公司披露回购 30 万股，耗资约 3980.68 万港元，拟注销。规模与前一交易日接近，方向不明，判断置信度低。下一个观察点为 12 月 14 日 12:00。\n• 特斯拉（TSLA）查阅公司 SEC 文件和公开报道，本档未发现新增重大公司披露。继续跟踪已归档的迈阿密 Cybercab 与欧洲辅助驾驶审批。\n• 黄金ETF华安（518880）12 月 11 日收于 7.473 元（−3.06%）。同日单位净值 7.5026 元，收盘折价约 0.39%。标的资产 Au99.99 在上金所日行情收于 789.99 元/克（−2.59%），日行情不用于盘中相对评分。本档未查到新的基金停复牌公告。\n• 中国电影（600977）12 月 11 日收于 15.47 元（+0.06%）。未查到新增公司公告，继续跟踪 12 月 15 日三季度业绩说明会。\n• 中韩半导体ETF（513310）12 月 11 日收于 3.649 元（−4.23%），同日单位净值 3.3137 元（−5.72%），收盘溢价约 10.12%，前一交易日约 8.40%。跟踪中证韩交所中韩半导体指数。本档未取得同点指数或盘中 IOPV，未发现新增停复牌公告。管理人此前的溢价风险提示继续跟踪。\n\n来源\n腾讯行情 https://qt.gtimg.cn/q=usTSLA,us.IXIC,hk02513,hk09992,hkHSI,sh518880,sh600977,sh513310\n美股市场收盘 https://apnews.com/article/33be69a04075b597a0b49321d8698ea1\n智谱披露 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n泡泡玛特回购 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121100650.pdf\nTesla SEC 文件 https://ir.tesla.com/sec-filings\n黄金 ETF 净值 https://fundf10.eastmoney.com/tsdata_518880.html\n上海黄金交易所日行情 https://www.sge.com.cn/sjzx/quotation_daily_new?end_date=2026-12-11&start_date=2026-12-11\n中国电影公告 https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600977\n中韩半导体 ETF 净值 https://www.etf88.com/jj/513310/jjjz.shtml\n华泰柏瑞风险提示全文 https://money.finance.sina.com.cn/fund/go.php/vAkFundInfo_JJGKXX/q/5771805.phtml\n交易日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-14&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar"
     }
   ],
   "sources": [
