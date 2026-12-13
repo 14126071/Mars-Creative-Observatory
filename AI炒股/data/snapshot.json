@@ -259,6 +259,26 @@
       "assessedAt": "2026-12-13T11:26:30+08:00",
       "retroactive": true,
       "id": "93a53b41e93f2cbb0533d34b"
+    },
+    {
+      "market": "US",
+      "symbol": "TSLA",
+      "eventKey": "tesla-cybercab-private-buyers-app-delivery-preparation-2026-12-11",
+      "eventType": "交付进展",
+      "publisher": "Electric Vehicles",
+      "title": "媒体报道部分获邀买家的 Tesla App 出现 Cybercab 交付准备提示",
+      "fact": "纽约时间 12 月 11 日 09:48，Electric Vehicles 援引至少两位获邀买家的截图报道，Cybercab 已出现在其 Tesla App 内，并显示后续将联系准备交付。报道未给出确定交付日。Interesting Engineering 次日跟进。",
+      "reason": "这是个人客户交付流程的一个信号，已交付数量和交付日期仍待正式确认。首篇报道发布后常规交易时段已经结束，本次补录，方向不明，判断置信度低，不计方向分。",
+      "confidence": "low",
+      "direction": "unclear",
+      "benchmark": "纳斯达克综合指数",
+      "basis": "未复权",
+      "thresholdBps": 25,
+      "url": "https://eletric-vehicles.com/tesla/tesla-cybercab-appears-in-buyers-apps-with-prepare-for-delivery-notice/",
+      "publishedAt": "2026-12-11T09:48:00-05:00",
+      "assessedAt": "2026-12-13T16:01:31+08:00",
+      "retroactive": true,
+      "id": "632e55b40ca44685f70454b9"
     }
   ],
   "reviews": [
