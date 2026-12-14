@@ -46,8 +46,27 @@ import '../styles/ledger.css';
       <div class="sectionhead">
         <div>
           <h1 id="brief-title" tabindex="-1">持仓简报</h1>
-          <p class="help">记录股票相关消息及原始判断，下一档用实际涨跌核验。</p>
+          <p class="help">查看每档市场更新、重点消息和行情核验。</p>
         </div>
+        <button id="history-link" class="history-link" type="button" hidden>查看往期简报 ↓</button>
+      </div>
+      <section aria-labelledby="latest-title">
+        <h2 id="latest-title" class="subheading">最新简报</h2>
+        <div id="latest-brief"></div>
+      </section>
+      <section id="brief-history" class="brief-history" aria-labelledby="history-title" hidden>
+        <div class="list-heading">
+          <div>
+            <h2 id="history-title" class="subheading" tabindex="-1">往期简报</h2>
+            <p class="help">按北京时间分组，点开一档查看全文。</p>
+          </div>
+          <nav id="brief-pages" class="pagination" aria-label="往期简报分页" hidden></nav>
+        </div>
+        <div id="briefing-rows"></div>
+      </section>
+      <details class="event-history">
+        <summary>消息与复盘记录</summary>
+        <div class="list-heading">
         <div class="filters">
           <label>标的
             <span class="select-wrap"><select id="symbol"><option value="">全部标的</option></select></span>
@@ -56,9 +75,10 @@ import '../styles/ledger.css';
             <span class="select-wrap"><select id="date"><option value="">全部日期</option></select></span>
           </label>
         </div>
-      </div>
-      <div id="cards"></div>
-      <details id="briefings" open><summary>已归档简报</summary><div id="briefing-rows"></div></details>
+          <nav id="event-pages" class="pagination" aria-label="消息与复盘记录分页" hidden></nav>
+        </div>
+        <div id="cards"></div>
+      </details>
     </section>
     <section id="source-panel" aria-labelledby="sources-title" hidden>
       <div class="sectionhead">

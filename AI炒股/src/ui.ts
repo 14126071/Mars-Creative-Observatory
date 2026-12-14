@@ -2,7 +2,8 @@ type EventRow={id:string;symbol:string;market:string;title:string;fact:string;re
 type Review={eventId:string;window:string;checkedAt:string;state:string;relativeState?:string;reason?:string;stockBps?:number;benchmarkBps?:number;excessBps?:number;start?:{asOf:string;provider:string};end?:{asOf:string}};
 type Score={publisher:string;eventType:string;market:string;window:string;n:number;hits:number;misses:number;weak:number;pending:number;weight:number|null};
 type Fact={eventId:string;state:string;checkedAt:string;note:string;evidenceUrl?:string};
-type Snapshot={events:EventRow[];reviews:Review[];facts?:Fact[];briefings?:{id:string;sentAt:string;slot:string;content:string}[];sources:Score[]};
+type Briefing={id:string;sentAt:string;slot:string;content:string};
+type Snapshot={events:EventRow[];reviews:Review[];facts?:Fact[];briefings?:Briefing[];sources:Score[]};
 const WINDOW:Record<string,string>={'next-run':'下一档','same-session':'本交易日','1-session':'后 1 个交易日','3-sessions':'后 3 个交易日'};
 const STATE:Record<string,string>={hit:'吻合',miss:'不符',neutral:'幅度不足',pending:'待核验',unscored:'不评分'};
 const DIR:Record<string,string>={up:'偏正面',down:'偏负面',neutral:'中性',unclear:'方向不明'};
@@ -10,6 +11,8 @@ const confidence:Record<string,string>={high:'高',medium:'中',low:'低'};
 const dateFmt=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false});
 const dayFmt=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'});
 const fmt=(t:string)=>Number.isFinite(Date.parse(t))?dateFmt.format(new Date(t))+' 北京时间':'未知时间';
+const timeFmt=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',hour12:false});
+const briefTime=(t:string)=>timeFmt.format(new Date(t))+' 北京时间';
 const day=(t:string)=>dayFmt.format(new Date(t));
 const pct=(n:number|undefined)=>n===undefined?'—':(n>0?'+':'')+(n/100).toFixed(2)+'%';
 function el<K extends keyof HTMLElementTagNameMap>(tag:K,value?:unknown,cls?:string){
@@ -33,33 +36,103 @@ function ensure(value:unknown):Snapshot{
  return a;
 }
 let data:Snapshot={events:[],reviews:[],sources:[]};
+const latestBrief=document.querySelector('#latest-brief')!;
+const archive=document.querySelector('#briefing-rows')!;
+const history=document.querySelector<HTMLElement>('#brief-history')!;
+const historyHeading=document.querySelector<HTMLElement>('#history-title')!;
+const historyLink=document.querySelector<HTMLButtonElement>('#history-link')!;
+historyLink.addEventListener('click',()=>historyHeading.focus());
+
+function createPager(id:string,renderPage:()=>void){
+ const nav=document.querySelector<HTMLElement>(id)!;
+ const prev=el('button','上一页');
+ const next=el('button','下一页');
+ const status=el('span');
+ status.setAttribute('aria-live','polite');
+ nav.append(prev,status,next);
+ let page=1, pages=1;
+ function move(step:number){
+   if(page+step<1||page+step>pages)return;
+   page+=step;
+   renderPage();
+ }
+ prev.type=next.type='button';
+ prev.addEventListener('click',()=>move(-1));
+ next.addEventListener('click',()=>move(1));
+ return {
+   reset(){page=1;},
+   slice<T>(items:T[],size:number){
+     pages=Math.max(1,Math.ceil(items.length/size));
+     page=Math.min(page,pages);
+     nav.hidden=pages===1;
+     status.textContent=page+' / '+pages+' 页';
+     prev.setAttribute('aria-disabled',String(page===1));
+     next.setAttribute('aria-disabled',String(page===pages));
+     return items.slice((page-1)*size,page*size);
+   }
+ };
+}
+const briefPager=createPager('#brief-pages',renderBriefs);
+const eventPager=createPager('#event-pages',renderEvents);
 function loadSnapshot(next:Snapshot,label:string){
  data=next;dataset.textContent=label;
+ briefPager.reset();eventPager.reset();
  s.replaceChildren(new Option('全部标的',''),...[...new Set(data.events.map(r=>r.symbol))].sort().map(x=>new Option(x,x)));
  d.replaceChildren(new Option('全部日期',''),...[...new Set(data.events.map(r=>day(r.assessedAt)))].sort().reverse().map(x=>new Option(x,x)));
  render();
 }
-function render(){
- const archive=document.querySelector<HTMLDivElement>('#briefing-rows')!;
- archive.replaceChildren();
- const saved=Array.isArray(data.briefings)?data.briefings.filter(b=>b && typeof b.content==='string'):[];
- for(const b of saved.sort((a,b)=>Date.parse(b.sentAt)-Date.parse(a.sentAt))){
-   const article=el('article',undefined,'entry');
-   const content=el('p',undefined,'plaintext');
-   for(const [index,part] of b.content.split(/(https?:[^\s]+)/g).entries()){
-     if(index%2===0){content.append(part);continue;}
+function briefContent(raw:string){
+ const content=el('div',undefined,'brief-copy');
+ for(const paragraph of raw.trim().split(/\r?\n\s*\r?\n/)){
+   const block=el('p',undefined,'plaintext');
+   for(const [index,part] of paragraph.split(/(https?:[^\s]+)/g).entries()){
+     if(index%2===0){block.append(part);continue;}
      const link=el('a',part);
      link.href=part;link.rel='noopener noreferrer';link.target='_blank';
-     content.append(link);
+     block.append(link);
    }
-   article.append(el('h3',(b.slot||'简报')+' · '+fmt(b.sentAt)),content);
-   archive.append(article);
+   content.append(block);
  }
- if(!saved.length)archive.append(el('p','暂无已归档简报。','help'));
+ return content;
+}
+function renderBriefs(){
+ const saved=Array.isArray(data.briefings)?data.briefings.filter(b=>b && typeof b.content==='string' && Number.isFinite(Date.parse(b.sentAt))):[];
+ saved.sort((a,b)=>Date.parse(b.sentAt)-Date.parse(a.sentAt));
+ const [latest,...older]=saved;
+ latestBrief.replaceChildren();
+ if(latest){
+   const article=el('article',undefined,'entry featured-brief');
+   article.append(el('h3',latest.slot||'简报'),el('p',day(latest.sentAt)+' · '+briefTime(latest.sentAt),'help'),briefContent(latest.content));
+   latestBrief.append(article);
+ }else{
+   latestBrief.append(el('p','暂无简报。','help'));
+ }
+ history.hidden=historyLink.hidden=older.length===0;
+ const byDay=new Map<string,Briefing[]>();
+ for(const brief of older){
+   const date=day(brief.sentAt);
+   if(!byDay.has(date))byDay.set(date,[]);
+   byDay.get(date)!.push(brief);
+ }
+ archive.replaceChildren();
+ for(const [date,briefs] of briefPager.slice([...byDay],5)){
+   const group=el('section',undefined,'brief-day');
+   group.append(el('h3',date));
+   for(const brief of briefs){
+     const item=el('details',undefined,'brief-item');
+     const summary=el('summary');
+     summary.append(el('span',brief.slot||'简报'),el('small',briefTime(brief.sentAt)));
+     item.append(summary,briefContent(brief.content));
+     group.append(item);
+   }
+   archive.append(group);
+ }
+}
+function renderEvents(){
  const rows=data.events.filter(r=>(!s.value||s.value===r.symbol)&&(!d.value||d.value===day(r.assessedAt))).sort((a,b)=>Date.parse(b.assessedAt)-Date.parse(a.assessedAt));
  eventsPane.replaceChildren();
  if(!rows.length)eventsPane.append(el('p',data.events.length?'没有符合条件的记录。':'暂无已归档的标的判断。','help'));
- for(const e of rows){
+ for(const e of eventPager.slice(rows,10)){
    const article=el('article',undefined,'entry');
    const meta=el('div',undefined,'meta');
    meta.append(el('span',e.symbol,'badge'),el('span',fmt(e.assessedAt)),el('span',(DIR[e.direction]||'方向不明')+' · 判断置信度：'+(confidence[e.confidence]||'未知')));
@@ -88,6 +161,8 @@ function render(){
    });
    list.append(...has);article.append(list);eventsPane.append(article);
  }
+}
+function renderSources(){
  body.replaceChildren();
  for(const b of data.sources){
    const tr=el('tr');
@@ -96,7 +171,17 @@ function render(){
  }
  if(!data.sources.length){const tr=el('tr'),td=el('td','暂无可评分来源。');td.colSpan=7;tr.append(td);body.append(tr);}
 }
-s.addEventListener('change',render);d.addEventListener('change',render);
+function render(){
+ renderBriefs();
+ renderEvents();
+ renderSources();
+}
+function filterEvents(){
+ eventPager.reset();
+ renderEvents();
+}
+s.addEventListener('change',filterEvents);
+d.addEventListener('change',filterEvents);
 const fileInput=document.querySelector<HTMLInputElement>('#file')!;
 let importStarted=false;
 fileInput.addEventListener('change',async ()=>{

@@ -165,9 +165,41 @@ tbody tr:last-child td { border-bottom: 0; }
 .plaintext { white-space: pre-wrap; overflow-wrap: anywhere; }
 summary { cursor: pointer; color: var(--accent); padding: 7px 0; }
 
+.subheading { margin: 0; font: 600 24px/1.4 var(--serif); }
+.history-link, .pagination button {
+  cursor: pointer;
+  color: var(--accent);
+  background: var(--ivory);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 8px 12px;
+  font: 500 14px/1.5 var(--ui);
+}
+.history-link:hover, .pagination button:not([aria-disabled="true"]):hover { border-color: var(--accent); }
+.featured-brief { border-top: 3px solid var(--accent); }
+.featured-brief h3 { margin-top: 0; }
+.brief-copy { max-width: 76ch; margin-top: 16px; }
+.brief-copy p { margin: 0 0 1em; }
+.brief-copy p:last-child { margin-bottom: 0; }
+.brief-copy a { font-size: .9em; }
+.brief-history, .event-history { margin-top: 32px; }
+.list-heading { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.list-heading p { margin: 4px 0 0; }
+.pagination { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 14px; }
+.pagination button[aria-disabled="true"] { opacity: .62; cursor: default; }
+.brief-day { margin-top: 16px; padding: 12px 20px; border: 1px solid var(--line); border-radius: 10px; background: var(--ivory); }
+.brief-day h3 { margin: 0 0 5px; font-size: 19px; }
+.brief-item { border-top: 1px solid var(--line); }
+.brief-item summary { padding: 10px 0; }
+.brief-item summary small { margin-left: 12px; }
+.brief-item .brief-copy { margin: 0 0 16px; }
+.event-history { border-top: 1px solid var(--line); }
+.event-history > summary { font: 600 22px/1.4 var(--serif); padding: 16px 0; }
+
 @media (max-width: 600px) {
   .topbar-inner, .journal-content { width: calc(100% - 32px); }
   .channel-trigger { font-size: 21px; }
   .journal-content { padding-top: 18px; }
   .entry { padding: 16px; }
+  .brief-day { padding-inline: 14px; }
 }
