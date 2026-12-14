@@ -118,7 +118,7 @@ h3 { font-size: clamp(20px, 3vw, 25px); margin: .55rem 0; }
   padding-bottom: 18px;
   border-bottom: 1px solid var(--line);
 }
-.sectionhead h1 { font-size: clamp(34px, 6vw, 54px); line-height: 1.25; }
+.sectionhead h2 { margin: 0; font: 600 clamp(28px, 4vw, 36px)/1.25 var(--serif); }
 .sectionhead p { margin: 7px 0 0; }
 .filters { display: flex; gap: 10px; max-width: 100%; }
 .filters label { display: grid; min-width: 0; gap: 4px; color: var(--muted); font-size: 13px; }
@@ -202,4 +202,29 @@ summary { cursor: pointer; color: var(--accent); padding: 7px 0; }
   .journal-content { padding-top: 18px; }
   .entry { padding: 16px; }
   .brief-day { padding-inline: 14px; }
+}
+
+.journal-content { --cover-night: #35271e; --cover-shade: #35271eee; --cover-label: #f1d4a7; --cover-accent: var(--accent); }
+.space-views + .data-bar { margin-top: 14px; }
+
+.space-cover {
+  position: relative; isolation: isolate; display: grid; align-items: center;
+  min-height: clamp(260px, 29vw, 370px); overflow: hidden;
+  background: var(--cover-night); color: #fff8ef;
+}
+.space-cover img, .space-cover::after { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.space-cover img { object-fit: cover; object-position: center; }
+.space-cover::after { content: ''; background: linear-gradient(90deg, var(--cover-shade), transparent 85%); }
+.space-cover-copy { padding: 32px clamp(23px, 5vw, 64px); }
+.space-cover-copy p { margin: 0; font-size: 16px; line-height: 1.65; }
+.space-cover-copy p:first-child { color: var(--cover-label); letter-spacing: .14em; font-size: 14px; }
+.space-cover h1 { margin: 3px 0 10px; font: 600 clamp(68px, 8.2vw, 112px)/1.12 var(--serif); letter-spacing: .07em; }
+.space-views { display: flex; column-gap: clamp(15px, 3vw, 36px); flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+.space-views a { padding: 14px 0 11px; color: var(--muted); font: 500 15px/1.65 var(--ui); border-bottom: 2px solid transparent; text-decoration: none; }
+.space-views a:hover, .space-views a[aria-current] { color: var(--cover-accent); border-bottom-color: var(--cover-accent); }
+.space-views a[aria-current] { font-weight: 650; }
+@media (max-width: 550px) {
+  .space-cover img { object-position: 58% center; }
+  .space-cover::after { background: linear-gradient(90deg, var(--cover-shade), transparent 145%); }
+  .space-views a { font-size: 14px; }
 }

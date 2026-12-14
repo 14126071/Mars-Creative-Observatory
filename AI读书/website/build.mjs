@@ -75,7 +75,7 @@ for (const dir of await fs.readdir(path.join(root, 'books'), { withFileTypes: tr
 await fs.mkdir(path.join(dist, 'assets'), { recursive: true });
 // A separately supplied font is optional; clean builds use the system serif stack.
 if (process.env.KAMI_FONT_PATH) await fs.copyFile(process.env.KAMI_FONT_PATH, path.join(dist, 'assets/kami.ttf'));
-for (const name of ['index.html', 'app.js', 'city.svg']) await fs.copyFile(path.join(root, 'website', name), path.join(dist, name));
+for (const name of ['index.html', 'app.js', 'city.svg', 'earth-cover.jpg']) await fs.copyFile(path.join(root, 'website', name), path.join(dist, name));
 let css = await fs.readFile(path.join(root, 'website/style.css'), 'utf8');
 if (!process.env.KAMI_FONT_PATH) css = css.replace(/^@font-face\{[^}]+\}\s*/, '');
 await fs.writeFile(path.join(dist, 'style.css'), css);

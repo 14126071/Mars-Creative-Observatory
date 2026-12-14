@@ -18,7 +18,7 @@ a { color: inherit; text-decoration: none; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 h1, h2, h3 { margin: 0; font: 600 1.5rem/1.35 var(--serif); }
 p { margin: 0; }
-.shell { width: min(100% - 48px, 1160px); margin: 0 auto; }
+.shell { width: min(100% - 48px, 1120px); margin: 0 auto; }
 
 .topbar { background: var(--night); color: var(--light); }
 .topbar-inner { display: flex; align-items: center; gap: clamp(14px, 3.5vw, 36px); min-height: 60px; }
@@ -55,7 +55,7 @@ main.shell { padding: 28px 0 64px; }
   .drawers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 550px) {
-  .shell { width: calc(100% - 28px); }
+  .shell { width: calc(100% - 32px); }
   main.shell { padding-top: 14px; }
   .topbar a { font-size: 19px; }
   .hero img { object-position: 58% center; }
@@ -63,4 +63,14 @@ main.shell { padding: 28px 0 64px; }
   .views a { font-size: 14px; }
   .drawers { gap: 10px; }
   .drawers a { padding: 14px; }
+}
+
+.workflow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding: 0; margin: 16px 0 28px; list-style: none; }
+.workflow a { position: relative; display: grid; gap: 6px; height: 100%; padding: 18px 44px 18px 20px; border: 1px solid var(--line); border-left: 3px solid var(--accent); background: #ead6c9; }
+.workflow a:hover { background: var(--surface); border-color: var(--accent); }
+.workflow span { position: absolute; top: 18px; right: 18px; color: var(--accent); }
+.workflow p { color: var(--muted); font-size: 14px; }
+.panel .materials-title { font-size: 24px; }
+@media (max-width: 550px) {
+  .workflow { grid-template-columns: 1fr; gap: 10px; }
 }

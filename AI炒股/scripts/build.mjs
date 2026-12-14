@@ -9,4 +9,5 @@ html=html.replace('</head>',()=>'<style>'+css+'</style></head>')
 await mkdir('dist',{recursive:true});
 await writeFile('dist/index.html',html);
 await copyFile('data/snapshot.json','dist/snapshot.json');
+await copyFile('src/venus-cover.jpg','dist/venus-cover.jpg');
 console.log('dist/：已构建页面并复制公开快照');

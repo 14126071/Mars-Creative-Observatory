@@ -217,7 +217,7 @@ if(location.protocol==='http:'||location.protocol==='https:'){
  });
 }
 
-const tabs=document.querySelectorAll<HTMLAnchorElement>('#market-channels a');
+const tabs=document.querySelectorAll<HTMLAnchorElement>('#market-channels a, #market-views a');
 const briefs=document.querySelector<HTMLElement>('#brief-panel')!;
 const sources=document.querySelector<HTMLElement>('#source-panel')!;
 
@@ -230,7 +230,7 @@ function showPage(focusHeading=false){
    else tab.removeAttribute('aria-current');
  }
  const active=sources.hidden?briefs:sources;
- const heading=active.querySelector('h1')!;
+ const heading=active.querySelector('h2')!;
  document.title=heading.textContent+' · 知间';
  if(focusHeading){
    window.scrollTo(0,0);

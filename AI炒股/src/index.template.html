@@ -30,11 +30,12 @@ import '../styles/ledger.css';
         </div>
       </div>
       <div class="channel-group">
-        <button class="channel-trigger" type="button" aria-expanded="false" aria-controls="studio-channels">影间</button>
+        <button class="channel-trigger" type="button" aria-expanded="false" aria-controls="studio-channels">指间</button>
         <div id="studio-channels" class="channel-menu" hidden>
           <a href="../../AI影像/index.html">创作总览</a>
           <a href="../../AI影像/index.html#characters">角色</a>
           <a href="../../AI影像/index.html#story">剧情</a>
+          <a href="../../AI影像/index.html#storyboard">漫画故事板</a>
           <a href="../../AI影像/index.html#images">绘图</a>
           <a href="../../AI影像/index.html#video">视频</a>
         </div>
@@ -42,6 +43,18 @@ import '../styles/ledger.css';
     </nav>
   </header>
   <main class="journal-content">
+    <header class="space-cover">
+      <img src="./venus-cover.jpg" alt="" fetchpriority="high">
+      <div class="space-cover-copy">
+        <p>市场观察</p>
+        <h1>知间</h1>
+        <p>持仓简报、市场消息与行情复盘。</p>
+      </div>
+    </header>
+    <nav id="market-views" class="space-views" aria-label="知间分类">
+      <a href="#briefs" aria-current="page">持仓简报</a>
+      <a href="#sources">来源复盘</a>
+    </nav>
     <div class="data-bar">
       <a class="home-link" href="../../index.html"><span aria-hidden="true">←</span> 返回首页</a>
       <span id="dataset" class="badge">未加载数据</span>
@@ -55,7 +68,7 @@ import '../styles/ledger.css';
     <section id="brief-panel" aria-labelledby="brief-title">
       <div class="sectionhead">
         <div>
-          <h1 id="brief-title" tabindex="-1">持仓简报</h1>
+          <h2 id="brief-title" tabindex="-1">持仓简报</h2>
           <p class="help">查看每档市场更新、重点消息和行情核验。</p>
         </div>
         <button id="history-link" class="history-link" type="button" hidden>查看往期简报 ↓</button>
@@ -93,7 +106,7 @@ import '../styles/ledger.css';
     <section id="source-panel" aria-labelledby="sources-title" hidden>
       <div class="sectionhead">
         <div>
-          <h1 id="sources-title" tabindex="-1">来源复盘</h1>
+          <h2 id="sources-title" tabindex="-1">来源复盘</h2>
           <p class="help">按来源、事件类型、市场和观察窗口分组。</p>
         </div>
       </div>

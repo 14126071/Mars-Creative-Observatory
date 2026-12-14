@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#291c18">
   <meta name="robots" content="noindex,nofollow">
-  <title>影间 · 创作总览</title>
+  <title>指间 · 创作总览</title>
   <link rel="stylesheet" href="./studio.css">
   <script type="module" src="./studio.js"></script>
 </head>
@@ -14,7 +14,7 @@
     <nav class="shell topbar-inner" aria-label="空间导航">
       <a href="../AI炒股/dist/index.html#briefs">知间</a>
       <a href="../AI读书/website/dist/index.html">纸间</a>
-      <a class="active" href="#overview" aria-current="page">影间</a>
+      <a class="active" href="#overview" aria-current="page">指间</a>
       <a class="home-link" href="../index.html">← 返回首页</a>
     </nav>
   </header>
@@ -23,19 +23,25 @@
       <img src="./mars-cover.jpg" alt="" width="2172" height="724" fetchpriority="high">
       <div class="hero-copy">
         <p>AI 影像创作</p>
-        <h1>影间</h1>
-        <p>角色、剧情、绘图与视频的草稿箱。</p>
+        <h1>指间</h1>
+        <p>从角色和剧情出发，做成漫画故事板与短视频。</p>
       </div>
     </header>
-    <nav class="views" aria-label="影间分类">
+    <nav class="views" aria-label="指间分类">
       <a href="#overview" aria-current="page">创作总览</a>
       <a href="#characters">角色</a>
       <a href="#story">剧情</a>
+      <a href="#storyboard">漫画故事板</a>
       <a href="#images">绘图</a>
       <a href="#video">视频</a>
     </nav>
     <section class="panel" id="overview" aria-labelledby="overview-title">
-      <h2 id="overview-title" tabindex="-1">创作草稿箱</h2>
+      <h2 id="overview-title" tabindex="-1">创作流程</h2>
+      <ol class="workflow">
+        <li><a href="#storyboard"><h3>漫画故事板</h3><p>把角色和剧情拆成连续画格，整理成小红书等平台的图文稿。</p><span aria-hidden="true">↗</span></a></li>
+        <li><a href="#video"><h3>从故事板到视频</h3><p>用同一版故事板制作分镜和短片，准备抖音等平台的发布素材。</p><span aria-hidden="true">↗</span></a></li>
+      </ol>
+      <h2 class="materials-title">创作草稿箱</h2>
       <ul class="drawers">
         <li><a href="#characters"><h3>角色</h3><span aria-hidden="true">↗</span><p>人物设定、形象参考与造型版本</p></a></li>
         <li><a href="#story"><h3>剧情</h3><span aria-hidden="true">↗</span><p>故事梗概、场景大纲与分镜设想</p></a></li>
@@ -51,13 +57,17 @@
       <h2 id="story-title" tabindex="-1">剧情草稿</h2>
       <p class="empty">暂无剧情草稿。可从故事梗概或一场戏开始。</p>
     </section>
+    <section class="panel category" id="storyboard" aria-labelledby="storyboard-title" hidden>
+      <h2 id="storyboard-title" tabindex="-1">漫画故事板</h2>
+      <p class="empty">暂无故事板。每格可记录角色、场景、画面、对白与图片版本，供图文排版和视频改编共用。</p>
+    </section>
     <section class="panel category" id="images" aria-labelledby="images-title" hidden>
       <h2 id="images-title" tabindex="-1">绘图草稿</h2>
       <p class="empty">暂无绘图草稿。这里用于整理构图参考、提示词和出图版本。</p>
     </section>
     <section class="panel category" id="video" aria-labelledby="video-title" hidden>
       <h2 id="video-title" tabindex="-1">视频草稿</h2>
-      <p class="empty">暂无视频草稿。这里用于整理分镜、镜头设定和试片。</p>
+      <p class="empty">暂无视频草稿。从一版漫画故事板出发，整理对应的镜头、时长、声音和试片。</p>
     </section>
   </main>
 </body>
