@@ -345,6 +345,46 @@
       "publishedAt": "2026-12-10T18:38:06+08:00",
       "retroactive": true,
       "id": "0b8295cf4412bb686503cbc0"
+    },
+    {
+      "market": "HK",
+      "symbol": "09992",
+      "assessedAt": "2026-12-14T16:03:47+08:00",
+      "direction": "unclear",
+      "confidence": "low",
+      "basis": "未复权",
+      "benchmark": "恒生指数",
+      "thresholdBps": 25,
+      "retroactive": true,
+      "eventKey": "pop-mart-ny-fifth-ave-flagship-announcement-2026-12",
+      "eventType": "门店拓展",
+      "publisher": "POP MART（Business Wire 新闻稿转载）",
+      "title": "泡泡玛特公布纽约第五大道旗舰店开业日期",
+      "fact": "公司新闻稿称，美国首家全球旗舰店位于纽约第五大道 680 号，计划于当地 12 月 18 日 10:00 开业。该稿 12 月 11 日美东 13:33 发布。",
+      "reason": "开店扩展美国线下渠道，营收与盈利贡献尚待经营数据确认。公告后港股已有交易，本档补录，不计分。",
+      "url": "https://www.streetinsider.com/Business%2BWire/POP%2BMART%2Bto%2BOpen%2BFirst%2BU.S.%2BGlobal%2BFlagship%2Bon%2BFifth%2BAvenue%2Bin%2BNew%2BYork%2BCity/27466631.html",
+      "publishedAt": "2026-12-11T13:33:00-05:00",
+      "id": "599c02aa46fd42fda28c6838"
+    },
+    {
+      "market": "HK",
+      "symbol": "09992",
+      "assessedAt": "2026-12-14T16:03:47+08:00",
+      "direction": "unclear",
+      "confidence": "low",
+      "basis": "未复权",
+      "benchmark": "恒生指数",
+      "thresholdBps": 25,
+      "retroactive": true,
+      "eventKey": "pop-mart-heytea-skullpanda-collaboration-2026-12",
+      "eventType": "品牌联名",
+      "publisher": "香港文汇报及泡泡玛特官方微博",
+      "title": "喜茶与泡泡玛特 SKULLPANDA 联名计划 12 月 15 日上线",
+      "fact": "香港文汇报 12 月 13 日 16:00 报道双方的联名产品和周边将于 12 月 15 日上线。泡泡玛特官方微博 12 月 14 日 10:00 确认覆盖饮品、周边及包装。",
+      "reason": "联名可能扩大 IP 曝光，商业分成和销售增量均未披露。消息发布后已经交易，本档补录，不计分。",
+      "url": "https://www.wenweipo.com/s/202612/13/AP6b1e25fae4b028ec0197e52c.html",
+      "publishedAt": "2026-12-13T16:00:00+08:00",
+      "id": "63c4da67311ef5ad4872234b"
     }
   ],
   "reviews": [
@@ -559,6 +599,12 @@
       "sentAt": "2026-12-14T12:22:13+08:00",
       "slot": "12:15 档｜午间简报",
       "content": "12 月 14 日午间｜A 股取 11:30，港股取 12:00。按各市场交易日历，12 月 14 日为沪市、港股及纳斯达克当地交易日，美股常规时段尚未开始。\n\n复盘\n• 泡泡玛特 12 月 11 日收市后披露回购 30 万股。原判断方向不明。锁定窗口内股价从 134.90 升至 140.20 港元（+3.93%），同期恒指 −0.55%，相差约 +4.48 个百分点。行情已核实，原判断无明确方向，不计命中。\n• 中韩半导体ETF的 12 月 14 日溢价风险提示，原判断方向不明。锁定窗口内 ETF 从 3.748 降至 3.679 元（−1.84%），较昨收上涨 0.82%。缺同源同点的标的指数起止报价，相对表现待核，原判断不计命中。\n• 黄金ETF加息事件仍缺 12 月 10 日锁定时点的同源 Au99.99 分时。ETF 原窗实际 +0.14%，低于阈值，相对结果待核。\n\n六只标的\n• 智谱（02513）午收 416.20 港元，较昨收 −0.29%。港交所未见本档新增公司公告。盘前已归档的采购消息无经核实的新进展。\n• 泡泡玛特（09992）午收 140.20 港元，较昨收 +4.24%。午间未见新公司公告。证券之星此前转引的著作权纠纷开庭安排仍待核实进展，暂无经核实裁判结果，午盘涨幅暂不归因。\n• 特斯拉（TSLA）最近常规收盘为纽约 12 月 11 日的 349.17 美元（+0.37%）。本档未见新的重大 SEC 披露，继续跟踪欧委会 12 月 15 日驾驶辅助系统议程。\n• 黄金ETF华安（518880）午收 7.568 元，较昨收 +1.27%。上金所延时报价页面显示 Au99.99 为 799.90 元/克，未确认与 11:30 同点。无新增停复牌公告，午间 IOPV 未核实，盘中折溢价待核。\n• 中国电影（600977）午收 15.33 元，较昨收 −0.90%。上交所未见本档新增公司公告，继续跟踪 12 月 15 日三季度业绩说明会。\n• 中韩半导体ETF（513310）午收 3.679 元。上交所及管理人公开信息未见本档新停牌公告，9:30 和上午分时有成交。跟踪中证韩交所中韩半导体指数，未核实同点指数行情或 IOPV。上周五按同日净值计算收盘溢价 10.12%，今日午间溢价待核。\n\n来源\n腾讯行情 https://qt.gtimg.cn/q=usTSLA,hk02513,hk09992,hkHSI,sh518880,sh600977,sh513310\n泡泡玛特分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk09992\n恒指分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hkHSI\n中韩半导体ETF分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh513310\n智谱公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n泡泡玛特公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000068054\n开庭安排报道 https://stock.stockstar.com/RB2026121100041947.shtml\nTesla SEC 文件 https://ir.tesla.com/sec-filings\n上金所延时行情 https://www.sge.com.cn/sjzx/yshqbg?ad_check=1\n中国电影公告 https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600977\n中韩半导体ETF风险提示 https://pdf.dfcfw.com/pdf/H2_AN202612131832674238_1.pdf\n上交所日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-14&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar"
+    },
+    {
+      "id": "market-2026-12-14-close",
+      "sentAt": "2026-12-14T16:03:47+08:00",
+      "slot": "16:00 档｜收盘简报",
+      "content": "12 月 14 日收盘档｜A 股取 15:00 收盘，港股取 15:59 分时，收市竞价结果留待后续核验。沪市、港股和纳斯达克 12 月 14 日均为当地交易日，美股当日常规时段尚未开始。\n\n复盘\n• 午间档无锁定在本档的新增方向判断。泡泡玛特 30 万股回购的锁定午窗实际 +3.93%，跑赢同期恒指约 4.48 个百分点。中韩半导体ETF溢价提示锁定午窗实际 −1.84%，指数同点报价仍缺。两条原判断方向不明，不计方向命中。\n• 黄金ETF的 12 月 10 日美联储加息事件原判断偏负面，锁定午窗涨幅 +0.14%，低于 0.25% 门槛。缺同源同点 Au99.99 分时，原窗与补充窗口的相对表现继续待核。\n\n六只标的\n• 智谱（02513）15:59 报 452.00 港元，较昨收 +8.29%，午盘为 416.20 港元。港交所公告未见新公司披露。媒体报道瑞银调整其目标价和收入预测，属于券商观点。午后涨幅无法归因于单一消息。\n• 泡泡玛特（09992）15:59 报 138.10 港元，较昨收 +2.68%，较午盘 140.20 港元回落。补录纽约第五大道旗舰店计划于当地 12 月 18 日开业，以及与喜茶的 SKULLPANDA 联名计划于 12 月 15 日上线。消息此前已公开，本档没有据已发生的行情追加方向判断。未见新增回购披露。\n• 特斯拉（TSLA）纽约 12 月 11 日常规收盘 349.17 美元（+0.37%）。本档未查到可核实的新增重大公司公告，继续跟踪 12 月 15 日欧盟驾驶辅助系统议程。\n• 黄金ETF华安（518880）收于 7.574 元（+1.35%）。上金所当天延时页面显示 Au99.99 报 797.49 元/克，未确认与 15:00 同点。未见新增停复牌公告。截至本档未核实当日份额净值或同点 IOPV，收盘折溢价待核。\n• 中国电影（600977）收于 15.20 元（−1.75%），午盘为 15.33 元。本档未见新增公司公告，继续跟踪 12 月 15 日三季度业绩说明会。\n• 中韩半导体ETF（513310）收于 3.663 元（+0.38%），较午盘 3.679 元回落。下午和收盘均有分时成交，本档未发现新停牌公告。跟踪中证韩交所中韩半导体指数，当日净值和同步 IOPV 尚未核实，无法确认收盘溢价变化。\n\n市场参考｜沪指 +0.10%，深证成指 +0.60%，创业板指 +0.25%，恒指 15:59 较昨收 +0.40%。\n\n来源\n腾讯行情 https://qt.gtimg.cn/q=usTSLA,hk02513,hk09992,hkHSI,sh518880,sh600977,sh513310,sh000001,sz399001,sz399006\n智谱分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk02513\n智谱公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n瑞银研报报道 https://finance.sina.com.cn/stock/hkstock/hkyx/2026-12-14/doc-inkeahet4764110.shtml\n泡泡玛特分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk09992\n泡泡玛特公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000068054\n泡泡玛特纽约旗舰店 https://www.streetinsider.com/Business%2BWire/POP%2BMART%2Bto%2BOpen%2BFirst%2BU.S.%2BGlobal%2BFlagship%2Bon%2BFifth%2BAvenue%2Bin%2BNew%2BYork%2BCity/27466631.html\n喜茶联名 https://www.wenweipo.com/s/202612/13/AP6b1e25fae4b028ec0197e52c.html\nTesla SEC 文件 https://ir.tesla.com/sec-filings\n上金所延时行情 https://www.sge.com.cn/h5_sjzx/yshq\n中国电影业绩说明会公告 https://static.cninfo.com.cn/finalpage/2026-12-11/1225717796.PDF\n中韩半导体ETF风险提示 https://pdf.dfcfw.com/pdf/H2_AN202612131832674238_1.pdf\n上交所日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-14&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar"
     }
   ],
   "sources": [
