@@ -9,6 +9,7 @@ const root = import.meta.dirname;
 const sites = new Map([
   ['/AI炒股/dist/', join(root, 'AI炒股/dist')],
   ['/AI读书/website/dist/', join(root, 'AI读书/website/dist')],
+  ['/AI影像/', join(root, 'AI影像/site')],
 ]);
 const types = new Map([
   ['.html', 'text/html; charset=utf-8'],
@@ -17,6 +18,8 @@ const types = new Map([
   ['.json', 'application/json; charset=utf-8'],
   ['.svg', 'image/svg+xml'],
   ['.png', 'image/png'],
+  ['.jpg', 'image/jpeg'],
+  ['.jpeg', 'image/jpeg'],
   ['.jpg', 'image/jpeg'],
   ['.jpeg', 'image/jpeg'],
   ['.webp', 'image/webp'],

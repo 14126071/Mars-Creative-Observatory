@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
-  <title>知间与纸间</title>
+  <title>知间 · 纸间 · 影间</title>
   <style>
 :root {
   --venus: #f4ece0;
   --earth: #426a91;
+  --mars: #713b31;
   --serif: 'Songti SC', STSong, 'Noto Serif CJK SC', Georgia, serif;
   --ui: -apple-system, BlinkMacSystemFont, 'PingFang SC', system-ui, sans-serif;
 }
@@ -45,6 +46,11 @@ h3 { font-size: clamp(20px, 3vw, 25px); margin: .55rem 0; }
   --cover-light: var(--earth);
   --cover-ink: #fffaf3;
 }
+.home:has(#studio-space:checked) {
+  --cover: #2b1c18;
+  --cover-light: var(--mars);
+  --cover-ink: #fff2e5;
+}
 .cover {
   width: min(100%, 1140px);
   min-height: min(690px, calc(100svh - 60px));
@@ -59,8 +65,8 @@ h3 { font-size: clamp(20px, 3vw, 25px); margin: .55rem 0; }
 .switcher {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  width: 216px;
+  grid-template-columns: repeat(3, 1fr);
+  width: min(300px, 100%);
   min-width: 0;
   margin: 0;
   padding: 4px;
@@ -81,15 +87,18 @@ h3 { font-size: clamp(20px, 3vw, 25px); margin: .55rem 0; }
 .switch-thumb {
   position: absolute;
   inset: 4px auto 4px 4px;
-  width: calc(50% - 4px);
+  width: calc((100% - 8px) / 3);
   background: var(--cover-ink);
   border-radius: inherit;
   transition: transform .24s ease;
 }
 #reading-space:checked ~ .switch-thumb { transform: translateX(100%); }
+#studio-space:checked ~ .switch-thumb { transform: translateX(200%); }
 .space { min-width: 0; }
-.reading, .cover:has(#reading-space:checked) .market { display: none; }
-.cover:has(#reading-space:checked) .reading { display: block; }
+.space { display: none; }
+.cover:has(#market-space:checked) .market,
+.cover:has(#reading-space:checked) .reading,
+.cover:has(#studio-space:checked) .studio { display: block; }
 .space-label { margin: 0; font-size: 14px; letter-spacing: .24em; }
 .space h1 { font-size: clamp(76px, 15vw, 158px); line-height: 1.22; letter-spacing: .08em; text-indent: .08em; }
 .space-description { font-size: clamp(15px, 3vw, 19px); margin: 9px 0 30px; }
@@ -124,6 +133,8 @@ h3 { font-size: clamp(20px, 3vw, 25px); margin: .55rem 0; }
       <label for="market-space">知间</label>
       <input class="sr-only" type="radio" name="space" id="reading-space">
       <label for="reading-space">纸间</label>
+      <input class="sr-only" type="radio" name="space" id="studio-space">
+      <label for="studio-space">影间</label>
       <span class="switch-thumb" aria-hidden="true"></span>
     </fieldset>
     <div class="space market">
@@ -138,12 +149,17 @@ h3 { font-size: clamp(20px, 3vw, 25px); margin: .55rem 0; }
       <p class="space-description">读书笔记与专题记录</p>
       <a class="enter" href="./AI读书/website/dist/index.html">进入纸间 <span aria-hidden="true">↗</span></a>
     </div>
+    <div class="space studio">
+      <p class="space-label">影像创作</p>
+      <h1 tabindex="-1">影间</h1>
+      <p class="space-description">角色、剧情与 AI 影像草稿</p>
+      <a class="enter" href="./AI影像/index.html">进入影间 <span aria-hidden="true">→</span></a>
+    </div>
   </div>
 </main>
 <script>
 const switcher=document.querySelector('.switcher');
-const marketSpace=document.querySelector('#market-space');
-const readingSpace=document.querySelector('#reading-space');
+const spaces=[...switcher.querySelectorAll('input[name=space]')];
 let startX=null;
 let swiped=false;
 switcher.addEventListener('pointerdown',e=>{
@@ -157,7 +173,9 @@ switcher.addEventListener('pointerup',e=>{
  startX=null;
  if(Math.abs(distance)<24)return;
  swiped=true;
- (distance>0?readingSpace:marketSpace).checked=true;
+ const index=spaces.findIndex(space=>space.checked);
+ const nextIndex=Math.min(spaces.length-1,Math.max(0,index+Math.sign(distance)));
+ spaces[nextIndex].checked=true;
 });
 switcher.addEventListener('pointercancel',()=>{startX=null;});
 switcher.addEventListener('click',e=>{

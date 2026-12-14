@@ -12,4 +12,6 @@ for (const site of ['AI炒股/dist', 'AI读书/website/dist']) {
   await cp(join(root, site), join(output, site), { recursive: true });
 }
 
-console.log('dist/：已汇总首页和两个子站的静态构建产物。');
+await cp(join(root, 'AI影像/site'), join(output, 'AI影像'), { recursive: true });
+
+console.log('dist/：已汇总首页和三个子站的静态构建产物。');
