@@ -448,6 +448,24 @@
       "endpointSession": "2026-12-11",
       "reason": "原判断没有明确方向",
       "state": "unscored"
+    },
+    {
+      "eventId": "03d55729a3b38d90f1b09b3c",
+      "window": "next-run",
+      "checkedAt": "2026-12-14T12:21:29+08:00",
+      "endpointAt": "2026-12-14T12:00:00+08:00",
+      "endpointSession": "2026-12-14",
+      "reason": "原判断没有明确方向",
+      "state": "unscored"
+    },
+    {
+      "eventId": "6c6526b96dffe07abd9c7d97",
+      "window": "next-run",
+      "checkedAt": "2026-12-14T12:21:29+08:00",
+      "endpointAt": "2026-12-14T11:30:00+08:00",
+      "endpointSession": "2026-12-14",
+      "reason": "原判断没有明确方向",
+      "state": "unscored"
     }
   ],
   "facts": [],
@@ -535,6 +553,12 @@
       "sentAt": "2026-12-14T08:46:33+08:00",
       "slot": "08:45 档｜盘前简报",
       "content": "12 月 14 日盘前｜上交所、港交所及纳斯达克均为各市场当地常规交易日。美股 12 月 14 日正股常规时段尚未开始。\n\n复盘\n• 泡泡玛特 12 月 11 日盘后回购 30 万股的观察仍锁定今日港股 12:00，原判断方向不明，开盘及午间价格待取。\n• 上一美股常规交易日为 12 月 11 日。特斯拉收于 349.17 美元（+0.37%），纳指 +1.09%。当时无预先锁定方向，周末补录的交付准备报道不计分。\n• 黄金 ETF 加息事件的 12 月 10 日 11:30 绝对涨幅 +0.14%，低于阈值。原时点和当日 15:00 补充窗缺同源同点 Au99.99 报价，相对结果继续待核。\n\n六只标的\n• 智谱（02513）周五收 417.40 港元（+5.30%）。补录天津武清词元工厂 MaaS 项目结果，先前投标报价约 1.496 亿元，以及深圳医学科学院临床研究 AI 平台一期成交结果，49 万元为预算。两项采购信息都早于本档，均不计方向分。第一财经周日跟进昇腾大会，报道部分 GLM 型号已列入昇腾适配文档，仍待进一步披露商业部署。\n• 泡泡玛特（09992）周五收 134.50 港元（+0.75%），12 月 11 日盘后回购已归档。港交所披露易未见新增公司公告。\n• 特斯拉（TSLA）未见新增重大 SEC 披露。欧委会 12 月 15 日会议草案安排进一步审议驾驶辅助系统并可能表决。表决结果尚未产生，议程继续跟踪。\n• 黄金ETF华安（518880）周五收 7.473 元，同日单位净值 7.5026 元，折价约 0.39%。标的 Au99.99 上金所周五日收盘 789.99 元/克。本档未发现基金停复牌新公告，今日盘中 IOPV 待开盘。\n• 中国电影（600977）周五收 15.47 元。未见新增上交所公司公告，12 月 15 日 14:00—15:00 召开三季度业绩说明会。\n• 中韩半导体ETF（513310）周五收 3.649 元，同日单位净值 3.3137 元，溢价约 10.12%。管理人已披露 12 月 14 日风险提示，保留申请临停权利，本档未核实到实际临停安排。跟踪中证韩交所中韩半导体指数，今日行情及 IOPV 待开盘。\n\n来源\n天津采购结果 https://www.bidcenter.com.cn/news-459352760-4.html\n天津候选公示报道 https://api3.cls.cn/share/article/2558876\n深圳采购结果 https://www.arrbid.com/biddetail/2026-85D4A42A2A5A4B55914EB900001D04C2.html\n第一财经 https://m.yicai.com/news/103479976.html\n泡泡玛特披露 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000068054\nTesla SEC 文件 https://ir.tesla.com/sec-filings\n欧委会会议草案 https://circabc.europa.eu/sd/a/cd7afd62-f795-4439-b14f-f7271f3fbd57/Draft%20Agenda%20TCMV%2015.12.2026.pdf\n黄金ETF净值 https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_SGSH.php?symbol=518880\n上金所日行情 https://www.sge.com.cn/sjzx/quotation_daily_new?end_date=2026-12-11&start_date=2026-12-11\n中国电影公告 https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-11/600977_20261211_MJW9.pdf\n中韩半导体ETF风险公告 https://pdf.dfcfw.com/pdf/H2_AN202612131832674238_1.pdf\n中韩半导体ETF净值 https://qdiilens.com/fund/513310\n上交所日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-14&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar"
+    },
+    {
+      "id": "market-2026-12-14-midday",
+      "sentAt": "2026-12-14T12:22:13+08:00",
+      "slot": "12:15 档｜午间简报",
+      "content": "12 月 14 日午间｜A 股取 11:30，港股取 12:00。按各市场交易日历，12 月 14 日为沪市、港股及纳斯达克当地交易日，美股常规时段尚未开始。\n\n复盘\n• 泡泡玛特 12 月 11 日收市后披露回购 30 万股。原判断方向不明。锁定窗口内股价从 134.90 升至 140.20 港元（+3.93%），同期恒指 −0.55%，相差约 +4.48 个百分点。行情已核实，原判断无明确方向，不计命中。\n• 中韩半导体ETF的 12 月 14 日溢价风险提示，原判断方向不明。锁定窗口内 ETF 从 3.748 降至 3.679 元（−1.84%），较昨收上涨 0.82%。缺同源同点的标的指数起止报价，相对表现待核，原判断不计命中。\n• 黄金ETF加息事件仍缺 12 月 10 日锁定时点的同源 Au99.99 分时。ETF 原窗实际 +0.14%，低于阈值，相对结果待核。\n\n六只标的\n• 智谱（02513）午收 416.20 港元，较昨收 −0.29%。港交所未见本档新增公司公告。盘前已归档的采购消息无经核实的新进展。\n• 泡泡玛特（09992）午收 140.20 港元，较昨收 +4.24%。午间未见新公司公告。证券之星此前转引的著作权纠纷开庭安排仍待核实进展，暂无经核实裁判结果，午盘涨幅暂不归因。\n• 特斯拉（TSLA）最近常规收盘为纽约 12 月 11 日的 349.17 美元（+0.37%）。本档未见新的重大 SEC 披露，继续跟踪欧委会 12 月 15 日驾驶辅助系统议程。\n• 黄金ETF华安（518880）午收 7.568 元，较昨收 +1.27%。上金所延时报价页面显示 Au99.99 为 799.90 元/克，未确认与 11:30 同点。无新增停复牌公告，午间 IOPV 未核实，盘中折溢价待核。\n• 中国电影（600977）午收 15.33 元，较昨收 −0.90%。上交所未见本档新增公司公告，继续跟踪 12 月 15 日三季度业绩说明会。\n• 中韩半导体ETF（513310）午收 3.679 元。上交所及管理人公开信息未见本档新停牌公告，9:30 和上午分时有成交。跟踪中证韩交所中韩半导体指数，未核实同点指数行情或 IOPV。上周五按同日净值计算收盘溢价 10.12%，今日午间溢价待核。\n\n来源\n腾讯行情 https://qt.gtimg.cn/q=usTSLA,hk02513,hk09992,hkHSI,sh518880,sh600977,sh513310\n泡泡玛特分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk09992\n恒指分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hkHSI\n中韩半导体ETF分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh513310\n智谱公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n泡泡玛特公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000068054\n开庭安排报道 https://stock.stockstar.com/RB2026121100041947.shtml\nTesla SEC 文件 https://ir.tesla.com/sec-filings\n上金所延时行情 https://www.sge.com.cn/sjzx/yshqbg?ad_check=1\n中国电影公告 https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600977\n中韩半导体ETF风险提示 https://pdf.dfcfw.com/pdf/H2_AN202612131832674238_1.pdf\n上交所日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-14&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar"
     }
   ],
   "sources": [
