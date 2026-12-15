@@ -15,7 +15,27 @@
     },
     "humanLockedAt": "2026-12-15T02:01:11+00:00",
     "humanExecution": "长安汽车（000625）200 股，双方锁定后首个交易日按开盘价模拟买入。长江电力（600900）空仓观察。",
-    "revealed": true
+    "revealed": true,
+    "quotes": [
+      {
+        "symbol": "000625 长安汽车",
+        "price": "6.76",
+        "currency": "人民币",
+        "asOf": "2026-12-14",
+        "kind": "前一交易日收盘",
+        "source": "老财富",
+        "url": "https://www.laocaifu.com/stock/000625/lishi/"
+      },
+      {
+        "symbol": "600900 长江电力",
+        "price": "30.60",
+        "currency": "人民币",
+        "asOf": "2026-12-14",
+        "kind": "前一交易日收盘",
+        "source": "英为财情",
+        "url": "https://cn.investing.com/equities/yangtze-power-historical-data"
+      }
+    ]
   },
   {
     "id": "2026-12-15-r02",
@@ -32,6 +52,17 @@
     },
     "humanLockedAt": "2026-12-15T02:35:38+00:00",
     "humanExecution": "智谱（02513.HK）空仓观察，本轮无委托。",
-    "revealed": true
+    "revealed": true,
+    "quotes": [
+      {
+        "symbol": "02513.HK 智谱",
+        "price": "453.00",
+        "currency": "港元",
+        "asOf": "2026-12-14",
+        "kind": "前一交易日收盘",
+        "source": "英为财情",
+        "url": "https://cn.investing.com/equities/knowledge-atlas-tech-joint-stock-historical-data"
+      }
+    ]
   }
 ]

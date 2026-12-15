@@ -49,6 +49,9 @@ main.shell { padding-block: 28px 64px; }
 .decisions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 article { border: 1px solid var(--line); border-top: 3px solid var(--accent); background: var(--surface); padding: 1.15rem; }
 article h4 { font-size: 1.25rem; }
+.decision-time { margin-top: .25rem; color: var(--muted); font-size: .875rem; }
+.quotes { margin-top: .7rem; padding: .65rem .75rem; border-left: 2px solid var(--line); font-size: .9rem; }
+.quotes ul { margin: .25rem 0 0; padding-left: 1.1rem; }
 .record { margin-top: .7rem; white-space: pre-wrap; overflow-wrap: anywhere; }
 details { margin-top: .8rem; }
 summary { cursor: pointer; color: var(--accent); text-decoration: underline; text-underline-offset: .25em; }
