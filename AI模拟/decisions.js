@@ -11,7 +11,7 @@ function fromBase64(value) {
 }
 
 async function decrypt(envelope, keyText) {
-  const keyBytes = fromBase64(keyText.trim());
+  const keyBytes = fromBase64(keyText.replace(/[\s\u200B-\u200D\uFEFF]/g, ''));
   if (keyBytes.length !== 32) throw new Error('Invalid key length');
   const key = await crypto.subtle.importKey('raw', keyBytes, 'AES-GCM', false, ['decrypt']);
   const payload = fromBase64(envelope.payload);
@@ -45,6 +45,7 @@ function renderQuotes(section, quotes) {
 
 function renderRound(round) {
   const section = template.content.firstElementChild.cloneNode(true);
+  section.id = round.id;
   section.querySelector('h3').textContent = round.title;
   section.querySelector('.watchlist').textContent = 'Codex 观察标的 · ' + round.watchlist.join('、');
   const humanRecord = section.querySelector('.human-decision');
@@ -66,6 +67,8 @@ function renderRound(round) {
   section.querySelector('.fingerprint').textContent = round.envelope.sha256;
 
   const envelopeDetails = section.querySelector('.envelope');
+  envelopeDetails.querySelector('summary').textContent = `${round.title}的密文与 SHA-256 指纹`;
+  envelopeDetails.querySelector('.key-label').textContent = `${round.title}的揭晓密钥`;
   const storageKey = `zhijian:decision:${round.id}:${round.envelope.sha256}`;
   function showPlaintext(plaintext) {
     codexDecision.textContent = plaintext;
@@ -103,7 +106,7 @@ function renderRound(round) {
       }
       showPlaintext(plaintext);
     } catch {
-      status.textContent = '解密失败，请核对密钥。';
+      status.textContent = `解密失败。请粘贴对话中「${round.title}」对应的密钥，每轮使用自己的密钥。`;
     } finally {
       button.disabled = false;
     }
@@ -117,6 +120,12 @@ try {
   const rounds = await response.json();
   rounds.sort((left, right) => Date.parse(right.sealedAt) - Date.parse(left.sealedAt));
   roundList.replaceChildren(...rounds.map(renderRound));
+  const requestedRound = document.getElementById(location.hash.slice(1));
+  if (requestedRound?.parentElement === roundList) {
+    const details = requestedRound.querySelector('.envelope');
+    if (!details.hidden) details.open = true;
+    requestedRound.scrollIntoView();
+  }
   loadStatus.textContent = rounds.length ? '' : '暂无决策记录。';
   loadStatus.hidden = Boolean(rounds.length);
 } catch {
