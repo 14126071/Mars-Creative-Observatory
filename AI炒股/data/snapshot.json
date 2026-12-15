@@ -453,6 +453,26 @@
       "publishedAt": "2026-12-14T17:47:01+08:00",
       "retroactive": true,
       "id": "e563b65fbc3bf2b13b7436c4"
+    },
+    {
+      "market": "US",
+      "symbol": "TSLA",
+      "eventKey": "tesla-latam-fsd-four-market-announcement-2026-12",
+      "eventType": "产品进展",
+      "publisher": "GetTesla（转引 Tesla Latinoamérica）",
+      "title": "特斯拉预告在四个南美市场推出监督版 FSD",
+      "fact": "特斯拉拉美账号预告将在智利、哥伦比亚、乌拉圭和阿根廷推出监督版 FSD，原预告没有给出全面开通时间。12 月 14 日 TeslaNorth 报道首个相关软件版本开始出现。",
+      "reason": "地理覆盖扩大，实际开放范围和订阅转化尚待核实。原消息后已有纽约常规交易，本次补录，不追补方向判断。",
+      "direction": "unclear",
+      "confidence": "medium",
+      "basis": "未复权",
+      "benchmark": "纳斯达克100指数",
+      "thresholdBps": 25,
+      "url": "https://gettesla.com/articles/tesla-fsd-supervised-coming-soon-to-chile-colombia-uruguay-and-argentina",
+      "publishedAt": "2026-12-12T06:45:00-05:00",
+      "assessedAt": "2026-12-15T12:21:48+08:00",
+      "retroactive": true,
+      "id": "4724a6f048b4ce3d7bea630b"
     }
   ],
   "reviews": [
@@ -574,6 +594,24 @@
       "endpointSession": "2026-12-14",
       "reason": "原判断没有明确方向",
       "state": "unscored"
+    },
+    {
+      "eventId": "e1ac262f6725898a94f01342",
+      "window": "next-run",
+      "checkedAt": "2026-12-15T04:20:30.879Z",
+      "endpointAt": "2026-12-15T12:00:00+08:00",
+      "endpointSession": "2026-12-15",
+      "reason": "原判断没有明确方向",
+      "state": "unscored"
+    },
+    {
+      "eventId": "13553bcb6a25bb1ab99e9fe4",
+      "window": "next-run",
+      "checkedAt": "2026-12-15T04:20:30.879Z",
+      "endpointAt": "2026-12-15T11:30:00+08:00",
+      "endpointSession": "2026-12-15",
+      "reason": "原判断没有明确方向",
+      "state": "unscored"
     }
   ],
   "facts": [],
@@ -679,6 +717,12 @@
       "sentAt": "2026-12-15T09:15:20+08:00",
       "slot": "08:45 档｜盘前简报",
       "content": "12 月 15 日盘前｜截至北京时间 09:15。上交所和港交所今天为正常交易日。纳斯达克纽约 12 月 14 日常规交易已结束，纽约 12 月 15 日为正常交易日，北京时间 22:30 开盘。\n\n复盘\n• 本档没有到期的新增方向判断。特斯拉纽约 12 月 14 日常规收盘 362.57 美元，较上一常规收盘上涨 3.84%。Investing.com 日线显示同期纳斯达克100指数下跌 1.37%。两者为市场参考，这条消息在收盘后归档，未预先锁定窗口，不计分。\n• 12 月 10 日美联储加息对应的黄金ETF原判断偏负面。锁定午间窗口内 ETF 从 7.710 升至 7.721 元（+0.14%），幅度低于 0.25% 阈值，未达到方向命中条件。仍缺同源、同点的 Au99.99 起止分时，原窗口及同日补充窗口的相对结果继续待核。\n• 前档已结算的两个无明确方向事件维持原结果。泡泡玛特 12 月 11 日回购 30 万股，锁定窗口内实际 +3.93%，同期恒指 −0.55%，跑赢约 4.48 个百分点。中韩半导体ETF 12 月 14 日溢价提示，锁定窗口内实际 −1.84%，缺对应指数同点报价，超额仍待核。两条均不计方向命中。\n\n六只标的\n• 智谱（02513）：港交所未见上一档以来的新公司公告。本档未核实到此前已记录的采购项目有新进展。\n• 泡泡玛特（09992）：港交所 14 日 21:54 公布翌日披露报表，列明回购 28 万股，花费约 3900 万港元，拟注销。延续既有计划，方向不明，判断置信度低。锁定今日 12:00 对照恒指，本档尚未到时点。\n• 特斯拉（TSLA）：每经报道英文支持页将中国列入 FSD 监督版订阅地区，中国官网及客服暂未确认上线。Tesla 投资者关系页面列有 12 月 14 日两份 Form 144，未见本档新增的公司 8-K。继续跟踪欧委会 12 月 15 日议程，表决结果待官方发布。\n• 黄金ETF华安（518880）：12 月 14 日收盘 7.574 元，单位净值 7.5736 元，按同日净值计算溢价约 0.005%，接近平价。上金所 Au99.99 当日收报 797.51 元/克（+0.95%），为上金所自身交易时段的日行情。管理人发布落款 12 月 15 日的产品资料概要，公告页面未见可核实的具体发布时间。本档未查到新增停复牌公告。\n• 中国电影（600977）：本档未见新公司公告。三季度业绩说明会仍按已披露的今日 14:00 至 15:00 举行，会议内容待公布。\n• 中韩半导体ETF（513310）：管理人公告今日开市至 10:30 停牌。午间若仍高溢价，管理人可申请下午停牌，实际安排以届时公告为准。12 月 14 日收盘 3.663 元、份额净值 3.3252 元，按同日净值计算溢价约 10.16%，前一交易日约 10.12%。跟踪中证韩交所中韩半导体指数。复牌和午间同点参考净值待核，锁定 11:30 为下一观察点，当前方向不明。\n\n来源\n上交所交易日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-15&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar\n智谱公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n泡泡玛特回购 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121401353.pdf\n特斯拉订阅地区报道 https://www.nbd.com.cn/articles/2026-12-14/4677979.html\nTesla SEC 文件 https://ir.tesla.com/sec-filings\n欧委会会议议程草案 https://circabc.europa.eu/sd/a/cd7afd62-f795-4439-b14f-f7271f3fbd57/Draft%20Agenda%20TCMV%2015.12.2026.pdf\n特斯拉常规收盘 https://finance.yahoo.com/quote/TSLA/history/\n纳斯达克100历史收盘 https://www.investing.com/indices/nq-100-historical-data\n黄金ETF收盘 https://www.investing.com/etfs/huaan-yi-fu-gold-historical-data\n黄金ETF净值 https://fundf10.eastmoney.com/tsdata_518880.html\n华安产品资料概要 https://fund.eastmoney.com/gonggao/518880,AN202612141832702543.html\n上金所日行情 https://www.sge.com.cn/sjzx/quotation_daily_new?end_date=2026-12-14&start_date=2026-12-14\n中国电影公告 https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600977\n中国电影说明会原文 https://static.cninfo.com.cn/finalpage/2026-12-11/1225717796.PDF\n中韩半导体ETF临停公告 https://pdf.dfcfw.com/pdf/H2_AN202612141832702556_1.pdf\n中韩半导体ETF公告转载时间 https://gubaposthk.eastmoney.com/news%2Csh513310%2C1809599499.html\n中韩半导体ETF收盘 https://summary.jrj.com.cn/stock/sh/513310\n中韩半导体ETF净值及跟踪指数 https://fund.eastmoney.com/513310.html\n"
+    },
+    {
+      "id": "market-2026-12-15-midday",
+      "sentAt": "2026-12-15T12:21:48+08:00",
+      "slot": "12:15 档｜午间简报",
+      "content": "12 月 15 日午间｜A 股取 11:30，港股取 12:00。上交所、港交所和纳斯达克当地 12 月 15 日均为交易日。纽约当日常规交易尚未开始，北京时间 22:30 开盘。\n\n复盘\n• 泡泡玛特 12 月 14 日收盘后披露回购 28 万股，早报方向不明。腾讯同源分时从 09:30 的 136.80 到 12:00 的 136.00 港元，实际 −0.58%；恒指同期 22050.17 到 22056.41，约 +0.03%，个股跑输约 0.61 个百分点。原判断无明确方向，不计命中。\n• 中韩半导体ETF早盘临停公告，早报方向不明。10:30 分时显示昨收且成交量为零，复牌后首个可核实成交分钟为 10:31，价格 3.640 元，到锁定的 11:30 为 3.666 元，实际 +0.71%。标的指数缺同点报价，超额待核；原判断不计命中。\n• 黄金ETF对应 12 月 10 日美联储加息，原判断偏负面，ETF 锁定窗口实际 +0.14%，低于 0.25% 阈值。Au99.99 同源同点分时仍缺，相对结果留待核验。\n\n六只标的\n• 智谱（02513）午收 466.20 港元，较昨收 +2.91%。港交所未见新增公司公告，经济通所见主要为盘中行情报道。\n• 泡泡玛特（09992）午收 136.00 港元，较昨收 −1.59%。港交所未见早报之后的新公司披露；品牌账号此前公布的 SKULLPANDA 喜茶联名于今日上线，属已归档计划的执行进展。\n• 特斯拉（TSLA）纽约 12 月 14 日常规收盘 362.57 美元（+3.84%）。本档未见新增重大 SEC 披露，欧盟驾驶辅助议程未核实到官方结果。补录此前已公开的南美四国监督版 FSD 扩展预告。媒体称相关软件版本开始出现，全面开通仍待确认。\n• 黄金ETF华安（518880）午收 7.560 元，较昨收 −0.18%。上金所当日延时页面 Au99.99 显示 794.31 元/克，未确认与 11:30 同点。管理人最新已披露的 12 月 14 日单位净值为 7.5736 元。本档未见新增停复牌公告，午间同点 IOPV 未核实，折溢价待核。\n• 中国电影（600977）午收 15.09 元，较昨收 −0.72%。上交所未见新增公司公告，14:00 至 15:00 的业绩说明会尚未开始。\n• 中韩半导体ETF（513310）午收 3.666 元，较昨收 +0.08%。分时已核实上午复牌，截至本档未查到实际下午临停的新公告。基金跟踪中证韩交所中韩半导体指数。上个交易日收盘对同日单位净值的溢价约 10.16%，今日午间同点 IOPV 未核实。\n\n来源\n沪市日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-15&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar\n智谱披露 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n智谱分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk02513\n泡泡玛特披露 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000068054\n泡泡玛特分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk09992\n恒指分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hkHSI\n泡泡玛特品牌账号 https://www.sina.cn/media/1726303567\n特斯拉常规行情 https://finance.yahoo.com/quote/TSLA/history/\n特斯拉 SEC 文件 https://ir.tesla.com/sec-filings\n南美市场预告 https://gettesla.com/articles/tesla-fsd-supervised-coming-soon-to-chile-colombia-uruguay-and-argentina\n南美软件更新报道 https://teslanorth.com/2026/12/14/tesla-fsd-south-america-rollout-2026-46-3-2/\n黄金ETF分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh518880\n华安基金 https://huaan.com.cn/funds/518880/index.shtml\n上金所延时行情 https://www.sge.com.cn/h5_sjzx/yshq\n中国电影分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600977\n中国电影公告 https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600977\n中国电影说明会通知 https://static.cninfo.com.cn/finalpage/2026-12-11/1225717796.PDF\n中韩半导体ETF临停公告 https://pdf.dfcfw.com/pdf/H2_AN202612141832702556_1.pdf\n中韩半导体ETF分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh513310\n中韩半导体ETF净值 https://fund.eastmoney.com/513310.html\n"
     }
   ],
   "sources": [
