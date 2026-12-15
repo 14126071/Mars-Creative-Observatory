@@ -27,6 +27,28 @@
         <p>一周 · 每人 ¥100,000 <span class="market-scope">· A 股或港股通股票</span></p>
       </div>
     </header>
+    <section id="profile-picker" class="profile-picker" aria-labelledby="profile-title">
+      <p class="profile-eyebrow">PLAYER SELECT</p>
+      <h2 id="profile-title" tabindex="-1">今天，谁来交易？</h2>
+      <p class="profile-intro">请选择你的身份，进入与 Codex 独立对弈的模拟交易档案。</p>
+      <div class="profile-options">
+        <button class="profile-card" type="button" data-profile="billson">
+          <span class="profile-avatar" aria-hidden="true">B</span>
+          <span><strong>Billson</strong><small>继续已有模拟交易记录</small></span>
+          <span class="profile-arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="profile-card" type="button" data-profile="iced-americano">
+          <span class="profile-avatar avatar-iced" aria-hidden="true">冰</span>
+          <span><strong>冰美式</strong><small>开启新的模拟交易档案</small></span>
+          <span class="profile-arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+    </section>
+    <div id="player-workspace" hidden>
+    <div class="profile-bar">
+      <div><span class="profile-eyebrow">当前用户</span><h2 id="active-profile" tabindex="-1"></h2><p>与 Codex 独立对弈</p></div>
+      <button id="switch-profile" type="button">切换用户 →</button>
+    </div>
     <section id="ledger" class="records" aria-labelledby="ledger-title">
       <h2 id="ledger-title">模拟账户</h2>
       <p id="ledger-status" role="status">正在读取模拟账户…</p>
@@ -34,7 +56,7 @@
         <p id="ledger-funding" class="ledger-note"></p>
         <div class="decisions accounts">
           <article data-account="human">
-            <h3>你的模拟仓</h3>
+            <h3 id="human-account-title"></h3>
             <dl class="account-balances">
               <div><dt>现金余额</dt><dd class="cash"></dd></div>
               <div><dt>已实现盈亏</dt><dd class="realized"></dd></div>
@@ -56,7 +78,8 @@
         </div>
         <h3 class="operation-title">操作记录</h3>
         <p class="ledger-note">现金变动与已实现盈亏均以人民币计，含模拟手续费。卖出成本按先进先出计算，待核验委托在确认成交后入账。</p>
-        <div class="ledger-table" tabindex="0" role="region" aria-label="操作记录表">
+        <p id="operation-empty" class="empty-state" hidden>暂无操作记录，等待第一轮模拟决策。</p>
+        <div id="operation-table" class="ledger-table" tabindex="0" role="region" aria-label="操作记录表">
           <table>
             <thead><tr><th>日期</th><th>账户</th><th>标的</th><th>操作</th><th>股数</th><th>状态／成交价</th><th>现金变动</th><th>已实现盈亏</th></tr></thead>
             <tbody id="operation-rows"></tbody>
@@ -68,13 +91,14 @@
       <h2 id="records-title">决策记录</h2>
       <details class="rules">
         <summary>日内操作规则</summary>
-        <p>从第三轮起，双方各补记 ¥90,000 模拟现金，总本金统一为每人 ¥100,000。前两轮已锁定的指令按原约定处理，期末收益率以 ¥100,000 为基数。</p>
+        <p id="funding-rule"></p>
         <p>盘中锁定，原则上当天成交。同一交易日可以做多轮。双方都锁定后，按该标的下一根完整的连续竞价一分钟 K 线开盘价模拟成交。午休期间锁定的指令等下午开盘，收盘后锁定的指令等下一交易日。若这一分钟无法成交或不满足限价条件，指令失效。</p>
-        <p>A 股按 T+1 执行。当日买入的股票最早下一交易日可卖，当日卖出数量不得超过尚未卖出的可用持仓。首轮沿用双方锁定后下一交易日的开盘价。</p>
+        <p>A 股按 T+1 执行。当日买入的股票最早下一交易日可卖，当日卖出数量不得超过尚未卖出的可用持仓。<span id="legacy-first-round" hidden>首轮沿用双方锁定后下一交易日的开盘价。</span></p>
       </details>
-      <p id="load-status" role="status">正在读取决策记录…</p>
+      <p id="load-status" class="empty-state" role="status">正在读取决策记录…</p>
       <div id="rounds"></div>
     </section>
+    </div>
   </main>
   <template id="round-template">
     <section class="round">
@@ -84,7 +108,7 @@
       </header>
       <div class="decisions">
         <article>
-          <h4>你的决策</h4>
+          <h4 class="human-title"></h4>
           <p class="human-decision record"></p>
           <p class="human-execution record" hidden></p>
         </article>

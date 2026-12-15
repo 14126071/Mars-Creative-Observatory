@@ -1,4 +1,4 @@
-const players = {human: '你', codex: 'Codex'};
+const players = {human: '用户', codex: 'Codex'};
 const sides = {buy: '买入', sell: '卖出', watch: '观望'};
 const states = {pending: '待成交核验', filled: '已成交', recorded: '无委托', canceled: '未成交'};
 const yuan = new Intl.NumberFormat('zh-CN', {style: 'currency', currency: 'CNY'});
@@ -116,10 +116,11 @@ function describeOperation(op) {
   return cell;
 }
 
-export async function loadLedger() {
-  const response = await fetch(new URL('./ledger.json', import.meta.url), {cache: 'no-cache'});
+export async function loadLedger(profile, signal) {
+  const response = await fetch(new URL(profile.ledger, import.meta.url), {cache: 'no-cache', signal});
   if (!response.ok) throw new Error('Ledger unavailable');
   const ledger = await response.json();
+  if (signal.aborted) return;
   const {accounts, settlements} = calculateLedger(ledger);
   const marks = new Map((ledger.marks ?? []).map(mark => [mark.symbol, mark]));
   for (const [player, account] of Object.entries(accounts)) {
@@ -132,11 +133,13 @@ export async function loadLedger() {
     stock.href = '#' + op.round;
     stock.textContent = `${op.name} ${op.symbol}`;
     appendRow(journal, [
-      op.date, players[op.player], stock, sides[op.side], op.shares ?? '—', describeOperation(op),
+      op.date, op.player === 'human' ? profile.name : players[op.player], stock, sides[op.side], op.shares ?? '—', describeOperation(op),
       result ? asYuan(op.side === 'buy' ? -result.net : result.net) : '—',
       result?.realized != null ? asYuan(result.realized) : '—'
     ]);
   }
+  document.querySelector('#operation-empty').hidden = Boolean(ledger.operations.length);
+  document.querySelector('#operation-table').hidden = !ledger.operations.length;
   document.querySelector('#ledger-funding').textContent = ledger.funding.map(entry => entry.note).join(' · ');
   document.querySelector('#ledger-content').hidden = false;
   document.querySelector('#ledger-status').hidden = true;

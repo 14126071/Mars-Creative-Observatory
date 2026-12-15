@@ -1,4 +1,5 @@
 import {loadLedger} from './ledger.js';
+import {profiles} from './profiles.js';
 
 const loadStatus = document.querySelector('#load-status');
 const template = document.querySelector('#round-template');
@@ -45,10 +46,11 @@ function renderQuotes(section, quotes) {
   panel.hidden = false;
 }
 
-function renderRound(round) {
+function renderRound(round, profile) {
   const section = template.content.firstElementChild.cloneNode(true);
   section.id = round.id;
   section.querySelector('h3').textContent = round.title;
+  section.querySelector('.human-title').textContent = `${profile.name} 的决策`;
   section.querySelector('.watchlist').textContent = 'Codex 观察标的 · ' + round.watchlist.join('、');
   const humanRecord = section.querySelector('.human-decision');
   humanRecord.textContent = round.humanDecision ?? '等待在比赛对话中提交决策和理由。';
@@ -75,7 +77,10 @@ function renderRound(round) {
     showPlaintext(round.codexPlaintext);
     return section;
   }
-  const storageKey = `zhijian:decision:${round.id}:${round.envelope.sha256}`;
+  // Preserve already-unlocked Billson records while isolating new users' caches.
+  const storageKey = profile.legacy
+    ? `zhijian:decision:${round.id}:${round.envelope.sha256}`
+    : `zhijian:decision:${profile.id}:${round.id}:${round.envelope.sha256}`;
   function showPlaintext(plaintext) {
     codexDecision.textContent = plaintext;
     envelopeDetails.hidden = true;
@@ -120,24 +125,73 @@ function renderRound(round) {
   return section;
 }
 
-try {
-  const response = await fetch(new URL('./rounds.json', import.meta.url), { cache: 'no-cache' });
-  if (!response.ok) throw new Error('Round history unavailable');
-  const rounds = await response.json();
-  rounds.sort((left, right) => Date.parse(right.sealedAt) - Date.parse(left.sealedAt));
-  roundList.replaceChildren(...rounds.map(renderRound));
-  const requestedRound = document.getElementById(location.hash.slice(1));
-  if (requestedRound?.parentElement === roundList) {
-    const details = requestedRound.querySelector('.envelope');
-    if (!details.hidden) details.open = true;
-    requestedRound.scrollIntoView();
+async function loadRounds(profile, signal) {
+  try {
+    const response = await fetch(new URL(profile.rounds, import.meta.url), { cache: 'no-cache', signal });
+    if (!response.ok) throw new Error('Round history unavailable');
+    const rounds = await response.json();
+    if (signal.aborted) return;
+    rounds.sort((left, right) => Date.parse(right.sealedAt) - Date.parse(left.sealedAt));
+    roundList.replaceChildren(...rounds.map(round => renderRound(round, profile)));
+    loadStatus.textContent = rounds.length ? '' : '暂无决策记录，等待第一轮模拟决策。';
+    loadStatus.hidden = Boolean(rounds.length);
+    const requestedRound = document.getElementById(location.hash.slice(1));
+    if (requestedRound?.parentElement === roundList) {
+      const details = requestedRound.querySelector('.envelope');
+      if (!details.hidden) details.open = true;
+      requestedRound.scrollIntoView();
+    }
+  } catch {
+    if (!signal.aborted) loadStatus.textContent = '决策记录读取失败，请通过网站或本机预览地址重新打开。';
   }
-  loadStatus.textContent = rounds.length ? '' : '暂无决策记录。';
-  loadStatus.hidden = Boolean(rounds.length);
-} catch {
-  loadStatus.textContent = '决策记录读取失败，请通过网站或本机预览地址重新打开。';
 }
 
-loadLedger().catch(() => {
-  document.querySelector('#ledger-status').textContent = '模拟账户读取失败，请稍后刷新。';
+const picker = document.querySelector('#profile-picker');
+const workspace = document.querySelector('#player-workspace');
+const activeProfile = document.querySelector('#active-profile');
+const ledgerStatus = document.querySelector('#ledger-status');
+let activeRequest;
+
+function clearWorkspace() {
+  roundList.replaceChildren();
+  document.querySelector('#operation-rows').replaceChildren();
+  document.querySelector('#ledger-funding').textContent = '';
+  for (const element of document.querySelectorAll('.positions')) element.replaceChildren();
+  for (const element of document.querySelectorAll('.cash, .realized')) element.textContent = '';
+  document.querySelector('#ledger-content').hidden = true;
+  ledgerStatus.hidden = false;
+  ledgerStatus.textContent = '正在读取模拟账户…';
+  loadStatus.hidden = false;
+  loadStatus.textContent = '正在读取决策记录…';
+}
+
+function selectProfile(profile) {
+  activeRequest?.abort();
+  activeRequest = new AbortController();
+  const {signal} = activeRequest;
+  clearWorkspace();
+  activeProfile.textContent = profile.name;
+  document.querySelector('#human-account-title').textContent = `${profile.name} 的模拟仓`;
+  document.querySelector('#funding-rule').textContent = profile.fundingRule;
+  document.querySelector('#legacy-first-round').hidden = !profile.legacy;
+  picker.hidden = true;
+  workspace.hidden = false;
+  activeProfile.focus({preventScroll: true});
+  loadRounds(profile, signal);
+  loadLedger(profile, signal).catch(() => {
+    if (!signal.aborted) ledgerStatus.textContent = '模拟账户读取失败，请稍后刷新。';
+  });
+}
+
+for (const button of picker.querySelectorAll('[data-profile]')) {
+  button.addEventListener('click', () => selectProfile(profiles[button.dataset.profile]));
+}
+
+document.querySelector('#switch-profile').addEventListener('click', () => {
+  activeRequest?.abort();
+  workspace.hidden = true;
+  clearWorkspace();
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  picker.hidden = false;
+  document.querySelector('#profile-title').focus();
 });
