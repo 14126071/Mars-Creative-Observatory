@@ -40,6 +40,23 @@ function renderRound(round) {
   section.querySelector('.ciphertext').textContent = round.envelope.payload;
   section.querySelector('.fingerprint').textContent = round.envelope.sha256;
 
+  const envelopeDetails = section.querySelector('.envelope');
+  const storageKey = `zhijian:decision:${round.id}:${round.envelope.sha256}`;
+  function showPlaintext(plaintext) {
+    codexDecision.textContent = plaintext;
+    envelopeDetails.hidden = true;
+  }
+
+  try {
+    const plaintext = localStorage.getItem(storageKey);
+    if (plaintext !== null) {
+      showPlaintext(plaintext);
+      return section;
+    }
+  } catch {
+    // A browser can block local storage. Decryption still works for this visit.
+  }
+
   const form = section.querySelector('form');
   const status = section.querySelector('.decrypt-status');
   const button = form.querySelector('button');
@@ -52,9 +69,14 @@ function renderRound(round) {
     button.disabled = true;
     status.textContent = '';
     try {
-      codexDecision.textContent = await decrypt(round.envelope, form.elements.key.value);
+      const plaintext = await decrypt(round.envelope, form.elements.key.value);
       form.reset();
-      status.textContent = '已解密。';
+      try {
+        localStorage.setItem(storageKey, plaintext);
+      } catch {
+        // Keep the verified plaintext visible even when it cannot be saved.
+      }
+      showPlaintext(plaintext);
     } catch {
       status.textContent = '解密失败，请核对密钥。';
     } finally {
