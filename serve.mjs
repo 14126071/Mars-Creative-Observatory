@@ -10,6 +10,7 @@ const sites = new Map([
   ['/AI炒股/dist/', join(root, 'AI炒股/dist')],
   ['/AI读书/website/dist/', join(root, 'AI读书/website/dist')],
   ['/AI影像/', join(root, 'AI影像/site')],
+  ['/AI模拟/', join(root, 'AI模拟')],
 ]);
 const types = new Map([
   ['.html', 'text/html; charset=utf-8'],

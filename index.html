@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
-  <title>知间 · 纸间 · 指间</title>
+  <title>知间 · 纸间 · 指间 · 智间</title>
   <style>
 :root {
   --venus: #f4ece0;
   --earth: #426a91;
   --mars: #713b31;
+  --jupiter: #77523d;
   --serif: 'Songti SC', STSong, 'Noto Serif CJK SC', Georgia, serif;
   --ui: -apple-system, BlinkMacSystemFont, 'PingFang SC', system-ui, sans-serif;
 }
@@ -51,6 +52,11 @@ h3 { font-size: clamp(20px, 3vw, 25px); margin: .55rem 0; }
   --cover-light: var(--mars);
   --cover-ink: #fff2e5;
 }
+.home:has(#contest-space:checked) {
+  --cover: #292019;
+  --cover-light: var(--jupiter);
+  --cover-ink: #fff4e5;
+}
 .cover {
   width: min(100%, 1140px);
   min-height: min(690px, calc(100svh - 60px));
@@ -65,8 +71,8 @@ h3 { font-size: clamp(20px, 3vw, 25px); margin: .55rem 0; }
 .switcher {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  width: min(300px, 100%);
+  grid-template-columns: repeat(4, 1fr);
+  width: min(380px, 100%);
   min-width: 0;
   margin: 0;
   padding: 4px;
@@ -87,18 +93,20 @@ h3 { font-size: clamp(20px, 3vw, 25px); margin: .55rem 0; }
 .switch-thumb {
   position: absolute;
   inset: 4px auto 4px 4px;
-  width: calc((100% - 8px) / 3);
+  width: calc((100% - 8px) / 4);
   background: var(--cover-ink);
   border-radius: inherit;
   transition: transform .24s ease;
 }
 #reading-space:checked ~ .switch-thumb { transform: translateX(100%); }
 #studio-space:checked ~ .switch-thumb { transform: translateX(200%); }
+#contest-space:checked ~ .switch-thumb { transform: translateX(300%); }
 .space { min-width: 0; }
 .space { display: none; }
 .cover:has(#market-space:checked) .market,
 .cover:has(#reading-space:checked) .reading,
-.cover:has(#studio-space:checked) .studio { display: block; }
+.cover:has(#studio-space:checked) .studio,
+.cover:has(#contest-space:checked) .contest { display: block; }
 .space-label { margin: 0; font-size: 14px; letter-spacing: .24em; }
 .space h1 { font-size: clamp(76px, 15vw, 158px); line-height: 1.22; letter-spacing: .08em; text-indent: .08em; }
 .space-description { font-size: clamp(15px, 3vw, 19px); margin: 9px 0 30px; }
@@ -135,6 +143,8 @@ h3 { font-size: clamp(20px, 3vw, 25px); margin: .55rem 0; }
       <label for="reading-space">纸间</label>
       <input class="sr-only" type="radio" name="space" id="studio-space">
       <label for="studio-space">指间</label>
+      <input class="sr-only" type="radio" name="space" id="contest-space">
+      <label for="contest-space">智间</label>
       <span class="switch-thumb" aria-hidden="true"></span>
     </fieldset>
     <div class="space market">
@@ -154,6 +164,12 @@ h3 { font-size: clamp(20px, 3vw, 25px); margin: .55rem 0; }
       <h1 tabindex="-1">指间</h1>
       <p class="space-description">角色、剧情与 AI 影像草稿</p>
       <a class="enter" href="./AI影像/index.html">进入指间 <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="space contest">
+      <p class="space-label">模拟交易</p>
+      <h1 tabindex="-1">智间</h1>
+      <p class="space-description">两份决策，一周见分晓</p>
+      <a class="enter" href="./AI模拟/index.html">进入智间 <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </main>

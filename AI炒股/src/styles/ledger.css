@@ -47,7 +47,9 @@ h3 { font-size: clamp(20px, 3vw, 25px); margin: .55rem 0; }
   font: 600 24px/1.3 var(--serif);
   cursor: pointer;
 }
-.channel-trigger::after {
+.channel-link { text-decoration: none; }
+.channel-link:hover { border-bottom-color: var(--accent); }
+button.channel-trigger::after {
   content: '';
   width: 6px;
   height: 6px;
@@ -198,7 +200,8 @@ summary { cursor: pointer; color: var(--accent); padding: 7px 0; }
 
 @media (max-width: 600px) {
   .topbar-inner, .journal-content { width: calc(100% - 32px); }
-  .channel-trigger { font-size: 21px; }
+  .channels { gap: 10px; }
+  .channel-trigger { gap: 5px; font-size: 21px; }
   .journal-content { padding-top: 18px; }
   .entry { padding: 16px; }
   .brief-day { padding-inline: 14px; }

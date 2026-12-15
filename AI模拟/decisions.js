@@ -1,0 +1,76 @@
+const loadStatus = document.querySelector('#load-status');
+const template = document.querySelector('#round-template');
+const roundList = document.querySelector('#rounds');
+const sealClock = new Intl.DateTimeFormat('zh-CN', {
+  timeZone: 'Asia/Shanghai', month: 'long', day: 'numeric',
+  hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+});
+
+function fromBase64(value) {
+  return Uint8Array.from(atob(value), character => character.charCodeAt(0));
+}
+
+async function decrypt(envelope, keyText) {
+  const keyBytes = fromBase64(keyText.trim());
+  if (keyBytes.length !== 32) throw new Error('Invalid key length');
+  const key = await crypto.subtle.importKey('raw', keyBytes, 'AES-GCM', false, ['decrypt']);
+  const payload = fromBase64(envelope.payload);
+  const plaintext = await crypto.subtle.decrypt(
+    { name: 'AES-GCM', iv: payload.slice(0, 12) }, key, payload.slice(12)
+  );
+  return new TextDecoder('utf-8', { fatal: true }).decode(plaintext);
+}
+
+function renderRound(round) {
+  const section = template.content.firstElementChild.cloneNode(true);
+  section.querySelector('h3').textContent = round.title;
+  section.querySelector('.watchlist').textContent = 'Codex 观察标的 · ' + round.watchlist.join('、');
+  const humanRecord = section.querySelector('.human-decision');
+  humanRecord.textContent = round.humanDecision ?? '等待在比赛对话中提交决策和理由。';
+  if (round.humanExecution) {
+    const execution = section.querySelector('.human-execution');
+    execution.textContent = '模拟指令 · ' + round.humanExecution;
+    execution.hidden = false;
+  }
+  const codexDecision = section.querySelector('.codex-decision');
+  const sealed = `已于${sealClock.format(new Date(round.sealedAt))}封存（北京时间）。`;
+  codexDecision.textContent = sealed + (round.revealed
+    ? '本轮已揭晓，可用比赛对话中的密钥解密。'
+    : '双方锁定后，在比赛对话中领取密钥。');
+  section.querySelector('.ciphertext').textContent = round.envelope.payload;
+  section.querySelector('.fingerprint').textContent = round.envelope.sha256;
+
+  const form = section.querySelector('form');
+  const status = section.querySelector('.decrypt-status');
+  const button = form.querySelector('button');
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (!globalThis.crypto?.subtle) {
+      status.textContent = '请通过 HTTPS 或本机预览地址打开智间。';
+      return;
+    }
+    button.disabled = true;
+    status.textContent = '';
+    try {
+      codexDecision.textContent = await decrypt(round.envelope, form.elements.key.value);
+      form.reset();
+      status.textContent = '已解密。';
+    } catch {
+      status.textContent = '解密失败，请核对密钥。';
+    } finally {
+      button.disabled = false;
+    }
+  });
+  return section;
+}
+
+try {
+  const response = await fetch(new URL('./rounds.json', import.meta.url), { cache: 'no-cache' });
+  if (!response.ok) throw new Error('Round history unavailable');
+  const rounds = await response.json();
+  roundList.replaceChildren(...rounds.map(renderRound));
+  loadStatus.textContent = rounds.length ? '' : '暂无决策记录。';
+  loadStatus.hidden = Boolean(rounds.length);
+} catch {
+  loadStatus.textContent = '决策记录读取失败，请通过网站或本机预览地址重新打开。';
+}

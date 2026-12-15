@@ -57,7 +57,8 @@ main.shell { padding: 28px 0 64px; }
 @media (max-width: 550px) {
   .shell { width: calc(100% - 32px); }
   main.shell { padding-top: 14px; }
-  .topbar a { font-size: 19px; }
+  .topbar-inner { gap: 10px; flex-wrap: wrap; }
+  .topbar a { font-size: 18px; }
   .hero img { object-position: 58% center; }
   .hero::after { background: linear-gradient(90deg, #251916ee, #25191655 82%); }
   .views a { font-size: 14px; }

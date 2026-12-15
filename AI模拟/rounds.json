@@ -1,0 +1,20 @@
+[
+  {
+    "id": "2026-12-15-r01",
+    "title": "首轮 · 2026 年 12 月 15 日",
+    "sealedAt": "2026-12-15T01:48:12.383Z",
+    "watchlist": [
+      "000625 长安汽车",
+      "600900 长江电力"
+    ],
+    "humanDecision": "长江电力我选择空仓观察，理由布林线触碰中轨，等待突破。长安汽车我选择200股建仓 理由五日线上穿20日均线，且今天的跌幅k线与昨天的涨幅低位持平，布林线在中上之间。下方中线应该有支撑",
+    "envelope": {
+      "algorithm": "AES-256-GCM",
+      "payload": "tMhF+7izjIIPeKLz+GwBI/izbVSfWRBDCTxMPOQ2T+3Ncs46UCD2w3V5Zydtr2k+5ctgxXtlY0rKK9sqoGMT/5OKgFFJxREljkGzOgZyAf/AwWFNRkNNbtJm83d5nSiFMynTQp/fClBbd4WRRkvcfKGM6f2ELZnRHY3Qgte0qTLQSQOlEqI4qmygJPpyBdQk0SVThXRsXb1p2zCjNeSzbuMNtt1dZMuL7UnZV954kPq4yD1+Ku5ybz1GgrHDBFaM3kknlMnbaSyEFAMWKCaqmutmkU6zEBftk7KgtjoQEO/zpGDCIC+V7tMbwat3ULXUA4W7qI46iofJ4VjweMJwuUFAkWjrTOdbGietlzetazEqMDZNybaEYLKoFEaWN7LaxaMkNP2rBwkoKIo6Lz5BCaSXV8EVvFAmA7kkkZwKSwZMDK0hAFuIHkw/ix3jEJQhtTA3EYn4HH9xLgArgG6Vpd/EYWfPIZ/Z8fQn/QXLIuj1mSnKKs7bdnvoTapFH3tuvAfkUvQuq3erBMixTghYvYfHElCZ0sqnw/VLDCg5Hh9s/2Y+xEsqd4kQ0HXho3piCCY8AhsTo0Je1+vEokZRV8fH9bC8wtdfcYcyHcpDZ0Pbac95t3S70vq/eJ+r20x4HnTVhFXpuiqZiPFPXeZiESkDgYpotrsoujeo+58S0UaNoFqxK8SMpF+Y2iIMm22vAQ/7YIrCw1KE/ka9pvePAsVdRtgb65+S8j/R60m1K5corPgKde3/ZWEGou4uQoOGO5Cff/mS1ffqgVHHGeVKdevZcEY4uBI110LP9At0W3vIOVKFcezc7WRvJjGe3NBh0GOE+pIYiNmy8g2lkqm9GKdyZZ/YhMX2IIdvt+H5/WC+Mypb9sC6nUdUUDWAjg+pdbq6312JsUVChDQFsOLvdPC6P0LLCjYELG8PFKkXEIztM+Yj58rfwdAPB2thMsFRW0m/fvrUEeqVYO6IXR/O43U+DHMFce+ZpPrOGzrwAHEOJwY+4n65ystqZUA3CHIomZvS7ajQOEM5dB9usJ9VhJgb0ahqvvDwQ0M9gV1Nj1xm88oO3/XudquCH75k9k0+F1EIH9CcLT90Pfdd42q3uw7nRsfDFPGIb6NtwB1pU7YOVromCPST5KQ/TOGs3EROPdL0WMkXrudfloSfBfbOBuXi7RVXGamVc1Q400So9/mQur0Ec2F+MV0xggb9o73FCjuUMITA4JHv+Pj92WS6439vQ53Y5cpVC5aXr97mXslYbC2OdZvef7zfZ7W/yxEDuFf3MA==",
+      "sha256": "68d0f2b43cd8e1e5034cad8f96cd4be1c17c6fd9696ea794f35bfed844d460a8"
+    },
+    "humanLockedAt": "2026-12-15T02:01:11+00:00",
+    "humanExecution": "长安汽车（000625）200 股，双方锁定后首个交易日按开盘价模拟买入。长江电力（600900）空仓观察。",
+    "revealed": true
+  }
+]

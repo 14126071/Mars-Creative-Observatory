@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>智间 · 模拟交易决策</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./decisions.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="shell topbar-inner" aria-label="空间导航">
+      <a href="../AI炒股/dist/index.html#briefs">知间</a>
+      <a href="../AI读书/website/dist/index.html">纸间</a>
+      <a href="../AI影像/index.html">指间</a>
+      <a href="#records" aria-current="page">智间</a>
+      <a class="home-link" href="../index.html"><span aria-hidden="true">←</span> 返回首页</a>
+    </nav>
+  </header>
+  <main class="shell">
+    <header class="hero">
+      <img src="./jupiter-cover.jpg" alt="" width="2172" height="724" fetchpriority="high">
+      <div class="hero-copy">
+        <p class="hero-label">模拟交易</p>
+        <h1>智间</h1>
+        <p>一周 · 每人 ¥10,000 <span class="market-scope">· A 股或港股通股票</span></p>
+      </div>
+    </header>
+    <section id="records" class="records" aria-labelledby="records-title">
+      <h2 id="records-title">决策记录</h2>
+      <details class="rules">
+        <summary>日内操作规则</summary>
+        <p>同一交易日可以做多轮。每轮由双方先锁定买入、卖出或观望，再按标的连续竞价中首个起始时刻晚于锁定时间的一分钟开盘价模拟成交。限价条件未满足或该分钟无法成交时，本轮指令失效。</p>
+        <p>A 股按 T+1 执行。当日买入的股票最早下一交易日可卖，当日卖出数量不得超过尚未卖出的可用持仓。首轮沿用双方锁定后下一交易日的开盘价。</p>
+      </details>
+      <p id="load-status" role="status">正在读取决策记录…</p>
+      <div id="rounds"></div>
+    </section>
+  </main>
+  <template id="round-template">
+    <section class="round">
+      <header class="round-header">
+        <h3></h3>
+        <p class="watchlist"></p>
+      </header>
+      <div class="decisions">
+        <article>
+          <h4>你的决策</h4>
+          <p class="human-decision record"></p>
+          <p class="human-execution record" hidden></p>
+        </article>
+        <article>
+          <h4>Codex 的决策</h4>
+          <p class="codex-decision record" aria-live="polite"></p>
+          <details class="envelope">
+            <summary>查看密文与 SHA-256 指纹</summary>
+            <dl>
+              <dt>密文</dt><dd class="ciphertext"></dd>
+              <dt>SHA-256</dt><dd class="fingerprint"></dd>
+            </dl>
+            <form>
+              <label>揭晓密钥 <input name="key" required autocomplete="off" spellcheck="false" autocapitalize="off"></label>
+              <button type="submit">解密</button>
+              <p class="decrypt-status" role="status"></p>
+            </form>
+          </details>
+        </article>
+      </div>
+    </section>
+  </template>
+</body>
+</html>
