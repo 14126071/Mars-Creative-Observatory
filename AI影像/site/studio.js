@@ -9,7 +9,7 @@ function showPanel(moveFocus = false) {
     else tab.removeAttribute('aria-current');
   }
   const title = active.querySelector('h2');
-  document.title = '指间 · ' + (active.id === 'overview' ? '创作总览' : title.textContent);
+  document.title = '制间 · ' + (active.id === 'overview' ? '创作总览' : title.textContent);
   if (moveFocus) title.focus();
 }
 

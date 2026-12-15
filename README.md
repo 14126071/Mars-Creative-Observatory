@@ -1,11 +1,11 @@
-# 知间、纸间、指间与智间
+# 知间、纸间、制间与指间
 
 - `index.html` 是根目录的开屏首页。
 - `AI炒股/` 是金星主题的知间市场观察，包含持仓简报、来源复盘和账本工具。
 - `AI读书/` 是地球主题的纸间读书与创作档案，保留自己的 Git 仓库。
-- `AI影像/` 是火星主题的指间，支持从角色、剧情和漫画故事板接续到图文稿与短视频。
+- `AI影像/` 是火星主题的制间，支持从角色、剧情和漫画故事板接续到图文稿与短视频。
 
-- `AI模拟/` 是木星主题的智间模拟交易决策档案，保存双方的决策、理由和待揭晓的密文。
+- `AI模拟/` 是木星主题的指间模拟交易决策档案，保存双方的决策、理由和待揭晓的密文。
 
 在根目录执行以下命令，使用 Node.js 22.15 或更新版本。
 
@@ -24,4 +24,4 @@ Cloudflare Workers Builds 使用仓库根目录，构建命令为 `npm run build
 
 ## 在另一台电脑继续
 
-同步 GitHub 的 `main` 后，从仓库根目录打开 Codex。指间的项目技能在 [visual-draft-workspace](.agents/skills/visual-draft-workspace/SKILL.md)，当前状态和下一步在 [指间交接](AI影像/handoff.md)。草稿源文件按作品保存在 `AI影像/drafts/`，网页构建只读取 `AI影像/site/`。
+同步 GitHub 的 `main` 后，从仓库根目录打开 Codex。制间的项目技能在 [visual-draft-workspace](.agents/skills/visual-draft-workspace/SKILL.md)，当前状态和下一步在 [制间交接](AI影像/handoff.md)。草稿源文件按作品保存在 `AI影像/drafts/`，网页构建只读取 `AI影像/site/`。

@@ -97,7 +97,7 @@ function renderRound(round) {
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (!globalThis.crypto?.subtle) {
-      status.textContent = '请通过 HTTPS 或本机预览地址打开智间。';
+      status.textContent = '请通过 HTTPS 或本机预览地址打开指间。';
       return;
     }
     button.disabled = true;
