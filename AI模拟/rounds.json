@@ -24,11 +24,14 @@
     "watchlist": [
       "02513.HK 智谱"
     ],
-    "humanDecision": null,
+    "humanDecision": "智谱我选择空仓观察。虽然有上涨趋势，但是量能不足。",
     "envelope": {
       "algorithm": "AES-256-GCM",
       "payload": "rkXtxBuWCEBRCRdelsdp1nPhXuxstE+szv0GqQf4mJ+lLnfsgAkEQVwqlMDgk74DolQUgvD49kR0EiEM0ouFg1Iac9nspmVrZPCVJGuyPdaYsyQlE2VHcjWdJUv2ySfEq5pJZFLEcRK48G8nMuYuomyLI78izh5th7B9iaAjUErQCe3WqBfCXsVLVvqEyAHq+GnoN3iCubEdQYk6e2P9Lb5SGjYV+1v+Br2yNsU+8Biqr8I2LmjMFD1EARyWTjGOXl1LE9LoEaKwB9q3IwcLeSGCPiB+taJux9HgV4V3Dzvt3ueG9U1LL9+6utWlJV8n/DT4yy2uNW9h14LKOPbw6RFIIpGDOI19nkWRCbkbAS4DFx405DSXQcJY6sM5G9b+BXqUFgl4J8lpUoWAP8Om/bJI5XEYmZDEsKHqiLxodoGRKRceRuFBNlnrhb4w8JbrXdU0wus34yd2f273V4Ii1PMKvbESMgu4sgGlAru8naEjKcIWkKWr62N8g5a4xv1kwsQevdML24T1YBST9PB0FfZ+yRvbjEvliCw6rYzdAvnnN4oaCK7Z5Hf6ayXk+RnjAZiS2gO6Hg2wHsf58bnxjAk7aajdeZnRwODfgudpfCM4dA2/QGIc9jwVwfejir6sJ94q8DW4+R6eYtxI+XMvduH/b5shxH/k4nw7vtc+ihzlmw5x12ADLmi5cSQk7keN8Ur0k3hnZwsp89hxZv+t3lpfFiCSYZ3lMq8W+xmsTK/fyAq0fNKaUHvNK7io3n0eG+ndhugYb8ROUoORwajg+eFnvvXikkdKfrUfaRHi2uwXjDAFfaro9v4c7TsBCWMg7+GRMBSnjmfpauYnjajCKRSPoYDclxbYypoKn1bfyqOdWjJJu6FndLB+3i9KAHGsU6Fq5XcP6DzQAJvB/yzb8xAUvLwRdq848jJwl78yBCgUAwSvanoJAR5E28iMdCn2bsJ92m4LVDIhyOc34KQSs2Aelsg=",
       "sha256": "c790e09085f41f6e08565d1847103e2d421b9947fa663d625b6dd6cec7c3d363"
-    }
+    },
+    "humanLockedAt": "2026-12-15T02:35:38+00:00",
+    "humanExecution": "智谱（02513.HK）空仓观察，本轮无委托。",
+    "revealed": true
   }
 ]
