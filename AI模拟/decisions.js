@@ -1,3 +1,5 @@
+import {loadLedger} from './ledger.js';
+
 const loadStatus = document.querySelector('#load-status');
 const template = document.querySelector('#round-template');
 const roundList = document.querySelector('#rounds');
@@ -69,6 +71,10 @@ function renderRound(round) {
   const envelopeDetails = section.querySelector('.envelope');
   envelopeDetails.querySelector('summary').textContent = `${round.title}的密文与 SHA-256 指纹`;
   envelopeDetails.querySelector('.key-label').textContent = `${round.title}的揭晓密钥`;
+  if (round.revealed && round.codexPlaintext) {
+    showPlaintext(round.codexPlaintext);
+    return section;
+  }
   const storageKey = `zhijian:decision:${round.id}:${round.envelope.sha256}`;
   function showPlaintext(plaintext) {
     codexDecision.textContent = plaintext;
@@ -131,3 +137,7 @@ try {
 } catch {
   loadStatus.textContent = '决策记录读取失败，请通过网站或本机预览地址重新打开。';
 }
+
+loadLedger().catch(() => {
+  document.querySelector('#ledger-status').textContent = '模拟账户读取失败，请稍后刷新。';
+});

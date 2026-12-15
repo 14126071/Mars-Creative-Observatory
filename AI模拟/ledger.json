@@ -1,0 +1,15 @@
+{
+  "funding": [
+    {"date":"2026-12-15","amountFen":1000000,"note":"初始本金，每方各 ¥10,000"},
+    {"date":"2026-12-15","amountFen":9000000,"note":"第三轮起，每方补记 ¥90,000"}
+  ],
+  "marks": [],
+  "operations": [
+    {"id":"r01-human-000625","round":"2026-12-15-r01","player":"human","symbol":"000625.SZ","name":"长安汽车","side":"buy","shares":200,"status":"pending","date":"2026-12-15","note":"12 月 16 日开盘价，待核验成交"},
+    {"id":"r01-human-600900","round":"2026-12-15-r01","player":"human","symbol":"600900.SH","name":"长江电力","side":"watch","status":"recorded","date":"2026-12-15"},
+    {"id":"r01-codex-000625","round":"2026-12-15-r01","player":"codex","symbol":"000625.SZ","name":"长安汽车","side":"buy","shares":800,"status":"pending","date":"2026-12-15","note":"12 月 16 日开盘价须在 ¥6.58–¥6.85（含边界），待核验成交"},
+    {"id":"r01-codex-600900","round":"2026-12-15-r01","player":"codex","symbol":"600900.SH","name":"长江电力","side":"watch","status":"recorded","date":"2026-12-15"},
+    {"id":"r02-human-02513","round":"2026-12-15-r02","player":"human","symbol":"02513.HK","name":"智谱","side":"watch","status":"recorded","date":"2026-12-15"},
+    {"id":"r02-codex-02513","round":"2026-12-15-r02","player":"codex","symbol":"02513.HK","name":"智谱","side":"watch","status":"recorded","date":"2026-12-15"}
+  ]
+}

@@ -75,3 +75,19 @@ button:focus-visible { outline-color: var(--accent); }
   .hero img { object-position: 82% center; }
   .hero::after { background: linear-gradient(90deg, #211711f2, #211711b5 51%, #21171122); }
 }
+
+.ledger-note { color: var(--muted); font-size: .875rem; margin-bottom: .75rem; }
+.accounts h3, .operation-title { font-size: 1.3rem; }
+.account-balances { display: flex; flex-wrap: wrap; gap: .75rem 2rem; margin: .75rem 0; }
+.account-balances dt { color: var(--muted); font-size: .875rem; }
+.account-balances dd { margin: 0; font: 650 1.25rem/1.5 var(--ui); }
+.positions { padding-left: 1.2rem; margin: .45rem 0 0; }
+.positions:empty { display: none; }
+.operation-title { margin: 1.5rem 0 .3rem; }
+.ledger-table { overflow-x: auto; border: 1px solid var(--line); background: var(--surface); }
+.ledger-table table { width: 100%; min-width: 55rem; border-collapse: collapse; font-size: .875rem; }
+.ledger-table th, .ledger-table td { padding: .55rem .65rem; text-align: left; vertical-align: top; }
+.ledger-table tbody tr { border-top: 1px solid var(--line); }
+.ledger-table small { display: block; color: var(--muted); }
+.ledger-table th { white-space: nowrap; color: var(--muted); }
+.ledger-table td:nth-last-child(-n+2) { white-space: nowrap; font-variant-numeric: tabular-nums; }
