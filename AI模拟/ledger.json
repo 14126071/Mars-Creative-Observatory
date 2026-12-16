@@ -18,6 +18,6 @@
     {"id":"r03-codex-000625","round":"2026-12-16-r03","player":"codex","symbol":"000625.SZ","name":"长安汽车","side":"watch","status":"recorded","date":"2026-12-16"},
     {"id":"r03-codex-600900","round":"2026-12-16-r03","player":"codex","symbol":"600900.SH","name":"长江电力","side":"watch","status":"recorded","date":"2026-12-16"},
     {"id":"r03-codex-02513","round":"2026-12-16-r03","player":"codex","symbol":"02513.HK","name":"智谱","side":"watch","status":"recorded","date":"2026-12-16"},
-    {"id":"r03-codex-00100","round":"2026-12-16-r03","player":"codex","symbol":"00100.HK","name":"MiniMax","side":"buy","shares":60,"targetAt":"2026-12-16T02:01:00.000Z","status":"pending","date":"2026-12-16","note":"核验 10:01 分钟 K 线开盘价，区间 HK$191–194（含边界）"}
+    {"id":"r03-codex-00100","round":"2026-12-16-r03","player":"codex","symbol":"00100.HK","name":"MiniMax","side":"buy","shares":60,"targetAt":"2026-12-16T02:01:00.000Z","status":"canceled","date":"2026-12-16","note":"10:01–10:02 K 线开盘 HK$194.50，高于 HK$194 上限，委托未成交。东方财富标为 10:02，收盘 HK$193.80 与新浪 10:01 分时价对齐；前一分钟两源均报 HK$194.60。","sourceUrl":"https://quote.eastmoney.com/hk00100.html","verificationSourceUrl":"https://stock.finance.sina.com.cn/hkstock/quotes/00100.html"}
   ]
 }
