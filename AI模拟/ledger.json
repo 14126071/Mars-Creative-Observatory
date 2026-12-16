@@ -10,6 +10,14 @@
     {"id":"r01-codex-000625","round":"2026-12-15-r01","player":"codex","symbol":"000625.SZ","name":"长安汽车","side":"buy","shares":800,"status":"canceled","date":"2026-12-16","note":"开盘 ¥6.50，低于约定成交区间 ¥6.58–¥6.85，原委托失效","sourceUrl":"https://www.laocaifu.com/stock/000625/"},
     {"id":"r01-codex-600900","round":"2026-12-15-r01","player":"codex","symbol":"600900.SH","name":"长江电力","side":"watch","status":"recorded","date":"2026-12-15"},
     {"id":"r02-human-02513","round":"2026-12-15-r02","player":"human","symbol":"02513.HK","name":"智谱","side":"watch","status":"recorded","date":"2026-12-15"},
-    {"id":"r02-codex-02513","round":"2026-12-15-r02","player":"codex","symbol":"02513.HK","name":"智谱","side":"watch","status":"recorded","date":"2026-12-15"}
+    {"id":"r02-codex-02513","round":"2026-12-15-r02","player":"codex","symbol":"02513.HK","name":"智谱","side":"watch","status":"recorded","date":"2026-12-15"},
+    {"id":"r03-human-000625","round":"2026-12-16-r03","player":"human","symbol":"000625.SZ","name":"长安汽车","side":"watch","status":"recorded","date":"2026-12-16","note":"继续持有 200 股，本轮无委托"},
+    {"id":"r03-human-600900","round":"2026-12-16-r03","player":"human","symbol":"600900.SH","name":"长江电力","side":"watch","status":"recorded","date":"2026-12-16"},
+    {"id":"r03-human-02513","round":"2026-12-16-r03","player":"human","symbol":"02513.HK","name":"智谱","side":"watch","status":"recorded","date":"2026-12-16"},
+    {"id":"r03-human-00100","round":"2026-12-16-r03","player":"human","symbol":"00100.HK","name":"MiniMax","side":"watch","status":"recorded","date":"2026-12-16","note":"回踩十日均线后再考虑买入 200 股，本轮无委托"},
+    {"id":"r03-codex-000625","round":"2026-12-16-r03","player":"codex","symbol":"000625.SZ","name":"长安汽车","side":"watch","status":"recorded","date":"2026-12-16"},
+    {"id":"r03-codex-600900","round":"2026-12-16-r03","player":"codex","symbol":"600900.SH","name":"长江电力","side":"watch","status":"recorded","date":"2026-12-16"},
+    {"id":"r03-codex-02513","round":"2026-12-16-r03","player":"codex","symbol":"02513.HK","name":"智谱","side":"watch","status":"recorded","date":"2026-12-16"},
+    {"id":"r03-codex-00100","round":"2026-12-16-r03","player":"codex","symbol":"00100.HK","name":"MiniMax","side":"buy","shares":60,"targetAt":"2026-12-16T02:01:00.000Z","status":"pending","date":"2026-12-16","note":"核验 10:01 分钟 K 线开盘价，区间 HK$191–194（含边界）"}
   ]
 }

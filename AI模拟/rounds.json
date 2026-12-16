@@ -77,7 +77,7 @@
       "02513.HK 智谱",
       "00100.HK MiniMax"
     ],
-    "humanDecision": null,
+    "humanDecision": "长安和长江目前保持不动。理由观察k线均为短期回踩中，未见支撑。智谱保持空仓，理由 昨天触碰60日均线后回踩。需进一步观察方向。 minimax 观望。回踩中如果达到十日均线我会考虑买200股",
     "envelope": {
       "algorithm": "AES-256-GCM",
       "payload": "e8mWF0XgxAe252ILQa3GMqhO7BJnmMl2bziXNkRbQ+UdlRGkm3gBfZrRvbnvCH4VE0J4AwSGgVrSQIIfp+yjqI47bVbXtXygS1U7KFqdn2B4FN+mMU48EJaKkspFPdf/qC+zZfl/m6mBAzTwbIODbg1uGconVMXxQhXccurT/C77JWZFNgBKJLRXgqpj0+UW/iXe3hQSGa5YB0bQHgPfYp/rcmgLywMVqgQe7cZwLzfhEQ1kgwBFq+L6/+U91lqIzrnys5ABVWVCFxB37YbVcyo+6+2q8qAY59fFrXy4702dD4kIOs1fRDiUFllNMrUA0rfwPGPCQSjrS4IkXCGi/THLfUQ7bEpsT+AHP8Oj2mJ0MwrTtxyT44JN0dbUmwS3SwJybhLUzFR3v+9eMCw8PJA6KbuYa087cjfNCStzDHfuIKw69/7+NcZg6x7y/5vFTkTIVtprzyxdvVWmFwgealWb+Wwj6rt3SdhL057YLTFe7VxDMSXsFDsRE5we3aiHFIlU0i6hMCX6YkhfQ2exqM9hM6M3ouYq4ZCY1Llds9qr1iF2gbbu6Dn77giSv3Ypnhvow7Ba5HpmVNasnmDLFPV48y6qqD4gyoatloRHw81hKrb7zjiSezTh5Yj95d9IJhRj1YMTnb6tt+aoCvIBy97FpIcku5y4GTlDP+gi+83pFoD6hVuEhZT5IqtusePEGoySzkanUQ1ucNgg4kMNnXviP4nq1DWJGTLooVkznqPwXoaUflUDwvG5eT76NeL+thav6/9JMbxd1w4Iy4pFDdpsX47XZEfWOcbfYBjfYH5x14cT7f+OndtgkLb3j0cQELd1Qx1wVYQExt8xLTb8ptWSt/gUMfyYB6Zbaa+e2fh9ccU3aF4U4mWHBi/w3Xwx+Bu/QcqfFnpY5I7ubb5HU6JgGKpHAyUCWbYD8+VP+N/0n6c6O18Fhh3VXzQYFe6iixyUI8SeH60p8QfbjoQegYGQ8FfiyUPrq+vz4wmdlEoSiQgc8ut3hNI/0PJu3EuCbg8fySj1KCKghEaIwu+NZSBcuFO925ikSTZnZhW0IUkpQLWFgezd9MuVLKo/XJwSdfKu9kkNstVzOpOY/51krqxpKh97v7lD5J2H+tnOdvq2S4mSa1l/6U9funGY2phXwuABJvxTLPAboFIFW3o=",
@@ -120,6 +120,10 @@
         "source": "腾讯自选股",
         "url": "https://gu.qq.com/hk00100"
       }
-    ]
+    ],
+    "humanLockedAt": "2026-12-16T02:00:24.895Z",
+    "humanExecution": "长安汽车持有现有 200 股。长江电力、智谱和 MiniMax 观望。MiniMax 回踩十日均线后再考虑 200 股，本轮无委托。",
+    "revealed": true,
+    "codexPlaintext": "第三轮模拟决策 · 条件买入 MiniMax（00100.HK）60 股，共 3 手。双方锁定后，以连续竞价下一根完整一分钟 K 线的开盘价核验。开盘价在 HK$191–194（含边界）、当分钟可成交且含费折算金额在可用现金内，才模拟买入。条件不满足则本轮无成交。\n依据 · 09:37:03 延迟报价 HK$192.30，开盘 HK$196.00，报价所示区间 HK$189.60–200.60。价格向下回到区间下半部，目前只愿意用三手试仓，并要求至少回到 HK$191。HK$194 的上限控制追价和资金占用。\n其余标的观望 · 智谱 09:37:02 延迟报价 HK$427.80，低于开盘 HK$429.40，且一手 100 股会占用较大仓位。长安汽车 09:52:06 报 ¥6.44，仍低于今开 ¥6.50。长江电力同期报 ¥30.68，靠近 ¥30.70 的开盘价，早盘方向尚不明确。"
   }
 ]
