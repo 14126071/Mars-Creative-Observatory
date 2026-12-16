@@ -66,5 +66,60 @@
       }
     ],
     "codexPlaintext": "模拟决策 · 智谱 02513.HK · 观望，0 股，本轮无委托。\n资金约束 · 每手 100 股。按 12 月 14 日收盘 453 港元、12 月 15 日港元兑人民币中间价 0.8561 和 0.10% 模拟买入费用估算，一手约 ¥38,820，超过 ¥10,000 本金。按相同汇率和费率，整手买入要到约 116.69 港元或更低才符合预算。\n行情判断 · 截至 12 月 14 日，从上一交易日 417.40 港元反弹至 453.00 港元，单日上涨 8.53%，区间约 405–462 港元。若只看走势，我会观察能否守住上个交易日收盘附近，或者能否放量突破 462 港元。完整交易需要满足资金和整手规则，走势本身不足以产生可执行指令。"
+  },
+  {
+    "id": "2026-12-16-r03",
+    "title": "第三轮 · 长安汽车、长江电力、智谱与 MiniMax",
+    "sealedAt": "2026-12-16T01:52:42.274Z",
+    "watchlist": [
+      "000625 长安汽车",
+      "600900 长江电力",
+      "02513.HK 智谱",
+      "00100.HK MiniMax"
+    ],
+    "humanDecision": null,
+    "envelope": {
+      "algorithm": "AES-256-GCM",
+      "payload": "e8mWF0XgxAe252ILQa3GMqhO7BJnmMl2bziXNkRbQ+UdlRGkm3gBfZrRvbnvCH4VE0J4AwSGgVrSQIIfp+yjqI47bVbXtXygS1U7KFqdn2B4FN+mMU48EJaKkspFPdf/qC+zZfl/m6mBAzTwbIODbg1uGconVMXxQhXccurT/C77JWZFNgBKJLRXgqpj0+UW/iXe3hQSGa5YB0bQHgPfYp/rcmgLywMVqgQe7cZwLzfhEQ1kgwBFq+L6/+U91lqIzrnys5ABVWVCFxB37YbVcyo+6+2q8qAY59fFrXy4702dD4kIOs1fRDiUFllNMrUA0rfwPGPCQSjrS4IkXCGi/THLfUQ7bEpsT+AHP8Oj2mJ0MwrTtxyT44JN0dbUmwS3SwJybhLUzFR3v+9eMCw8PJA6KbuYa087cjfNCStzDHfuIKw69/7+NcZg6x7y/5vFTkTIVtprzyxdvVWmFwgealWb+Wwj6rt3SdhL057YLTFe7VxDMSXsFDsRE5we3aiHFIlU0i6hMCX6YkhfQ2exqM9hM6M3ouYq4ZCY1Llds9qr1iF2gbbu6Dn77giSv3Ypnhvow7Ba5HpmVNasnmDLFPV48y6qqD4gyoatloRHw81hKrb7zjiSezTh5Yj95d9IJhRj1YMTnb6tt+aoCvIBy97FpIcku5y4GTlDP+gi+83pFoD6hVuEhZT5IqtusePEGoySzkanUQ1ucNgg4kMNnXviP4nq1DWJGTLooVkznqPwXoaUflUDwvG5eT76NeL+thav6/9JMbxd1w4Iy4pFDdpsX47XZEfWOcbfYBjfYH5x14cT7f+OndtgkLb3j0cQELd1Qx1wVYQExt8xLTb8ptWSt/gUMfyYB6Zbaa+e2fh9ccU3aF4U4mWHBi/w3Xwx+Bu/QcqfFnpY5I7ubb5HU6JgGKpHAyUCWbYD8+VP+N/0n6c6O18Fhh3VXzQYFe6iixyUI8SeH60p8QfbjoQegYGQ8FfiyUPrq+vz4wmdlEoSiQgc8ut3hNI/0PJu3EuCbg8fySj1KCKghEaIwu+NZSBcuFO925ikSTZnZhW0IUkpQLWFgezd9MuVLKo/XJwSdfKu9kkNstVzOpOY/51krqxpKh97v7lD5J2H+tnOdvq2S4mSa1l/6U9funGY2phXwuABJvxTLPAboFIFW3o=",
+      "sha256": "5724ebfc5caf232e2ed0dab44b974c049b473f363d988b4ce69ad2ca469fa9ef"
+    },
+    "quotes": [
+      {
+        "symbol": "000625 长安汽车",
+        "price": "6.44",
+        "currency": "人民币",
+        "asOf": "2026-12-16T09:52:06+08:00",
+        "kind": "盘中报价",
+        "source": "腾讯自选股",
+        "url": "https://gu.qq.com/sz000625"
+      },
+      {
+        "symbol": "600900 长江电力",
+        "price": "30.68",
+        "currency": "人民币",
+        "asOf": "2026-12-16T09:52:06+08:00",
+        "kind": "盘中报价",
+        "source": "腾讯自选股",
+        "url": "https://gu.qq.com/sh600900"
+      },
+      {
+        "symbol": "02513.HK 智谱",
+        "price": "427.80",
+        "currency": "港元",
+        "asOf": "2026-12-16T09:37:02+08:00",
+        "kind": "约延迟 15 分钟的盘中报价",
+        "source": "腾讯自选股",
+        "url": "https://gu.qq.com/hk02513"
+      },
+      {
+        "symbol": "00100.HK MiniMax",
+        "price": "192.30",
+        "currency": "港元",
+        "asOf": "2026-12-16T09:37:03+08:00",
+        "kind": "约延迟 15 分钟的盘中报价",
+        "source": "腾讯自选股",
+        "url": "https://gu.qq.com/hk00100"
+      }
+    ]
   }
 ]
