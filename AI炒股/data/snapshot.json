@@ -541,6 +541,46 @@
       "publishedAt": "2026-12-15T16:20:00+05:30",
       "retroactive": true,
       "id": "c29b5109da93d6d2cad22999"
+    },
+    {
+      "assessedAt": "2026-12-16T16:08:18+08:00",
+      "direction": "unclear",
+      "confidence": "medium",
+      "retroactive": true,
+      "basis": "未复权",
+      "thresholdBps": 25,
+      "market": "HK",
+      "symbol": "02513",
+      "eventKey": "z-ai-alpha-open-source-community-hangzhou-opening-2026-12-14",
+      "eventType": "开发者生态",
+      "publisher": "浙江日报（浙江在线）",
+      "title": "智谱与杭州上城区合作的开源生态社区开放",
+      "fact": "12 月 14 日智谱阿尔法 AI 开源生态社区在杭州上城开放，计划结合线上门户、线下开发空间及高校资源。浙江日报 12 月 15 日发布报道，12 月 16 日盘中有媒体重提。",
+      "reason": "有助于拓展开发者生态，公开报道称未披露由此带来的收入或订单。原消息之后已有交易，补录事实，不回填股价方向。",
+      "benchmark": "恒生指数",
+      "url": "https://zjnews.zjol.com.cn/zjnews/202612/t20261215_32089039.shtml",
+      "publishedAt": "2026-12-15T05:52:17+08:00",
+      "id": "7e5a70dd7f387f8f08c1e343"
+    },
+    {
+      "assessedAt": "2026-12-16T16:08:18+08:00",
+      "direction": "unclear",
+      "confidence": "medium",
+      "retroactive": true,
+      "basis": "未复权",
+      "thresholdBps": 25,
+      "market": "CN",
+      "symbol": "600977",
+      "eventKey": "china-film-avengers-5-joint-distribution-release-2026-12-16",
+      "eventType": "影片发行",
+      "publisher": "上海证券报（新浪财经转载）",
+      "title": "中国电影参与联合发行的《复仇者联盟5》在内地上映",
+      "fact": "中国电影 10 月 20 日在上证 e 互动称其为影片联合发行方，并确认 12 月 16 日内地档期。今日影片已上映。公司可确认的发行收入金额未见披露。",
+      "reason": "上映落实此前公开的档期。影片票房与公司可确认的发行收入取决于合同及结算，不能据本日股价补填方向。",
+      "benchmark": "上证指数",
+      "url": "https://finance.sina.cn/2026-10-20/detail-inivwitm5792988.d.html",
+      "publishedAt": "2026-10-20T17:29:00+08:00",
+      "id": "4b4c1ecdd6340bb39a48d438"
     }
   ],
   "reviews": [
@@ -680,6 +720,24 @@
       "endpointSession": "2026-12-15",
       "reason": "原判断没有明确方向",
       "state": "unscored"
+    },
+    {
+      "eventId": "41fccf6b7cc208051197ce25",
+      "window": "next-run",
+      "checkedAt": "2026-12-16T04:20:47.044Z",
+      "endpointAt": "2026-12-16T12:00:00+08:00",
+      "endpointSession": "2026-12-16",
+      "reason": "原判断没有明确方向",
+      "state": "unscored"
+    },
+    {
+      "eventId": "0d841c8a9f509441d82d668a",
+      "window": "next-run",
+      "checkedAt": "2026-12-16T04:20:47.044Z",
+      "endpointAt": "2026-12-16T11:30:00+08:00",
+      "endpointSession": "2026-12-16",
+      "reason": "原判断没有明确方向",
+      "state": "unscored"
     }
   ],
   "facts": [],
@@ -803,6 +861,18 @@
       "sentAt": "2026-12-16T08:49:28+08:00",
       "slot": "08:45 档｜盘前简报",
       "content": "12 月 16 日盘前｜北京时间 08:49。上交所和港交所今天正常开市。纳斯达克纽约 12 月 15 日常规时段已经结束，纽约 12 月 16 日为交易日，北京时间 22:30 开盘。\n\n复盘\n• 未有锁定至本档的新方向判断。12 月 9 日德国交通部长就特斯拉辅助驾驶表达乐观，原记录为历史补录，方向不明。12 月 15 日欧盟成员国投票支持，事实有后续进展。纽约当日特斯拉收报 366.18 美元（+1.00%），该进展同样在常规收盘后补录，日涨跌仅作参考，不计方向命中。\n• 黄金ETF 12 月 10 日美联储加息事件原判断偏负面，预定窗口 ETF 上涨 0.14%，小于 0.25% 阈值，仍缺同源、同点 Au99.99 分时数据，超额结果继续待核。\n• 上一交易日两条已核对的早盘记录原方向均不明。泡泡玛特回购 28 万股对应窗口实际 −0.58%，跑输恒指约 0.61 个百分点。中韩半导体ETF临停对应窗口实际 +0.71%，基准仍缺，两条均不计方向命中。\n\n六只标的\n• 智谱（02513）：港交所未见自收盘档以来的新公司公告，未核实到此前采购项目有新进展。\n• 泡泡玛特（09992）：港交所 12 月 15 日 18:31 的报表披露当日回购 29 万股，代价约 3949.91 万港元，拟注销。与近期单日规模相近，方向不明，锁定今日 12:00 对照恒指。昨收 135.70 港元（−1.81%）。\n• 特斯拉（TSLA）：路透社与美联社确认欧盟成员国投票支持辅助驾驶型式批准方案。欧委会正式决定及具体上线时间待确认，股价日内冲高后回落，常规收盘 +1.00%。美国收盘前已公开的投票结果按补录归档。\n• 黄金ETF华安（518880）：昨收 7.563 元，华安公布同日单位净值 7.5824 元，折价约 0.26%。标的参照上金所 Au99.99 昨日官方收盘 798.46 元/克（+0.12%）。本档未见新增停复牌公告，今日 IOPV 待开盘核验。\n• 中国电影（600977）：继续检查 12 月 15 日的三季度业绩说明会，公告渠道暂未见公开问答或纪要。未见自收盘档以来的新公司公告。\n• 中韩半导体ETF（513310）：管理人公告今日开市至 10:30 再次停牌，午间若高溢价仍在，下午可能再临停，安排以公告为准。昨收 3.680 元，12 月 15 日单位净值 3.3381 元，同日净值口径溢价约 10.24%。跟踪中证韩交所中韩半导体指数，今日复牌价格和 IOPV 待核，锁定 11:30 为观察点。\n\n来源\n上交所日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-16&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar\n智谱公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n泡泡玛特回购 https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1215/2026121500915.pdf\n泡泡玛特日行情 https://cn.investing.com/equities/pop-mart-international-group-historical-data\n特斯拉欧盟进展 https://in.marketscreener.com/news/tesla-s-assisted-driving-system-wins-eu-wide-approval-ce7850ded181f227\n美联社交叉核实 https://apnews.com/article/02a3e4627355828bf50df93b79e9b5ed\n特斯拉常规行情 https://www.investing.com/equities/tesla-motors-historical-data\n华安基金净值 https://wap.huaan.com.cn/funds/518880/index.shtml\n上金所日行情 https://www.sge.com.cn/sjzx/quotation_daily_new?end_date=2026-12-15&start_date=2026-12-15\n中国电影公告 https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/600977.phtml\n中韩半导体ETF公告 https://qcloud.fund.eastmoney.com/gonggao/513310%2CAN202612151832745331.html\n临停报道时间 https://m.caizhongshe.cn/article-7538565139533592105.html\n中韩半导体ETF净值 https://fund.eastmoney.com/513310.html\n"
+    },
+    {
+      "id": "market-2026-12-16-midday",
+      "sentAt": "2026-12-16T16:08:18+08:00",
+      "slot": "12:15 档｜午间简报",
+      "content": "12 月 16 日午间｜补归档于收盘档，行情按 A 股 11:30、港股 12:00 截取。上交所、港交所和纳斯达克 12 月 16 日均为当地交易日，美股当日常规时段北京时间 22:30 开始。\n\n复盘\n• 泡泡玛特回购 29 万股，早报方向不明。腾讯同源分时 09:30 由 134.20 到 12:00 的 135.00 港元，实际 +0.60%。恒指由 21807.98 到 21943.49，约 +0.62%，个股跑输约 0.03 个百分点。不计方向命中。\n• 中韩半导体ETF临时停牌，早报方向不明。腾讯分时 10:30 仍显示零成交，复牌后首个有效分钟 10:31 为 3.692 元，11:30 为 3.756 元，实际 +1.73%。缺同点指数起止值，超额待核。不计方向命中。\n• 12 月 10 日加息对应黄金ETF，原判断偏负面，锁定窗口实际 +0.14%，低于 0.25% 阈值。同期 Au99.99 起止分时仍缺，超额继续待核。\n\n六只标的\n• 智谱（02513）午收 444.40 港元（+3.35%）。港交所无新公司公告。盘中报道提到杭州开源社区，该社区 12 月 14 日已开放。\n• 泡泡玛特（09992）午收 135.00 港元（−0.52%）。未查到早报已记录的 29 万股回购之外的新公司披露。\n• 特斯拉（TSLA）纽约 12 月 15 日常规收盘为 366.18 美元（+1.00%）。欧盟成员国投票已归档，欧委会正式决定仍待核实。未见新增重大 SEC 公告。\n• 黄金ETF华安（518880）午收 7.555 元（−0.11%）。跟踪境内黄金现货。上金所延时 Au99.99 页面无可核验的 11:30 同点报价，午间 IOPV 与折溢价待核，未见新增停复牌公告。\n• 中国电影（600977）午收 14.66 元（−3.49%）。公司参与联合发行的《复仇者联盟5》按此前档期上映，未见三季度说明会公开问答或其他新公司公告。\n• 中韩半导体ETF（513310）午收 3.756 元（+2.07%），已核实复牌成交。本档未核实到实际下午停牌安排。标的为中证韩交所中韩半导体指数，12 月 15 日净值口径溢价约 10.24%，午间 IOPV 待核。\n\n来源\n上交所日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-16&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar\n智谱公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n智谱分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk02513\n智谱社区原报道 https://zjnews.zjol.com.cn/zjnews/202612/t20261215_32089039.shtml\n泡泡玛特公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000068054\n泡泡玛特分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk09992\n恒指分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hkHSI\nTesla SEC 文件 https://ir.tesla.com/sec-filings\n特斯拉行情 https://www.investing.com/equities/tesla-motors-historical-data\n欧盟程序 https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving\n黄金ETF分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh518880\n华安黄金净值 https://wap.huaan.com.cn/funds/518880/index.shtml\n上金所延时行情 https://www.sge.com.cn/h5_sjzx/yshq\n中国电影公告 https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900024673&stockCode=600977\n中国电影分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600977\n中国电影发行答复 https://finance.sina.cn/2026-10-20/detail-inivwitm5792988.d.html\n影片档期 https://m.yicai.com/news/103481461.html\n中韩半导体ETF分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh513310\n中韩半导体ETF公告 https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSGG.php?symbol=513310\n中韩半导体ETF净值 https://fund.eastmoney.com/513310.html"
+    },
+    {
+      "id": "market-2026-12-16-close",
+      "sentAt": "2026-12-16T16:08:18+08:00",
+      "slot": "16:00 档｜收盘简报",
+      "content": "12 月 16 日收盘档｜A 股取 15:00，港股取连续交易时段 15:59。最终收市竞价价待核。上交所、港交所及纳斯达克 12 月 16 日均为当地交易日，纽约当日常规时段北京时间 22:30 开始。\n\n复盘\n• 午间档未新增锁定在本档的方向判断，午间原窗口结果照录。\n• 泡泡玛特回购 29 万股，早报方向不明。腾讯同源分时 09:30 由 134.20 到 12:00 的 135.00 港元，实际 +0.60%。恒指由 21807.98 到 21943.49，约 +0.62%，个股跑输约 0.03 个百分点。不计方向命中。\n• 中韩半导体ETF临时停牌，早报方向不明。腾讯分时 10:30 仍显示零成交，复牌后首个有效分钟 10:31 为 3.692 元，11:30 为 3.756 元，实际 +1.73%。缺同点指数起止值，超额待核。不计方向命中。\n• 12 月 10 日加息对应黄金ETF，原判断偏负面，锁定窗口实际 +0.14%，低于 0.25% 阈值。同期 Au99.99 起止分时仍缺，超额继续待核。\n\n六只标的\n• 智谱（02513）15:59 报 442.60 港元（+2.93%），午收 444.40 港元。未见新增公司公告，早间媒体重提的杭州开源社区开放已按历史补录归档。\n• 泡泡玛特（09992）15:59 报 134.90 港元（−0.59%）。披露易所见仍为早报的 29 万股回购，无新报表。\n• 特斯拉（TSLA）最新常规收盘 366.18 美元（+1.00%）。投资者关系页面列有 12 月 15 日 Form 4，未见本档重大经营事项披露；欧委会正式实施决定仍待核实。\n• 黄金ETF华安（518880）收于 7.546 元（−0.22%）。延时 Au99.99 页面约 794.89 元/克，未确认与 15:00 同点。无新增停复牌公告，未取得今日净值或同点 IOPV，收盘折溢价待核。\n• 中国电影（600977）收于 14.32 元（−5.73%）。《复仇者联盟5》上映是已知档期的落实，当天股价跌幅暂无法归因。未见新增公司公告或业绩说明会公开纪要。\n• 中韩半导体ETF（513310）收于 3.702 元（+0.60%），低于午收 3.756 元。下午 13:01 和 15:00 均有成交，未见新增临停公告。跟踪中证韩交所中韩半导体指数，基金今日收盘折溢价待同日净值核实。前一交易日同日净值溢价为 10.24%。\n\n来源\n上交所日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/News/HKEX-Calendar?defaultdate=2026-12-16&sc_lang=en\n纳斯达克日历 https://www.nasdaq.com/trading-calendar\n智谱公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n智谱分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk02513\n智谱社区原报道 https://zjnews.zjol.com.cn/zjnews/202612/t20261215_32089039.shtml\n泡泡玛特公告 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000068054\n泡泡玛特分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hk09992\n恒指分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=hkHSI\nTesla SEC 文件 https://ir.tesla.com/sec-filings\n特斯拉行情 https://www.investing.com/equities/tesla-motors-historical-data\n欧盟程序 https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving\n黄金ETF分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh518880\n华安黄金净值 https://wap.huaan.com.cn/funds/518880/index.shtml\n上金所延时行情 https://www.sge.com.cn/h5_sjzx/yshq\n中国电影公告 https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900024673&stockCode=600977\n中国电影分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600977\n中国电影发行答复 https://finance.sina.cn/2026-10-20/detail-inivwitm5792988.d.html\n影片档期 https://m.yicai.com/news/103481461.html\n中韩半导体ETF分时 https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh513310\n中韩半导体ETF公告 https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSGG.php?symbol=513310\n中韩半导体ETF净值 https://fund.eastmoney.com/513310.html\n半导体ETF午后成交报道 https://m.caizhongshe.cn/article-7538839524647564945.html"
     }
   ],
   "sources": [
