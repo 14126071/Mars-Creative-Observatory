@@ -56,6 +56,17 @@ function setCurrentChannel(route){
    if(link.dataset.nav===current)link.setAttribute('aria-current','page');
    else link.removeAttribute('aria-current');
  }
+ // 左上角返回：纸间首页（我的书架）返回工作区首页；其余分栏返回纸间首页。
+ const homeLink=document.querySelector('.home-link');
+ if(homeLink){
+   if(!route){
+     homeLink.href=new URL('../../../index.html',location.href).href;
+     homeLink.innerHTML='<span aria-hidden="true">←</span> 返回首页';
+   }else{
+     homeLink.href='#/';
+     homeLink.innerHTML='<span aria-hidden="true">←</span> 返回纸间首页';
+   }
+ }
 }
 
 // The workspace serves the reading build under this path. Standalone builds
