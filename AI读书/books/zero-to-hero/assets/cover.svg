@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 410" role="img" aria-label="Zero to Hero 课程笔记封面示意">
+  <rect width="370" height="410" fill="#f2ede1"/>
+  <rect x="16" y="16" width="338" height="378" fill="none" stroke="#c6bca7" stroke-width="1"/>
+  <rect x="24" y="24" width="322" height="362" fill="none" stroke="#d9d1c0" stroke-width="0.6"/>
+
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#263f5a">
+    <text x="185" y="72" text-anchor="middle" font-size="9" letter-spacing="3.4" font-family="ui-monospace, Menlo, monospace" fill="#5d7288">NEURAL NETWORKS</text>
+    <text x="185" y="86" text-anchor="middle" font-size="9" letter-spacing="3.4" font-family="ui-monospace, Menlo, monospace" fill="#5d7288">ZERO TO HERO</text>
+
+    <text x="185" y="168" text-anchor="middle" font-size="54" font-style="italic">Zero to</text>
+    <text x="185" y="226" text-anchor="middle" font-size="58">Hero</text>
+
+    <line x1="138" y1="254" x2="232" y2="254" stroke="#426a91" stroke-width="1"/>
+
+    <text x="185" y="284" text-anchor="middle" font-size="15" font-family="'Songti SC', STSong, serif" fill="#263f5a">神经网络：从零到英雄</text>
+    <text x="185" y="308" text-anchor="middle" font-size="10.5" font-family="'Songti SC', STSong, serif" fill="#5d7288" letter-spacing="1.6">中英双语课程笔记</text>
+
+    <text x="185" y="350" text-anchor="middle" font-size="11" letter-spacing="1.2" fill="#426a91">Andrej Karpathy</text>
+    <text x="185" y="366" text-anchor="middle" font-size="8.5" letter-spacing="2" font-family="ui-monospace, Menlo, monospace" fill="#7d8fa3">N001 — N009 · G001 — G002 · T001 — T003</text>
+  </g>
+
+  <g stroke="#426a91" stroke-width="0.8" fill="none" opacity="0.5">
+    <path d="M52 128 L76 112 L100 128"/>
+    <path d="M76 112 L76 94"/>
+    <circle cx="52" cy="128" r="3.2" fill="#f2ede1"/>
+    <circle cx="76" cy="112" r="3.2" fill="#f2ede1"/>
+    <circle cx="100" cy="128" r="3.2" fill="#f2ede1"/>
+    <circle cx="76" cy="94" r="3.2" fill="#f2ede1"/>
+  </g>
+  <g stroke="#426a91" stroke-width="0.8" fill="none" opacity="0.35">
+    <path d="M318 300 L296 284 L274 300"/>
+    <path d="M296 284 L296 266"/>
+    <circle cx="318" cy="300" r="3.2" fill="#f2ede1"/>
+    <circle cx="296" cy="284" r="3.2" fill="#f2ede1"/>
+    <circle cx="274" cy="300" r="3.2" fill="#f2ede1"/>
+    <circle cx="296" cy="266" r="3.2" fill="#f2ede1"/>
+  </g>
+</svg>

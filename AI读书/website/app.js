@@ -59,7 +59,7 @@ function setCurrentChannel(route){
 
 // The workspace serves the reading build under this path. Standalone builds
 // keep the reading channels available without links to sibling projects.
-if(decodeURI(location.pathname).includes('/AI读书/website/dist/')){
+if(decodeURI(location.pathname).startsWith('/AI读书/website/dist/')){
  for(const link of document.querySelectorAll('[data-workspace]'))link.hidden=false;
 }
 

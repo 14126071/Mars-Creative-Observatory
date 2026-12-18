@@ -1,7 +1,37 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { marked, Marked } from 'marked';
+import katex from 'katex';
+import { createRequire } from 'node:module';
 const root = path.resolve(import.meta.dirname, '..');
+const katexDist = path.join(path.dirname(createRequire(import.meta.url).resolve('katex/package.json')), 'dist');
+
+// 把一篇 Markdown 渲染为 HTML 与可搜索文本:
+//   1. 先取出代码块/行内代码/公式, 避免它们被 HTML 清理和 Markdown 语法误伤
+//   2. 清理原始 HTML, 改写 ../assets/ 路径
+//   3. marked 解析, 再把公式占位符换成 KaTeX 输出
+function renderMarkdown(source, assetPrefix) {
+  const codes = [], inlines = [], maths = [];
+  let s = source.replace(/```[\s\S]*?```/g, (m) => (codes.push(m), `@@CODE${codes.length - 1}@@`));
+  s = s.replace(/`[^`\n]*`/g, (m) => (inlines.push(m), `@@INLINE${inlines.length - 1}@@`));
+  const pushMath = (tex, display) => (maths.push({ tex, display }), `@@MATH${maths.length - 1}@@`);
+  s = s.replace(/\$\$([\s\S]+?)\$\$/g, (m, tex) => pushMath(tex, true));
+  // 以 LaTeX 控制空格 "\ " 结尾的行内公式 (例如 $\large{Q}:\ $), 普通规则会因末尾空格漏掉
+  s = s.replace(/\$(?!\$)((?:[^$\n\\]|\\.)*?\\ )\$(?!\$)/g, (m, tex) => pushMath(tex, false));
+  s = s.replace(/\$(?!\$)((?:[^$\n\\]|\\.)+?)(?<!\s)\$(?!\$)/g, (m, tex) => (/^\s/.test(tex) || !tex.trim() ? m : pushMath(tex, false)));
+  s = s.replace(/<[^>]*>/g, '');
+  s = s.replace(/\]\(\.\.\/assets\//g, `](${assetPrefix}/assets/`);
+  s = s.replace(/@@INLINE(\d+)@@/g, (m, i) => inlines[+i]);
+  s = s.replace(/@@CODE(\d+)@@/g, (m, i) => codes[+i]);
+  let html = marked.parse(s);
+  html = html.replace(/<p>\s*@@MATH(\d+)@@\s*<\/p>/g, (m, i) => `@@MATH${i}@@`);
+  html = html.replace(/@@MATH(\d+)@@/g, (m, i) => {
+    const { tex, display } = maths[+i];
+    return katex.renderToString(tex, { displayMode: display, throwOnError: false, strict: 'ignore' });
+  });
+  const text = s.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/@@MATH(\d+)@@/g, (m, i) => maths[+i].tex).replace(/[#*`]/g, '');
+  return { html, text };
+}
 const dist = path.join(root, 'website/dist');
 await fs.rm(dist, { recursive: true, force: true });
 await fs.mkdir(dist, { recursive: true });
@@ -60,8 +90,8 @@ for (const dir of await fs.readdir(path.join(root, 'books'), { withFileTypes: tr
       const source = chunks[i + 1].trim();
       const title = source.match(/^## (.+)/m)?.[1] || id;
       // Raw HTML is not part of the note format. Keep generated pages content-only.
-      const clean = source.replace(/<[^>]*>/g, '').replace(/\]\(\.\.\/assets\//g, `](books/${meta.id}/assets/`);
-      blocks.push({ id, title, html: marked.parse(clean), text: clean.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/[#*`]/g, '') });
+      const { html, text } = renderMarkdown(source, `books/${meta.id}`);
+      blocks.push({ id, title, html, text });
     }
     const updated = raw.match(/^updated: (.+)$/m)?.[1] || '';
     notes.push({ ...note, number: notes.length + 1, image_count: (md.match(/!\[/g) || []).length, updated, blocks, wordCount: md.replace(/\s/g, '').length,
@@ -79,6 +109,9 @@ for (const name of ['index.html', 'app.js', 'city.svg', 'earth-cover.jpg']) awai
 let css = await fs.readFile(path.join(root, 'website/style.css'), 'utf8');
 if (!process.env.KAMI_FONT_PATH) css = css.replace(/^@font-face\{[^}]+\}\s*/, '');
 await fs.writeFile(path.join(dist, 'style.css'), css);
+// KaTeX 静态资源 (公式由构建期渲染为 HTML, 页面只需样式与字体)
+await fs.cp(path.join(katexDist, 'fonts'), path.join(dist, 'assets/katex/fonts'), { recursive: true });
+await fs.copyFile(path.join(katexDist, 'katex.min.css'), path.join(dist, 'assets/katex/katex.min.css'));
 const ids = [...books.flatMap(b => b.notes), ...writings.flatMap(w => w.chapters)].map(n => n.id);
 if (new Set(ids).size !== ids.length) throw Error('Duplicate note or chapter ID');
 await fs.writeFile(path.join(dist, 'content.json'), JSON.stringify({ books, writings }, null, 2));

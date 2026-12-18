@@ -4,10 +4,15 @@
   "private": true,
   "description": "纸间 · 图文读书档案",
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "node website/build.mjs",
     "check": "node --check website/build.mjs && node --check website/app.js"
   },
-  "dependencies": { "marked": "17.0.5" }
+  "dependencies": {
+    "katex": "^0.19.1",
+    "marked": "17.0.5"
+  }
 }
