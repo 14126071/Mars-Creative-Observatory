@@ -37,11 +37,11 @@ updated: 2026-12-18
 | [N007 · GPT From Scratch](#/read/zth-n007-gpt-from-scratch) | 自注意力、位置编码、生成文本 | 双语 |
 | [N008 · GPT Tokenizer](#/read/zth-n008-tokenizer) | BPE 分词器与它的坑 | 双语 |
 | [N009 · Reproducing GPT-2](#/read/zth-n009-reproducing-gpt2) | 复现 124M 参数的 GPT-2 | 双语 |
-| [G001 · Deep Dive into LLMs](#/read/zth-g001-deep-dive-llms) | 预训练、后训练、推理模型全景 | 英文原稿 |
-| [G002 · How I Use LLMs](#/read/zth-g002-how-i-use-llms) | 日常使用大模型的方法与工作流 | 英文原稿 |
-| [T001 · State of GPT](#/read/zth-t001-state-of-gpt) | 预训练 → SFT → RM → RL 全流程 | 英文原稿 |
-| [T002 · Intro to LLMs](#/read/zth-t002-intro-to-llms) | 大语言模型入门一小时 | 英文原稿 |
-| [T003 · Software in the era of AI](#/read/zth-t003-software-era-ai) | 软件 3.0 与提示词编程 | 英文原稿 |
+| [G001 · Deep Dive into LLMs](#/read/zth-g001-deep-dive-llms) | 预训练、后训练、推理模型全景 | 双语 |
+| [G002 · How I Use LLMs](#/read/zth-g002-how-i-use-llms) | 日常使用大模型的方法与工作流 | 双语 |
+| [T001 · State of GPT](#/read/zth-t001-state-of-gpt) | 预训练 → SFT → RM → RL 全流程 | 双语 |
+| [T002 · Intro to LLMs](#/read/zth-t002-intro-to-llms) | 大语言模型入门一小时 | 双语 |
+| [T003 · Software in the era of AI](#/read/zth-t003-software-era-ai) | 软件 3.0 与提示词编程 | 双语 |
 
 <!-- block: zth-overview-03 -->
 ## 03 · 怎么读这本对照笔记

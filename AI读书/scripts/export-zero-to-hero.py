@@ -142,9 +142,9 @@ CHAPTERS = [
         title="G001 · 深入理解 LLM（像 ChatGPT 这样的大模型）",
         label="G001 · Deep Dive into LLMs",
         display_title="一堂课看懂大模型\nG001 · Deep Dive into LLMs",
-        summary="预训练数据 · 分词 · 幻觉 · 强化学习 · 推理模型",
-        status="英文原稿 · 中文对照待补",
-        boundary="目前为英文原稿（图解已转为网页阅读排版），中文对照待补。",
+        summary="预训练数据 · 分词 · 幻觉 · 强化学习 · 推理模型 · 270 段中英对照",
+        status="双语对照 · 英文原文 + 中文译文",
+        boundary="依据双语 Markdown 笔记整理：英文原文一字未改，中文译文以引用块跟在每段之后；图解与链接保持原貌。",
         intro="来源：G001 - Deep Dive into LLMs.md（通识长视频，约 3.5 小时）。",
     ),
     dict(
@@ -153,9 +153,9 @@ CHAPTERS = [
         title="G002 · 我如何使用 LLM",
         label="G002 · How I Use LLMs",
         display_title="我日常怎么用大模型\nG002 · How I Use LLMs",
-        summary="模型选择与定价 · 推理模型 · 工具调用 · 多模态工作流",
-        status="英文原稿 · 中文对照待补",
-        boundary="目前为英文原稿（图解已转为网页阅读排版），中文对照待补。",
+        summary="模型选择与定价 · 推理模型 · 工具调用 · 多模态工作流 · 129 段中英对照",
+        status="双语对照 · 英文原文 + 中文译文",
+        boundary="依据双语 Markdown 笔记整理：英文原文一字未改，中文译文以引用块跟在每段之后；图解与链接保持原貌。",
         intro="来源：G002 - How I Use LLMs.md（通识视频）。",
     ),
     dict(
@@ -164,9 +164,9 @@ CHAPTERS = [
         title="T001 · GPT 的现状：从预训练到 RLHF",
         label="T001 · State of GPT",
         display_title="训练一个 GPT 助手\nT001 · State of GPT",
-        summary="预训练 · SFT · 奖励模型 · 强化学习 · 怎样用好它",
-        status="英文原稿 · 中文对照待补",
-        boundary="目前为英文原稿（图解已转为网页阅读排版），中文对照待补。",
+        summary="预训练 · SFT · 奖励模型 · 强化学习 · 怎样用好它 · 71 段中英对照",
+        status="双语对照 · 英文原文 + 中文译文",
+        boundary="依据双语 Markdown 笔记整理：英文原文一字未改，中文译文以引用块跟在每段之后；图解与链接保持原貌。",
         intro="来源：T001 - State_of_GPT - Notes.md（Microsoft Build 2023 演讲）。",
     ),
     dict(
@@ -175,9 +175,9 @@ CHAPTERS = [
         title="T002 · 大语言模型入门（导演剪辑版）",
         label="T002 · Intro to LLMs",
         display_title="大模型入门一小时\nT002 · Intro to LLMs",
-        summary="推理与训练 · 网络交互 · 规模扩展 · 工具使用 · 学术视角",
-        status="英文原稿 · 中文对照待补",
-        boundary="目前为英文原稿，中文对照待补。",
+        summary="推理与训练 · 网络交互 · 规模扩展 · 工具使用 · 学术视角 · 67 段中英对照",
+        status="双语对照 · 英文原文 + 中文译文",
+        boundary="依据双语 Markdown 笔记整理：英文原文一字未改，中文译文以引用块跟在每段之后；图解与链接保持原貌。",
         intro="来源：T002 - Intro_to_LLMs - Director's_Cut - Notes.md（演讲，导演剪辑版）。",
     ),
     dict(
@@ -186,9 +186,9 @@ CHAPTERS = [
         title="T003 · AI 时代的软件：软件 3.0",
         label="T003 · Software in the era of AI",
         display_title="AI 时代的软件\nT003 · Software in the era of AI",
-        summary="软件 1.0 / 2.0 / 3.0 · 提示词作为新代码 · 人机协作",
-        status="英文原稿 · 中文对照待补",
-        boundary="目前为英文原稿，中文对照待补。",
+        summary="软件 1.0 / 2.0 / 3.0 · 提示词作为新代码 · 人机协作 · 72 段中英对照",
+        status="双语对照 · 英文原文 + 中文译文",
+        boundary="依据双语 Markdown 笔记整理：英文原文一字未改，中文译文以引用块跟在每段之后；图解与链接保持原貌。",
         intro="来源：T003 - Software_in_the_era_of_AI - Notes.md（YC AI Startup School 演讲）。",
     ),
 ]
@@ -513,11 +513,11 @@ updated: 2026-12-18
 | [N007 · GPT From Scratch](#/read/zth-n007-gpt-from-scratch) | 自注意力、位置编码、生成文本 | 双语 |
 | [N008 · GPT Tokenizer](#/read/zth-n008-tokenizer) | BPE 分词器与它的坑 | 双语 |
 | [N009 · Reproducing GPT-2](#/read/zth-n009-reproducing-gpt2) | 复现 124M 参数的 GPT-2 | 双语 |
-| [G001 · Deep Dive into LLMs](#/read/zth-g001-deep-dive-llms) | 预训练、后训练、推理模型全景 | 英文原稿 |
-| [G002 · How I Use LLMs](#/read/zth-g002-how-i-use-llms) | 日常使用大模型的方法与工作流 | 英文原稿 |
-| [T001 · State of GPT](#/read/zth-t001-state-of-gpt) | 预训练 → SFT → RM → RL 全流程 | 英文原稿 |
-| [T002 · Intro to LLMs](#/read/zth-t002-intro-to-llms) | 大语言模型入门一小时 | 英文原稿 |
-| [T003 · Software in the era of AI](#/read/zth-t003-software-era-ai) | 软件 3.0 与提示词编程 | 英文原稿 |
+| [G001 · Deep Dive into LLMs](#/read/zth-g001-deep-dive-llms) | 预训练、后训练、推理模型全景 | 双语 |
+| [G002 · How I Use LLMs](#/read/zth-g002-how-i-use-llms) | 日常使用大模型的方法与工作流 | 双语 |
+| [T001 · State of GPT](#/read/zth-t001-state-of-gpt) | 预训练 → SFT → RM → RL 全流程 | 双语 |
+| [T002 · Intro to LLMs](#/read/zth-t002-intro-to-llms) | 大语言模型入门一小时 | 双语 |
+| [T003 · Software in the era of AI](#/read/zth-t003-software-era-ai) | 软件 3.0 与提示词编程 | 双语 |
 
 <!-- block: zth-overview-03 -->
 ## 03 · 怎么读这本对照笔记
@@ -574,7 +574,7 @@ def write_book_json(notes):
         "cover_asset": "cover.svg",
         "cover_title": "从零到\n英雄",
         "cover_alt": "课程笔记封面示意",
-        "reading_progress": "N001 已双语 · 其余英文原稿",
+        "reading_progress": "全 14 章均已双语对照",
         "parts": parts,
         "notes": notes,
     }
