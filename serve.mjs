@@ -1,7 +1,7 @@
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { createReadStream } from 'node:fs';
-import { realpath, stat } from 'node:fs/promises';
+import { realpath, stat, writeFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { extname, join, resolve, sep } from 'node:path';
 
@@ -42,6 +42,53 @@ async function pagePath(url) {
   }
 }
 
+const annotationFile = join(root, 'AI读书', 'website', 'annotations.json');
+const annotationDistFile = join(root, 'AI读书', 'website', 'dist', 'annotations.json');
+
+// 纸间阅读批注：仅允许本机回环页面写入，保存到 AI读书/website/annotations.json，
+// 并同步更新 preview 用的 dist 副本，发布时随构建一起带走。
+async function saveAnnotations(req, res) {
+  const port = server.address().port;
+  if (!['127.0.0.1:' + port, 'localhost:' + port].includes(req.headers.host)
+      || req.headers['sec-fetch-site'] === 'cross-site') {
+    res.writeHead(403).end();
+    return;
+  }
+  let raw = '';
+  let size = 0;
+  try {
+    for await (const chunk of req) {
+      size += chunk.length;
+      if (size > 2 * 1024 * 1024) throw Error('too large');
+      raw += chunk;
+    }
+  } catch {
+    res.writeHead(413).end('Payload too large');
+    return;
+  }
+  let parsed;
+  try {
+    parsed = JSON.parse(raw);
+  } catch {
+    res.writeHead(400).end('Bad JSON');
+    return;
+  }
+  const annotations = parsed && typeof parsed === 'object' && parsed.annotations && typeof parsed.annotations === 'object' && !Array.isArray(parsed.annotations)
+    ? parsed.annotations : null;
+  if (!annotations) {
+    res.writeHead(400).end('Bad payload');
+    return;
+  }
+  const text = JSON.stringify({ annotations }, null, 2) + '\n';
+  try {
+    await writeFile(annotationFile, text, 'utf8');
+    await writeFile(annotationDistFile, text, 'utf8').catch(() => {});
+    res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' }).end('{"ok":true}');
+  } catch {
+    res.writeHead(500).end('Save failed');
+  }
+}
+
 const run = promisify(execFile);
 const market = join(root, 'AI炒股');
 
@@ -71,6 +118,11 @@ async function sendMarketSnapshot(req, res) {
 }
 
 const server = createServer(async (req, res) => {
+  const pathname = new URL(req.url, 'http://localhost').pathname;
+  if (req.method === 'POST' && pathname === '/api/paper-annotations') {
+    await saveAnnotations(req, res);
+    return;
+  }
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     res.writeHead(405, { Allow: 'GET, HEAD' }).end();
     return;
