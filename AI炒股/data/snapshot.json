@@ -825,6 +825,26 @@
       "publishedAt": "2026-12-17T19:06:39+08:00",
       "retroactive": true,
       "id": "1e4501e7c37162b55d8306ce"
+    },
+    {
+      "symbol": "TSLA",
+      "market": "US",
+      "eventKey": "tesla-round-rock-cybercab-crash-2026-12-15",
+      "eventType": "运营安全",
+      "publisher": "TechCrunch",
+      "title": "得州朗德罗克警方证实响应一宗 Cybercab 单车事故",
+      "fact": "TechCrunch 于 12 月 17 日引述警方发言人称，警方响应了 12 月 15 日的一宗 Cybercab 单车事故。事故原因和车辆当时的驾驶模式尚未核实。",
+      "reason": "事故可能影响对自动驾驶业务扩张的预期。事故原因与运营影响尚未明确，且报道发布后已有常规交易时段，按历史事件补录。",
+      "confidence": "medium",
+      "basis": "未复权",
+      "benchmark": "纳斯达克100指数",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "direction": "unclear",
+      "publishedAt": "2026-12-17T14:55:00-08:00",
+      "assessedAt": "2026-12-20T11:12:26+08:00",
+      "thresholdBps": 25,
+      "retroactive": true,
+      "id": "76806f40426a3a05f2e2b8e1"
     }
   ],
   "reviews": [
@@ -1171,6 +1191,12 @@
       "sentAt": "2026-12-19T18:54:12+08:00",
       "slot": "16:00 档｜周末复查",
       "content": "12 月 19 日 16:00 档｜北京时间 18:54 归档。上交所、港交所和纳斯达克当地周六均休市，以下价格均为 12 月 18 日收盘参考。下一交易日为 12 月 21 日。\n\n复盘\n• 本档无到期的预锁窗口。智谱员工股权奖励、泡泡玛特回购及纽约旗舰店开业的原记录方向均不明，12 月 21 日港股 12:00 核对股价与恒指。《沙丘3》活动调整原记录方向不明，12 月 21 日沪市 11:30 核对中国电影与上证指数。\n• 黄金ETF对应 12 月 10 日加息的原判断偏负面。锁定窗口实际 +0.14%，低于 0.25% 阈值，仍缺 Au99.99 同源同点分时，超额待核。\n\n六只标的\n• 智谱（02513）收 510.00 港元。港交所仍以 12 月 18 日的员工股权奖励公告为最新，未见本档新增。\n• 泡泡玛特（09992）收 137.00 港元。港交所最新回购及纽约开业进展已归档，本档未见新增。\n• 特斯拉（TSLA）纽约常规收盘 393.33 美元（+4.60%）。加州无人测试许可仍在审查，本档未核实到新结果。\n• 黄金ETF华安（518880）收 7.523 元，同日净值 7.5286 元，折价约 0.07%。基准 Au99.99 收 792.82 元/克，本档未见新增停复牌安排。\n• 中国电影（600977）收 14.44 元。片方取消《沙丘3》中国首映礼及相关观影活动已归档，本档未见新增公司披露。\n• 中韩半导体ETF（513310）收 3.720 元，同日净值 3.4154 元，溢价约 8.92%。跟踪中证韩交所中韩半导体指数，未核实到下个交易日新增临停公告。\n\n来源\n上交所日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_CLR_047_2026.pdf\n纳斯达克日历 https://www.nasdaq.com/trading-calendar\n智谱披露 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n泡泡玛特披露 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000068054\n特斯拉收盘 https://finance.yahoo.com/quote/TSLA/history/?ltr=1\n特斯拉监管进展 https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/\n黄金ETF净值 https://fundf10.eastmoney.com/tsdata_518880.html\n上金所日行情 https://www.sge.com.cn/sjzx/quotation_daily_new?end_date=2026-12-18&start_date=2026-12-18\n片方消息 https://www.bjnews.com.cn/detail/1797667124169794.html\n中国电影公告 https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600977\n中韩半导体ETF净值 https://fund.eastmoney.com/513310.html\n中韩半导体ETF公告 https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSGG.php?symbol=513310\n"
+    },
+    {
+      "id": "market-2026-12-20-morning",
+      "sentAt": "2026-12-20T11:12:26+08:00",
+      "slot": "08:45 档｜周末简报",
+      "content": "12 月 20 日 08:45 档｜北京时间 11:12 归档。上交所、港交所和纳斯达克周日无常规交易。下一常规交易日为 12 月 21 日。以下行情为 12 月 18 日收盘参考。\n\n复盘\n• 智谱员工股权奖励、泡泡玛特回购和纽约旗舰店开业原判断方向不明，待 12 月 21 日港股 12:00 核对标的与恒指。《沙丘3》活动调整原判断方向不明，待 12 月 21 日沪市 11:30 核对中国电影与上证指数。本档没有到期的预锁报价。\n• 黄金ETF对应 12 月 10 日加息的原判断偏负面。锁定窗口实际上涨 0.14%，低于 0.25% 阈值。Au99.99 同源同点分时报价尚缺，相对基准结果待核。\n\n六只标的\n• 智谱（02513）收 510.00 港元（+7.19%）。港交所最新员工股权奖励已归档，本档未发现新增披露。\n• 泡泡玛特（09992）收 137.00 港元（+2.39%）。港交所最新回购与纽约门店开业已归档，本档未发现新增消息。\n• 特斯拉（TSLA）纽约常规收 393.33 美元（+4.60%）。加州无人测试许可未发现新结果。补录 TechCrunch 12 月 17 日报道，得州朗德罗克警方确认响应一宗 Cybercab 单车事故，原因与驾驶模式尚未核实。该报道已跨常规交易时段，作为历史补录，不计入方向评分。\n• 黄金ETF华安（518880）收 7.523 元，净值 7.5286 元，折价约 0.07%。标的资产 Au99.99 收 792.82 元/克（−0.58%）。本档未发现新增停复牌安排。\n• 中国电影（600977）收 14.44 元（+0.77%）。上交所本档未发现新增披露，未发现片方对《沙丘3》活动调整的后续更新。\n• 中韩半导体ETF（513310）收 3.720 元，净值 3.4154 元，溢价约 8.92%。跟踪中证韩交所中韩半导体指数，本档未核实到 12 月 21 日新增临停安排。\n\n来源\n上交所日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/ce_HKSCC_CLR_047_2026.pdf\n纳斯达克日历 https://www.nasdaq.com/trading-calendar\n智谱披露 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n泡泡玛特披露 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000068054\n特斯拉收盘 https://finance.yahoo.com/quote/TSLA/history/?ltr=1\n特斯拉监管进展 https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/\n黄金ETF净值 https://fundf10.eastmoney.com/tsdata_518880.html\n上金所日行情 https://www.sge.com.cn/sjzx/quotation_daily_new?end_date=2026-12-18&start_date=2026-12-18\n片方消息 https://www.bjnews.com.cn/detail/1797667124169794.html\n中国电影公告 https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600977\n中韩半导体ETF净值 https://fund.eastmoney.com/513310.html\n中韩半导体ETF公告 https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSGG.php?symbol=513310\n特斯拉事故报道 https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/\n"
     }
   ],
   "sources": [
