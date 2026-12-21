@@ -144,7 +144,8 @@ const server = createServer(async (req, res) => {
     if (req.method === 'HEAD') res.end();
     else createReadStream(file).on('error', () => res.destroy()).pipe(res);
   } catch {
-    res.writeHead(404).end('Not found');
+    if (res.headersSent) res.destroy();
+    else res.writeHead(404).end('Not found');
   }
 });
 
