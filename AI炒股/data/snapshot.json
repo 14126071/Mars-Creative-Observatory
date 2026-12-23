@@ -866,6 +866,56 @@
       "thresholdBps": 25,
       "retroactive": true,
       "id": "4cf2f20946725a69f4c935f6"
+    },
+    {
+      "market": "CN",
+      "symbol": "513310",
+      "publisher": "华泰柏瑞基金",
+      "direction": "unclear",
+      "confidence": "high",
+      "basis": "未复权",
+      "benchmark": "中证韩交所中韩半导体指数",
+      "thresholdBps": 25,
+      "assessedAt": "2026-12-23T10:24:06+08:00",
+      "eventKey": "huatai-pb-513310-halt-2026-12-23",
+      "title": "中韩半导体ETF开市至 10:30 临停",
+      "eventType": "溢价风险与临时停牌",
+      "fact": "基金管理人公告 12 月 23 日开市至 10:30 停牌。若午间溢价仍高，管理人有权申请下午临停，具体以新公告为准。发布时间采用 12 月 22 日财闻转载时间。",
+      "reason": "复牌恢复场内报价，溢价可能随买卖盘和标的指数变化，方向不明。",
+      "url": "https://money.finance.sina.com.cn/fund/go.php/vAkFundInfo_JJGKXX/q/5791876.phtml",
+      "publicationTimeSource": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezefm7205861.shtml",
+      "publishedAt": "2026-12-22T19:09:00+08:00",
+      "scoreWindow": "next-run",
+      "firstTradableAt": "2026-12-23T10:30:00+08:00",
+      "nextQuoteAt": "2026-12-23T11:30:00+08:00",
+      "nextQuoteSession": "2026-12-23",
+      "entryCalendar": "https://money.finance.sina.com.cn/fund/go.php/vAkFundInfo_JJGKXX/q/5791876.phtml",
+      "id": "7911693be771a8b2afa5d5b2"
+    },
+    {
+      "market": "CN",
+      "symbol": "513310",
+      "publisher": "华泰柏瑞基金",
+      "direction": "unclear",
+      "confidence": "high",
+      "basis": "未复权",
+      "benchmark": "中证韩交所中韩半导体指数",
+      "thresholdBps": 25,
+      "assessedAt": "2026-12-23T10:24:06+08:00",
+      "eventKey": "huatai-pb-513310-krx-2027-holiday-subscription-calendar",
+      "title": "华泰柏瑞公布中韩半导体ETF 2027 年境外休市申赎安排",
+      "eventType": "申购赎回安排",
+      "fact": "基金公告列明 2027 年 3 月 1 日等八个境外非交易日暂停申购赎回，场内仍可交易。发布时间采用公告转载页时间。",
+      "reason": "申赎暂停时场内价格与净值之间的套利可能受限，方向取决于届时供需。",
+      "url": "https://money.finance.sina.com.cn/fund/go.php/vAkFundInfo_JJGKXX/q/5791877.phtml",
+      "publicationTimeSource": "https://gubaposthk.eastmoney.com/news%2Csh513310%2C1813279495.html",
+      "publishedAt": "2026-12-22T19:06:36+08:00",
+      "scoreWindow": "next-run",
+      "firstTradableAt": "2026-12-23T10:30:00+08:00",
+      "nextQuoteAt": "2026-12-23T11:30:00+08:00",
+      "nextQuoteSession": "2026-12-23",
+      "entryCalendar": "https://money.finance.sina.com.cn/fund/go.php/vAkFundInfo_JJGKXX/q/5791876.phtml",
+      "id": "fd821c188368412c0c658a00"
     }
   ],
   "reviews": [
@@ -1039,6 +1089,42 @@
       "checkedAt": "2026-12-17T04:14:11.599Z",
       "endpointAt": "2026-12-17T11:30:00+08:00",
       "endpointSession": "2026-12-17",
+      "reason": "原判断没有明确方向",
+      "state": "unscored"
+    },
+    {
+      "eventId": "69035a3fd5c4ec859f4b3a06",
+      "window": "next-run",
+      "checkedAt": "2026-12-23T10:23:12+08:00",
+      "endpointAt": "2026-12-21T12:00:00+08:00",
+      "endpointSession": "2026-12-21",
+      "reason": "原判断没有明确方向",
+      "state": "unscored"
+    },
+    {
+      "eventId": "74e9636f27bcd5825148f74e",
+      "window": "next-run",
+      "checkedAt": "2026-12-23T10:23:12+08:00",
+      "endpointAt": "2026-12-21T12:00:00+08:00",
+      "endpointSession": "2026-12-21",
+      "reason": "原判断没有明确方向",
+      "state": "unscored"
+    },
+    {
+      "eventId": "9fff34bab25b61e9f9a4be8f",
+      "window": "next-run",
+      "checkedAt": "2026-12-23T10:23:12+08:00",
+      "endpointAt": "2026-12-21T12:00:00+08:00",
+      "endpointSession": "2026-12-21",
+      "reason": "原判断没有明确方向",
+      "state": "unscored"
+    },
+    {
+      "eventId": "880c61ae6e4d3e3314072a1f",
+      "window": "next-run",
+      "checkedAt": "2026-12-23T10:23:12+08:00",
+      "endpointAt": "2026-12-21T11:30:00+08:00",
+      "endpointSession": "2026-12-21",
       "reason": "原判断没有明确方向",
       "state": "unscored"
     }
@@ -1230,6 +1316,12 @@
       "sentAt": "2026-12-20T23:27:31+08:00",
       "slot": "12:15 档｜周末复查",
       "content": "12 月 20 日 12:15 档｜北京时间 23:27 实际归档，晚于同日收盘档。沪市、港股和纳斯达克周日无常规交易，下一常规交易日为各市场当地 12 月 21 日。下列价格为 12 月 18 日收盘参考。\n\n复盘\n• 周日没有 A 股 11:30 或港股 12:00 报价，本档没有到期的预先锁定窗口。智谱员工股权奖励、泡泡玛特 29 万股回购及纽约旗舰店开业，原判断均为方向不明，仍待 12 月 21 日港股 12:00 核对股价与恒指。\n• 中国电影相关《沙丘3》首映活动调整，原判断方向不明，仍待 12 月 21 日沪市 11:30 核对股价与上证指数。\n• 黄金ETF对应 12 月 10 日美联储加息，原判断偏负面，锁定窗口实际上涨 0.14%，未达 0.25% 阈值。Au99.99 的同源同点分时报价仍缺，相对结果待核。\n\n六只标的\n• 智谱（02513）收 510.00 港元。港交所最新披露仍为 12 月 18 日员工股权奖励，本档未发现新增。\n• 泡泡玛特（09992）收 137.00 港元。港交所最新披露仍为 12 月 18 日股份回购，美国旗舰店开业此前已记录，本档未发现实质更新。\n• 特斯拉（TSLA）收 393.33 美元（+4.60%）。得州向奥斯汀芯片研发设施提供 4,000 万美元补助已由先执行的收盘档归档，此次复查未发现新增监管决定或公司披露。\n• 黄金ETF华安（518880）收 7.523 元，单位净值 7.5286 元，折价约 0.07%。标的资产 Au99.99 收 792.82 元/克（−0.58%）。本档未发现新增停复牌安排。\n• 中国电影（600977）收 14.44 元。上交所未发现新增公司披露，已归档的《沙丘3》首映活动调整未发现新增进展。\n• 中韩半导体ETF（513310）收 3.720 元，单位净值 3.4154 元，溢价约 8.92%。基金跟踪中证韩交所中韩半导体指数，最新核实公告为 12 月 18 日溢价提示。本档未发现下个交易日新增临停公告。\n\n来源\n沪市休市安排 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港股交易日历 https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/cc_HKSCC_CLR_047_2026.pdf#page=3\n纳斯达克交易日历 https://www.nasdaq.com/trading-calendar\n智谱披露 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n泡泡玛特披露 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000068054\n特斯拉行情 https://stockanalysis.com/stocks/tsla/history/?period=daily\n特斯拉监管披露 https://ir.tesla.com/sec-filings\n得州州长办公室公告 https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla\n公告分发时间 https://www.einpresswire.com/article/963619391/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla\n华安基金净值 https://huaan.com.cn/funds/518880/index.shtml\n上金所日行情 https://www.sge.com.cn/sjzx/quotation_daily_new?end_date=2026-12-18&start_date=2026-12-18\n中国电影公告 https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600977\n片方消息 https://www.bjnews.com.cn/detail/1797667124169794.html\n中韩半导体ETF报价 https://summary.jrj.com.cn/stock/sh/513310\n中韩半导体ETF净值与公告 https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSGG.php?symbol=513310\n"
+    },
+    {
+      "id": "market-2026-12-23-close-precheck",
+      "sentAt": "2026-12-23T10:24:06+08:00",
+      "slot": "16:00 档｜提前触发复查",
+      "content": "12 月 23 日 16:00 任务提前触发｜北京时间 10:24 归档盘中预查。按交易所日历，沪市、港股、纳斯达克 12 月 23 日均为当地交易日。A 股 15:00、港股 16:00 及港股收市竞价结果尚未产生，收盘档待核。\n\n12 月 21 日锁定窗口复盘\n• 智谱员工股权奖励，原判断方向不明。09:30 至 12:00 股价由 524.00 涨至 558.00 港元（+6.49%），恒指同期 +0.74%，相对 +5.75 个百分点，不计方向分。\n• 泡泡玛特 29 万股回购与纽约旗舰店开业，两个原判断均为方向不明。09:30 至 12:00 股价由 138.50 涨至 140.70 港元（+1.59%），恒指同期 +0.74%，相对 +0.85 个百分点，两项均不计方向分。\n• 中国电影相关《沙丘3》首映活动取消，原判断方向不明。09:30 至 11:30 股价由 14.44 涨至 14.85 元（+2.84%），上证指数同期 +0.52%，相对 +2.32 个百分点，不计方向分。\n• 黄金ETF对应 12 月 10 日美联储加息，原判断偏负面，锁定窗口实际 +0.14%，未达 0.25% 阈值。Au99.99 同源同点报价仍缺，相对结果待核。以上 12 月 21 日标的与指数使用腾讯同源未复权分时。\n\n六只标的\n• 智谱（02513）查阅港交所披露，本档未核实到股权奖励后的新增公告。\n• 泡泡玛特（09992）查阅港交所披露及旗舰店报道，本档未核实到新增实质进展。\n• 特斯拉（TSLA）投资者关系 SEC 披露未见 12 月 22 日新文件。媒体跟进坦帕专用充电站计划，项目在本月早些时候已见报道，仍在审批，未核实到正式投运。12 月 22 日完整常规收盘价暂缺一致口径。\n• 黄金ETF华安（518880）12 月 22 日收 7.380 元，单位净值 7.390 元，折价约 0.14%。上金所 Au99.99 同日收 778.27 元/克（−1.43%）。本档未核实到新增停复牌安排。\n• 中国电影（600977）查阅上交所公司公告及《沙丘3》报道，本档未核实到新增公司披露或首映活动变更。\n• 中韩半导体ETF（513310）12 月 22 日收 3.620 元，单位净值 3.2959 元，溢价约 9.83%。基金跟踪中证韩交所中韩半导体指数。基金公告 12 月 23 日开市至 10:30 临停，午间若溢价仍较高可申请下午临停，实际安排待后续公告。基金另公布 2027 年八个境外非交易日暂停申赎，二级市场仍可交易。\n\n来源\n智谱披露 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000286748\n泡泡玛特披露 https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&market=SEHK&stockId=1000068054\n特斯拉 SEC 披露 https://ir.tesla.com/sec-filings\n坦帕充电站进展 https://evxl.co/2026/12/22/tesla-tampa-48-stall-private-charging-hub-dale-mabry/\n华安黄金ETF净值 https://huaan.com.cn/funds/518880/index.shtml\n华安黄金ETF报价 https://finance.sina.com.cn/fund/quotes/518880/bc.shtml?cref=cj\n上金所行情 https://www.sge.com.cn/sjzx/quotation_daily_new?end_date=2026-12-22&start_date=2026-12-22\n中国电影公告 https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600977\n中韩半导体ETF报价 https://summary.jrj.com.cn/stock/sh/513310\n中韩半导体ETF净值 https://fund.eastmoney.com/513310.html\n临时停牌公告 https://money.finance.sina.com.cn/fund/go.php/vAkFundInfo_JJGKXX/q/5791876.phtml\n申赎安排公告 https://money.finance.sina.com.cn/fund/go.php/vAkFundInfo_JJGKXX/q/5791877.phtml\n上交所日历 https://www.sse.com.cn/disclosure/dealinstruc/closed/\n港交所日历 https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/HKSCC/2026/cc_HKSCC_CLR_047_2026.pdf#page=3\n纳斯达克日历 https://www.nasdaq.com/market-activity/stock-market-holiday-schedule\n智谱分时 https://web.ifzq.gtimg.cn/appstock/app/day/query?code=hk02513\n泡泡玛特分时 https://web.ifzq.gtimg.cn/appstock/app/day/query?code=hk09992\n恒生指数分时 https://web.ifzq.gtimg.cn/appstock/app/day/query?code=hkHSI\n中国电影分时 https://web.ifzq.gtimg.cn/appstock/app/day/query?code=sh600977\n上证指数分时 https://web.ifzq.gtimg.cn/appstock/app/day/query?code=sh000001\n"
     }
   ],
   "sources": [
