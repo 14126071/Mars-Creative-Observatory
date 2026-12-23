@@ -3,7 +3,7 @@
     {"date":"2026-12-15","amountFen":1000000,"note":"初始本金，每方各 ¥10,000"},
     {"date":"2026-12-15","amountFen":9000000,"note":"第三轮起，每方补记 ¥90,000"}
   ],
-  "marks": [{"symbol":"000625.SZ","priceCny":6.37,"date":"2026-12-18","asOf":"2026-12-18T15:00:00+08:00","sourceUrl":"https://cn.investing.com/equities/changan-auto-a-historical-data"}],
+  "marks": [{"symbol":"000625.SZ","priceCny":6.41,"date":"2026-12-21","asOf":"2026-12-21T15:00:00+08:00","sourceUrl":"https://www.laocaifu.com/stock/000625/lishi/"}],
   "operations": [
     {"id":"r01-human-000625","round":"2026-12-15-r01","player":"human","symbol":"000625.SZ","name":"长安汽车","side":"buy","shares":200,"status":"filled","date":"2026-12-16","note":"按开盘价模拟成交，单边手续费 0.10%","filledAt":"2026-12-16T09:30:00+08:00","price":"6.50","currency":"人民币","grossFen":130000,"feeFen":130,"sourceUrl":"https://www.laocaifu.com/stock/000625/"},
     {"id":"r01-human-600900","round":"2026-12-15-r01","player":"human","symbol":"600900.SH","name":"长江电力","side":"watch","status":"recorded","date":"2026-12-15"},
