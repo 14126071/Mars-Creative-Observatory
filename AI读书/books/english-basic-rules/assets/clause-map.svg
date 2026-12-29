@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1010" role="img" aria-labelledby="title desc">
+<title id="title">三大从句关系图：名词性从句作主宾表同位，定语从句修饰先行词，状语从句相当于副词</title>
+<desc id="desc">从句是完整的陈述句结构，却当名词、形容词或副词用。下面分卡片列出名词性从句的五种成分、定语从句的限定与非限定、状语从句的九类，以及简单联词、词组联词、加缀联词的分类。</desc>
+<defs>
+<style>
+text{font-family:"Songti SC","STSong","PingFang SC",serif;fill:#24241f}
+.blue{fill:#1b365d}.muted{fill:#77766e}.sage{fill:#5f6b57}.wt{fill:#faf9f5}
+.mono{font-family:"Georgia","Times New Roman",serif}
+</style>
+<marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#8e9785" stroke-width="2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#f5f4ed"/>
+<text x="60" y="62" font-size="20" class="blue">第32条 / 从句</text>
+<text x="60" y="120" font-size="39">一个完整的句子，当了名词、形容词或副词</text>
+
+<rect x="470" y="152" width="460" height="68" rx="6" fill="#1b365d"/>
+<text x="700" y="194" font-size="23" class="wt" text-anchor="middle">从句：结构完整，作用等于一个词</text>
+<path d="M700 220V246H260V292" fill="none" stroke="#8e9785" stroke-width="2" marker-end="url(#a)"/>
+<path d="M700 246V292" fill="none" stroke="#8e9785" stroke-width="2" marker-end="url(#a)"/>
+<path d="M700 246H1140V292" fill="none" stroke="#8e9785" stroke-width="2" marker-end="url(#a)"/>
+
+<!-- 名词性从句 -->
+<rect x="60" y="300" width="400" height="482" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<rect x="60" y="300" width="400" height="56" rx="6" fill="#1b365d"/>
+<rect x="60" y="340" width="400" height="16" fill="#1b365d"/>
+<text x="86" y="337" font-size="23" class="wt">名词性从句</text>
+<text x="434" y="337" font-size="18" text-anchor="end" fill="#dce4ee">＝ 名词</text>
+<text x="86" y="392" font-size="18" class="muted">从句在句子里当名词用，可作五种成分：</text>
+<text x="86" y="430" font-size="20" class="blue">主语</text><text x="86" y="456" font-size="18" class="mono">What you did is right.</text>
+<text x="86" y="504" font-size="20" class="blue">宾语</text><text x="86" y="530" font-size="18" class="mono">He said that he had done his work.</text>
+<text x="86" y="578" font-size="20" class="blue">表语</text><text x="86" y="604" font-size="18" class="mono">This is what I will want.</text>
+<text x="86" y="652" font-size="20" class="blue">同位语</text><text x="86" y="678" font-size="18" class="mono">The fact that he had told the truth</text><text x="86" y="702" font-size="18" class="mono">could not be denied.</text>
+<text x="86" y="740" font-size="20" class="blue">介词宾语</text><text x="86" y="766" font-size="18" class="mono">on which shelf he kept it</text>
+
+<!-- 定语从句 -->
+<rect x="500" y="300" width="400" height="482" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<rect x="500" y="300" width="400" height="56" rx="6" fill="#1b365d"/>
+<rect x="500" y="340" width="400" height="16" fill="#1b365d"/>
+<text x="526" y="337" font-size="23" class="wt">定语从句</text>
+<text x="874" y="337" font-size="18" text-anchor="end" fill="#dce4ee">＝ 形容词</text>
+<text x="526" y="392" font-size="18" class="muted">放在先行词之后；联词在从句中充当成分。</text>
+
+<rect x="520" y="410" width="360" height="126" rx="5" fill="#f5f4ed" stroke="#dddcd0"/>
+<text x="540" y="442" font-size="20" class="blue">限定性：不加逗号，译“……的”</text>
+<text x="540" y="478" font-size="18" class="mono">the book which you want</text>
+<text x="540" y="508" font-size="18" class="mono">one day when we were young</text>
+
+<rect x="520" y="552" width="360" height="160" rx="5" fill="#f5f4ed" stroke="#dddcd0"/>
+<text x="540" y="584" font-size="20" class="sage">非限定性：加逗号，补充说明</text>
+<text x="540" y="618" font-size="18" class="mono">I read a novel, which was very</text>
+<text x="540" y="642" font-size="18" class="mono">interesting.</text>
+<text x="540" y="674" font-size="18" class="mono">He often helps me, which is his</text>
+<text x="540" y="698" font-size="18" class="mono">kindness.　（可说明整个主句）</text>
+
+<text x="526" y="744" font-size="17" class="muted">that 指人指物皆可；who 只指人；</text>
+<text x="526" y="768" font-size="17" class="muted">介词后的 whom 不能用 who 代替。</text>
+
+<!-- 状语从句 -->
+<rect x="940" y="300" width="400" height="482" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<rect x="940" y="300" width="400" height="56" rx="6" fill="#1b365d"/>
+<rect x="940" y="340" width="400" height="16" fill="#1b365d"/>
+<text x="966" y="337" font-size="23" class="wt">状语从句</text>
+<text x="1314" y="337" font-size="18" text-anchor="end" fill="#dce4ee">＝ 副词</text>
+<text x="966" y="392" font-size="18" class="muted">修饰主句的动词、形容词或整个主句；</text>
+<text x="966" y="416" font-size="18" class="muted">联词在从句中作状语。</text>
+<text x="966" y="462" font-size="19"><tspan class="blue">时间 </tspan><tspan class="mono">when, while, as, before, after</tspan></text>
+<text x="966" y="502" font-size="19"><tspan class="blue">原因 </tspan><tspan class="mono">because, since, as, now that</tspan></text>
+<text x="966" y="542" font-size="19"><tspan class="blue">条件 </tspan><tspan class="mono">if, unless, as long as</tspan></text>
+<text x="966" y="582" font-size="19"><tspan class="blue">结果 </tspan><tspan class="mono">so…that, such…that</tspan></text>
+<text x="966" y="622" font-size="19"><tspan class="blue">目的 </tspan><tspan class="mono">so that, in order that, lest</tspan></text>
+<text x="966" y="662" font-size="19"><tspan class="blue">让步 </tspan><tspan class="mono">though, although, even if, as</tspan></text>
+<text x="966" y="702" font-size="19"><tspan class="blue">比较 </tspan><tspan class="mono">than, as…as</tspan></text>
+<text x="966" y="742" font-size="19"><tspan class="blue">方式 </tspan><tspan class="mono">as, as if</tspan><tspan class="blue">　地点 </tspan><tspan class="mono">where</tspan></text>
+
+<!-- 联词 -->
+<rect x="60" y="806" width="1280" height="192" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="90" y="846" font-size="22" class="blue">联词：从句开头的信号词</text>
+<text x="1340" y="846" font-size="18" class="muted" text-anchor="end">有些联词可省 → 第33条</text>
+<text x="90" y="886" font-size="19"><tspan class="blue">简单联词</tspan> <tspan class="mono">if / when / as / that</tspan></text>
+<text x="470" y="886" font-size="19"><tspan class="blue">词组联词</tspan> <tspan class="mono">as soon as / so that / in order that</tspan></text>
+<text x="960" y="886" font-size="19"><tspan class="blue">加缀联词</tspan> <tspan class="mono">whoever / wherever</tspan></text>
+<text x="90" y="924" font-size="19" class="muted">易错三个（加缀是加 ever 或 soever 加强语气，词尾 e 先去掉）：</text>
+<text x="90" y="954" font-size="19"><tspan class="blue">but / but that</tspan> ＝ that…not、who…not 或 unless：<tspan class="mono">There is no one but knows this matter.</tspan></text>
+<text x="90" y="984" font-size="19"><tspan class="blue">till 与 until</tspan> 同义，但 till 引导的从句只能放主句后，until 前后都可以；<tspan class="blue">for 与 because</tspan>：because 最保险，for 只表推断原因、放主句后。</text>
+</svg>

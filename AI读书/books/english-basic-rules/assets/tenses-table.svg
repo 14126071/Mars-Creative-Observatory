@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 850" role="img" aria-labelledby="title desc">
+<title id="title">十六种时态总表：四种时间乘四种形式，以 work 为例</title>
+<desc id="desc">行为现在、过去、将来、过去将来，列为一般、进行、完成、完成进行，共十六格，每格给出以 work 为例的形式与书中编号。</desc>
+<defs><style>text{font-family:"Songti SC","STSong","PingFang SC",serif;fill:#24241f}.blue{fill:#1b365d}.muted{fill:#77766e}.wt{fill:#faf9f5}.sub{fill:#c3d0df}.mono{font-family:"Georgia","Times New Roman",serif}</style></defs>
+<rect width="100%" height="100%" fill="#f5f4ed"/>
+<text x="60" y="62" font-size="20" class="blue">第38条 / 动词的时态</text>
+<text x="60" y="120" font-size="39">十六种时态：四种时间 × 四种形式</text>
+<text x="1340" y="120" font-size="20" class="muted" text-anchor="end">以 work 为例 · 编号同原书</text>
+<rect x="60" y="168" width="180" height="62" rx="5" fill="#ebe7da"/>
+<text x="150" y="207" font-size="19" text-anchor="middle" class="muted">时间 ＼ 形式</text>
+<rect x="248" y="168" width="267" height="62" rx="5" fill="#1b365d"/>
+<text x="381" y="196" font-size="22" text-anchor="middle" class="wt">一般</text>
+<text x="381" y="220" font-size="15" text-anchor="middle" class="sub">Simple</text>
+<rect x="523" y="168" width="267" height="62" rx="5" fill="#1b365d"/>
+<text x="656" y="196" font-size="22" text-anchor="middle" class="wt">进行</text>
+<text x="656" y="220" font-size="15" text-anchor="middle" class="sub">Continuous</text>
+<rect x="798" y="168" width="267" height="62" rx="5" fill="#1b365d"/>
+<text x="931" y="196" font-size="22" text-anchor="middle" class="wt">完成</text>
+<text x="931" y="220" font-size="15" text-anchor="middle" class="sub">Perfect</text>
+<rect x="1073" y="168" width="267" height="62" rx="5" fill="#1b365d"/>
+<text x="1206" y="196" font-size="22" text-anchor="middle" class="wt">完成进行</text>
+<text x="1206" y="220" font-size="15" text-anchor="middle" class="sub">Perfect Continuous</text>
+<rect x="60" y="236" width="180" height="126" rx="5" fill="#ebe7da"/>
+<text x="150" y="292" font-size="23" text-anchor="middle" class="blue">现在</text>
+<text x="150" y="320" font-size="14" text-anchor="middle" class="muted">Present</text>
+<rect x="248" y="236" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="381" y="266" font-size="15" text-anchor="middle" class="muted">第 1 种</text>
+<text x="381" y="318" font-size="21" text-anchor="middle" class="mono blue">work / works</text>
+<rect x="523" y="236" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="656" y="266" font-size="15" text-anchor="middle" class="muted">第 9 种</text>
+<text x="656" y="318" font-size="21" text-anchor="middle" class="mono blue">am/is/are working</text>
+<rect x="798" y="236" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="931" y="266" font-size="15" text-anchor="middle" class="muted">第 5 种</text>
+<text x="931" y="318" font-size="21" text-anchor="middle" class="mono blue">have/has worked</text>
+<rect x="1073" y="236" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="1206" y="266" font-size="15" text-anchor="middle" class="muted">第 13 种</text>
+<text x="1206" y="306" font-size="21" text-anchor="middle" class="mono blue">have/has been</text>
+<text x="1206" y="336" font-size="21" text-anchor="middle" class="mono blue">working</text>
+<rect x="60" y="370" width="180" height="126" rx="5" fill="#ebe7da"/>
+<text x="150" y="426" font-size="23" text-anchor="middle" class="blue">过去</text>
+<text x="150" y="454" font-size="14" text-anchor="middle" class="muted">Past</text>
+<rect x="248" y="370" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="381" y="400" font-size="15" text-anchor="middle" class="muted">第 2 种</text>
+<text x="381" y="452" font-size="21" text-anchor="middle" class="mono blue">worked</text>
+<rect x="523" y="370" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="656" y="400" font-size="15" text-anchor="middle" class="muted">第 10 种</text>
+<text x="656" y="452" font-size="21" text-anchor="middle" class="mono blue">was/were working</text>
+<rect x="798" y="370" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="931" y="400" font-size="15" text-anchor="middle" class="muted">第 6 种</text>
+<text x="931" y="452" font-size="21" text-anchor="middle" class="mono blue">had worked</text>
+<rect x="1073" y="370" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="1206" y="400" font-size="15" text-anchor="middle" class="muted">第 14 种</text>
+<text x="1206" y="452" font-size="21" text-anchor="middle" class="mono blue">had been working</text>
+<rect x="60" y="504" width="180" height="126" rx="5" fill="#ebe7da"/>
+<text x="150" y="560" font-size="23" text-anchor="middle" class="blue">将来</text>
+<text x="150" y="588" font-size="14" text-anchor="middle" class="muted">Future</text>
+<rect x="248" y="504" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="381" y="534" font-size="15" text-anchor="middle" class="muted">第 3 种</text>
+<text x="381" y="586" font-size="21" text-anchor="middle" class="mono blue">shall/will work</text>
+<rect x="523" y="504" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="656" y="534" font-size="15" text-anchor="middle" class="muted">第 11 种</text>
+<text x="656" y="574" font-size="21" text-anchor="middle" class="mono blue">shall/will be</text>
+<text x="656" y="604" font-size="21" text-anchor="middle" class="mono blue">working</text>
+<rect x="798" y="504" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="931" y="534" font-size="15" text-anchor="middle" class="muted">第 7 种</text>
+<text x="931" y="574" font-size="21" text-anchor="middle" class="mono blue">shall/will have</text>
+<text x="931" y="604" font-size="21" text-anchor="middle" class="mono blue">worked</text>
+<rect x="1073" y="504" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="1206" y="534" font-size="15" text-anchor="middle" class="muted">第 15 种</text>
+<text x="1206" y="574" font-size="21" text-anchor="middle" class="mono blue">shall/will have</text>
+<text x="1206" y="604" font-size="21" text-anchor="middle" class="mono blue">been working</text>
+<rect x="60" y="638" width="180" height="126" rx="5" fill="#ebe7da"/>
+<text x="150" y="694" font-size="23" text-anchor="middle" class="blue">过去将来</text>
+<text x="150" y="722" font-size="14" text-anchor="middle" class="muted">Future-in-the-past</text>
+<rect x="248" y="638" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="381" y="668" font-size="15" text-anchor="middle" class="muted">第 4 种</text>
+<text x="381" y="720" font-size="21" text-anchor="middle" class="mono blue">should/would work</text>
+<rect x="523" y="638" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="656" y="668" font-size="15" text-anchor="middle" class="muted">第 12 种</text>
+<text x="656" y="708" font-size="21" text-anchor="middle" class="mono blue">should/would be</text>
+<text x="656" y="738" font-size="21" text-anchor="middle" class="mono blue">working</text>
+<rect x="798" y="638" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="931" y="668" font-size="15" text-anchor="middle" class="muted">第 8 种</text>
+<text x="931" y="708" font-size="21" text-anchor="middle" class="mono blue">should/would have</text>
+<text x="931" y="738" font-size="21" text-anchor="middle" class="mono blue">worked</text>
+<rect x="1073" y="638" width="267" height="126" rx="5" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="1206" y="668" font-size="15" text-anchor="middle" class="muted">第 16 种</text>
+<text x="1206" y="708" font-size="21" text-anchor="middle" class="mono blue">should/would have</text>
+<text x="1206" y="738" font-size="21" text-anchor="middle" class="mono blue">been working</text>
+<text x="60" y="800" font-size="19" class="muted">记法：先定时间（现在／过去／将来／过去将来），再定形式（一般／进行／完成／完成进行）——</text>
+<text x="60" y="830" font-size="19" class="sage">进行＝be + doing　完成＝have + done　完成进行＝have been + doing，再把 be、have 按时间和主语变掉。</text>
+</svg>

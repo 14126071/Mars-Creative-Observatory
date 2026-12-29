@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+<title id="title">肯定句变否定句的三条路线：be 或表“有”的 have 后加 not；有助动词或情态动词时 not 紧跟第一个；否则用 do/does/did 加 not 并把动词还原</title>
+<desc id="desc">三条分支示意：左为 be/have 后加 not；中为多个助动词只加在第一个之后；右为一般动词借助 do/does/did 变否定。底部附 no 加名词的否定意义肯定句。</desc>
+<defs>
+<style>
+text{font-family:"Songti SC","STSong","PingFang SC",serif;fill:#24241f}
+.blue{fill:#1b365d}.muted{fill:#77766e}.sage{fill:#5f6b57}.wt{fill:#faf9f5}
+.mono{font-family:"Georgia","Times New Roman",serif}
+</style>
+<marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#8e9785" stroke-width="1.8"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#f5f4ed"/>
+<text x="60" y="62" font-size="20" class="blue">第27条 / 肯定句变否定句</text>
+<text x="60" y="120" font-size="39">否定往哪儿加 not：先看谓语里有谁</text>
+
+<!-- start -->
+<rect x="560" y="150" width="280" height="58" rx="29" fill="#1b365d"/>
+<text x="700" y="187" font-size="23" class="wt" text-anchor="middle">谓语里有谁？</text>
+<path d="M640 208V250H260V292" fill="none" stroke="#8e9785" stroke-width="2" marker-end="url(#a)"/>
+<path d="M700 208V292" fill="none" stroke="#8e9785" stroke-width="2" marker-end="url(#a)"/>
+<path d="M760 208V250H1140V292" fill="none" stroke="#8e9785" stroke-width="2" marker-end="url(#a)"/>
+
+<!-- A -->
+<rect x="60" y="300" width="400" height="330" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="86" y="342" font-size="22" class="blue">① be，或表“有”的 have</text>
+<rect x="86" y="362" width="348" height="56" rx="5" fill="#e4e8ee"/>
+<text x="260" y="399" font-size="23" text-anchor="middle" class="blue mono">not 直接加在后面</text>
+<text x="86" y="458" font-size="20" class="mono">We are not peasants.</text>
+<text x="86" y="490" font-size="20" class="mono">He has not a TV set.</text>
+<text x="86" y="522" font-size="20" class="mono">＝He does not have a TV set.</text>
+<text x="86" y="576" font-size="19" class="muted">have 表其他意思时只能用 do 路线：</text>
+<text x="86" y="604" font-size="20" class="mono">We did not have a report yesterday.</text>
+
+<!-- B -->
+<rect x="500" y="300" width="400" height="330" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="526" y="342" font-size="22" class="blue">② 有助动词 / 情态动词</text>
+<rect x="526" y="362" width="348" height="56" rx="5" fill="#e4e8ee"/>
+<text x="700" y="399" font-size="22" text-anchor="middle" class="blue">not 紧跟第一个，其余不动</text>
+<text x="526" y="458" font-size="20" class="mono">This work will not be done</text>
+<text x="526" y="486" font-size="20" class="mono">tomorrow.</text>
+<text x="526" y="524" font-size="20" class="mono">You must not go now.</text>
+<text x="526" y="562" font-size="20" class="mono">He need not worry.</text>
+<text x="526" y="604" font-size="19" class="muted">will be done 里 be done 保持原样</text>
+
+<!-- C -->
+<rect x="940" y="300" width="400" height="330" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="966" y="342" font-size="22" class="sage">③ 只有一个实义动词</text>
+<rect x="966" y="362" width="348" height="56" rx="5" fill="#e2e8df"/>
+<text x="1140" y="388" font-size="21" text-anchor="middle" class="sage">请 do / does / did 出场</text>
+<text x="1140" y="408" font-size="18" text-anchor="middle" class="sage">时态、人称由 do 变，动词还原</text>
+<text x="966" y="458" font-size="20" class="mono">I do not study Japanese.</text>
+<text x="966" y="490" font-size="20" class="mono">He does not study Japanese.</text>
+<text x="966" y="522" font-size="20" class="mono">She did not study Japanese.</text>
+<text x="966" y="576" font-size="19" class="muted">已经用了有的助动词？回到 ① ②，</text>
+<text x="966" y="604" font-size="19" class="muted">不要再添一个 do。</text>
+
+<!-- bottom -->
+<rect x="60" y="654" width="1280" height="72" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="90" y="698" font-size="21" class="blue">另一种思路：no ＋ 名词</text>
+<text x="420" y="698" font-size="20" class="mono">He has no brother.　There is no book there.　It is no joke.　Nothing is good.</text>
+<text x="1340" y="698" font-size="19" class="muted" text-anchor="end">结构肯定，意思否定</text>
+</svg>

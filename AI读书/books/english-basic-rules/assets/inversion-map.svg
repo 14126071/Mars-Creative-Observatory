@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 990" role="img" aria-labelledby="title desc">
+<title id="title">倒装句决策图：表语或状语提前时看主语类型与助动词数量；省略 if 的虚拟条件句、So/Nor 承接、祝愿、强调宾语四类必须倒装</title>
+<desc id="desc">左侧为可选倒装的三条判断：主语是名词才全倒，主语是代词且只有一个动词时不倒，有助动词时只把第一个提前。右侧为必倒四类及例句。</desc>
+<defs>
+<style>
+text{font-family:"Songti SC","STSong","PingFang SC",serif;fill:#24241f}
+.blue{fill:#1b365d}.muted{fill:#77766e}.sage{fill:#5f6b57}.wt{fill:#faf9f5}
+.mono{font-family:"Georgia","Times New Roman",serif}
+</style>
+</defs>
+<rect width="100%" height="100%" fill="#f5f4ed"/>
+<text x="60" y="62" font-size="20" class="blue">第37条 / 倒装句</text>
+<text x="60" y="120" font-size="39">倒装：什么时候倒，倒多少</text>
+<text x="1340" y="120" font-size="20" class="muted" text-anchor="end">先分“可选”与“必倒”</text>
+
+<!-- 左：可选 -->
+<rect x="60" y="152" width="610" height="670" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<rect x="60" y="152" width="610" height="58" rx="6" fill="#5f6b57"/>
+<rect x="60" y="194" width="610" height="16" fill="#5f6b57"/>
+<text x="86" y="190" font-size="23" class="wt">可选倒装：为强调，把表语或状语提到句前</text>
+
+<text x="86" y="252" font-size="19" class="muted">提前之后倒不倒，看两条：主语是名词还是代词？谓语里有没有助动词？</text>
+
+<rect x="86" y="276" width="558" height="112" rx="5" fill="#f5f4ed" stroke="#dddcd0"/>
+<text x="108" y="310" font-size="21" class="blue">主语是名词 → 全部倒装（谓语整个提到主语前）</text>
+<text x="108" y="344" font-size="20" class="mono">So happy are the students.　＝The students are so happy.</text>
+<text x="108" y="374" font-size="20" class="mono">Out rushed the boy.　＝The boy rushed out.</text>
+
+<rect x="86" y="402" width="558" height="112" rx="5" fill="#f5f4ed" stroke="#dddcd0"/>
+<text x="108" y="436" font-size="21" class="sage">主语是代词，且谓语只有一个动词 → 不倒</text>
+<text x="108" y="470" font-size="20" class="mono">So happy they are.　（不能说 So happy are they.）</text>
+<text x="108" y="500" font-size="20" class="mono">Out he rushed.</text>
+
+<rect x="86" y="528" width="558" height="126" rx="5" fill="#f5f4ed" stroke="#dddcd0"/>
+<text x="108" y="562" font-size="21" class="blue">有助动词或情态动词 → 只把第一个提到主语前</text>
+<text x="108" y="596" font-size="20" class="mono">Never have I seen such a good film.</text>
+<text x="108" y="626" font-size="20" class="mono">Never so kindly have they been treated.</text>
+
+<text x="86" y="704" font-size="19" class="sage">强调宾语（见右栏④）：This book I like very much.</text>
+<text x="86" y="744" font-size="19" class="muted">主语太长、又没有宾语时，为免头重脚轻，可把整个谓语部分提前：</text>
+<text x="86" y="776" font-size="19" class="mono">To the payroll must be added the names of the new workers.</text>
+<text x="86" y="804" font-size="18" class="muted">（＝The names of the new workers must be added to the payroll.）</text>
+
+<!-- 右：必倒 -->
+<rect x="700" y="152" width="640" height="670" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<rect x="700" y="152" width="640" height="58" rx="6" fill="#1b365d"/>
+<rect x="700" y="194" width="640" height="16" fill="#1b365d"/>
+<text x="726" y="190" font-size="23" class="wt">必倒的四类：照抄句型，不用犹豫</text>
+
+<text x="726" y="252" font-size="21" class="blue">① 省略 if 的虚拟条件句 —— 主语谓语一律颠倒</text>
+<text x="726" y="284" font-size="20" class="mono">Were I you, I would try.　（＝If I were you…）</text>
+<text x="726" y="314" font-size="20" class="mono">Had you worked even harder, you would have succeeded.</text>
+
+<text x="726" y="376" font-size="21" class="blue">② So / Nor（Neither）承接前文 —— 主语谓语一律颠倒</text>
+<text x="726" y="408" font-size="20" class="mono">He came early. So did I.　　You don't know. Nor do I.</text>
+<text x="726" y="438" font-size="20" class="mono">You have been there. So have I.　He couldn't do it. Nor could I.</text>
+
+<text x="726" y="496" font-size="21" class="blue">③ 表示祝愿 —— 常用倒装</text>
+<text x="726" y="528" font-size="20" class="mono">Long live the People's Republic of China!　May you succeed!</text>
+
+<text x="726" y="580" font-size="21" class="blue">④ 强调宾语 —— 宾语提到主语前</text>
+<text x="726" y="612" font-size="20" class="mono">This book I like very much.</text>
+
+<rect x="726" y="642" width="588" height="174" rx="5" fill="#f5f4ed" stroke="#dddcd0"/>
+<text x="748" y="676" font-size="19" class="sage">顺带记三条附注</text>
+<text x="748" y="706" font-size="18">直接引语的主句在引语后或中间，可倒可不倒：</text>
+<text x="748" y="732" font-size="18" class="mono">“You may go home now,” said the teacher.</text>
+<text x="748" y="762" font-size="18">than 比较句可倒：<tspan class="mono">…than is the otter.</tspan>　并列句可改倒装比较：</text>
+<text x="748" y="788" font-size="18" class="mono">…as are his brothers.</text>
+<text x="748" y="812" font-size="18">让步倒装：<tspan class="mono">Sad though I was…</tspan>　固定说法：<tspan class="mono">Be that as it may.</tspan></text>
+
+<!-- 口诀 -->
+<rect x="60" y="842" width="1280" height="112" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="90" y="884" font-size="21" class="blue">口诀</text>
+<text x="190" y="884" font-size="20">表、状提到句前去，主语谓语倒顺序。谓语动词只一个，主语代词莫后移；助词不管有多少，只到最前留其余。</text>
+<text x="190" y="924" font-size="20">虚拟语气省 if，随着前言搭后语，还有表达祝愿意，这些都用倒装句。遇到强调宾语时，宾语移到句前去。</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1010" role="img" aria-labelledby="title desc">
+<title id="title">状语位置速查：方式、地点、时间在动宾后；程度在修饰词前；enough 后置；too/either/yet 在句末；其余在实义动词前、be 与助词后</title>
+<desc id="desc">上方为方式、地点、时间顺序的句子槽位；中部为程度状语与 enough 的位置；下方为频度等副词相对实义动词、be 动词、助动词和 not 的位置。</desc>
+<defs>
+<style>
+text{font-family:"Songti SC","STSong","PingFang SC",serif;fill:#24241f}
+.blue{fill:#1b365d}.muted{fill:#77766e}.sage{fill:#5f6b57}.wt{fill:#faf9f5}
+.mono{font-family:"Georgia","Times New Roman",serif}
+.box{stroke:#1b365d;stroke-width:1.5;fill:#faf9f5}
+</style>
+</defs>
+<rect width="100%" height="100%" fill="#f5f4ed"/>
+<text x="60" y="62" font-size="20" class="blue">第7条 / 状语的位置</text>
+<text x="60" y="120" font-size="39">状语放在哪儿：三条基本规则</text>
+<text x="1340" y="120" font-size="20" class="muted" text-anchor="end">方式 → 地点 → 时间</text>
+
+<!-- ① -->
+<rect x="60" y="160" width="1280" height="250" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="90" y="204" font-size="24" class="blue">① 方式、地点、时间：按顺序放在不及物动词后，或及物动词的宾语后</text>
+<rect x="90" y="228" width="170" height="58" rx="5" class="box"/><text x="175" y="265" font-size="22" text-anchor="middle" class="blue">主语</text>
+<rect x="280" y="228" width="270" height="58" rx="5" class="box"/><text x="415" y="265" font-size="22" text-anchor="middle" class="blue">动词（＋宾语）</text>
+<rect x="570" y="228" width="200" height="58" rx="5" fill="#e2e8df"/><text x="670" y="265" font-size="22" text-anchor="middle" class="sage">方式 hard</text>
+<rect x="790" y="228" width="200" height="58" rx="5" fill="#e2e8df"/><text x="890" y="265" font-size="22" text-anchor="middle" class="sage">地点 there</text>
+<rect x="1010" y="228" width="230" height="58" rx="5" fill="#e2e8df"/><text x="1125" y="265" font-size="22" text-anchor="middle" class="sage">时间 every day</text>
+<text x="90" y="340" font-size="20" class="mono">She studies hard there every day.　（她每天在那儿努力地学习）</text>
+<text x="90" y="378" font-size="20" class="mono">He told me seriously here yesterday.　（宾语 me 之后，再排方式、地点、时间）</text>
+
+<!-- ② -->
+<rect x="60" y="430" width="1280" height="220" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="90" y="474" font-size="24" class="blue">② 程度状语同汉语；只有一个例外 —— enough 放在所修饰的形容词、副词之后</text>
+<rect x="90" y="498" width="560" height="120" rx="5" fill="#f5f4ed" stroke="#dddcd0"/>
+<text x="116" y="532" font-size="20" class="muted">一般：程度在前</text>
+<rect x="116" y="548" width="110" height="48" rx="5" fill="#e2e8df"/><text x="171" y="580" font-size="22" text-anchor="middle" class="sage">very</text>
+<text x="248" y="581" font-size="24" class="mono">good　　extremely good　　too hot</text>
+<rect x="690" y="498" width="620" height="120" rx="5" fill="#f5f4ed" stroke="#dddcd0"/>
+<text x="716" y="532" font-size="20" class="sage">例外：“够”在后</text>
+<text x="716" y="572" font-size="24" class="mono">good</text>
+<rect x="790" y="548" width="140" height="48" rx="5" fill="#e2e8df"/><text x="860" y="580" font-size="22" text-anchor="middle" class="sage">enough</text>
+<text x="956" y="581" font-size="24" class="mono">hard</text>
+<rect x="1030" y="548" width="140" height="48" rx="5" fill="#e2e8df"/><text x="1100" y="580" font-size="22" text-anchor="middle" class="sage">enough</text>
+
+<!-- ③ -->
+<rect x="60" y="670" width="1280" height="320" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="90" y="714" font-size="24" class="blue">③ 其余副词：实义动词前，be 动词、助动词、情态动词后；否定时在 not 后</text>
+<text x="90" y="766" font-size="21" class="muted">实义动词前</text>
+<text x="330" y="766" font-size="23" class="mono">She</text>
+<rect x="372" y="742" width="96" height="36" rx="4" fill="#e2e8df"/><text x="420" y="768" font-size="21" text-anchor="middle" class="sage">often</text>
+<text x="482" y="766" font-size="23" class="mono">comes at seven.　He</text>
+<rect x="760" y="742" width="110" height="36" rx="4" fill="#e2e8df"/><text x="815" y="768" font-size="21" text-anchor="middle" class="sage">always</text>
+<text x="884" y="766" font-size="23" class="mono">works hard.</text>
+
+<text x="90" y="824" font-size="21" class="muted">be 动词后</text>
+<text x="330" y="824" font-size="23" class="mono">She is</text>
+<rect x="410" y="800" width="96" height="36" rx="4" fill="#e2e8df"/><text x="458" y="826" font-size="21" text-anchor="middle" class="sage">often</text>
+<text x="520" y="824" font-size="23" class="mono">late.</text>
+<text x="650" y="824" font-size="21" class="muted">第一助动词后</text>
+<text x="810" y="824" font-size="23" class="mono">This task has</text>
+<rect x="946" y="800" width="110" height="36" rx="4" fill="#e2e8df"/><text x="1001" y="826" font-size="21" text-anchor="middle" class="sage">finally</text>
+<text x="1070" y="824" font-size="23" class="mono">been completed.</text>
+
+<text x="90" y="882" font-size="21" class="muted">否定：not 之后</text>
+<text x="330" y="882" font-size="23" class="mono">He does not</text>
+<rect x="470" y="858" width="96" height="36" rx="4" fill="#e2e8df"/><text x="518" y="884" font-size="21" text-anchor="middle" class="sage">often</text>
+<text x="580" y="882" font-size="23" class="mono">play basketball.</text>
+<text x="90" y="932" font-size="21" class="blue">句末：too（肯定句“也”）　either（否定句“也不”）　yet（“还未”）　—— 都放在句末</text>
+<text x="90" y="966" font-size="19" class="mono">I am going, too.　If you don't go, I should not go, either.　He hasn't returned yet.</text>
+
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 990" role="img" aria-labelledby="title desc">
+<title id="title">中英语序对照：主干相同，定语有同有异，状语最特殊</title>
+<desc id="desc">主谓宾表顺序与汉语一致；定语有名词、代词、数词、形容词前置，副词、词组、从句后置；多个状语按程度、方式、地点、时间的顺序放在动词或宾语之后。</desc>
+<defs>
+<style>
+text{font-family:"Songti SC","STSong","PingFang SC",serif;fill:#24241f}
+.blue{fill:#1b365d}.muted{fill:#77766e}.sage{fill:#5f6b57}.wt{fill:#faf9f5}
+.mono{font-family:"Georgia","Times New Roman",serif}
+</style>
+</defs>
+<rect width="100%" height="100%" fill="#f5f4ed"/>
+<text x="60" y="62" font-size="20" class="blue">第3条 / 语序</text>
+<text x="60" y="120" font-size="39">先记相同，再记不同</text>
+<text x="1340" y="120" font-size="20" class="muted" text-anchor="end">主干一致 · 定语两路 · 状语顺序单独记</text>
+
+<!-- ① 主干 -->
+<rect x="60" y="160" width="1280" height="228" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="90" y="206" font-size="24" class="blue">① 主干：主、谓、宾、表 —— 排列顺序与汉语相同</text>
+<rect x="90" y="232" width="164" height="66" rx="5" fill="#1b365d"/><text x="172" y="274" font-size="25" class="wt" text-anchor="middle">主语</text>
+<rect x="274" y="232" width="164" height="66" rx="5" fill="#1b365d"/><text x="356" y="274" font-size="25" class="wt" text-anchor="middle">谓语</text>
+<rect x="458" y="232" width="164" height="66" rx="5" fill="#1b365d"/><text x="540" y="274" font-size="25" class="wt" text-anchor="middle">宾语</text>
+<rect x="642" y="232" width="164" height="66" rx="5" fill="#1b365d"/><text x="724" y="274" font-size="25" class="wt" text-anchor="middle">表语</text>
+<text x="836" y="262" font-size="21" class="mono">I read English.　He is a worker.</text>
+<text x="836" y="296" font-size="21" class="muted">我读英语。　　　他是工人。</text>
+<text x="90" y="352" font-size="20" class="sage">陈述句里，谓语一般跟在主语后面；只有 there be 结构的谓语放在主语前（见第5条）。</text>
+
+<!-- ② 定语 -->
+<rect x="60" y="408" width="1280" height="300" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="90" y="454" font-size="24" class="blue">② 定语：四类前置，三类后置</text>
+<rect x="90" y="476" width="580" height="186" rx="5" fill="#f5f4ed" stroke="#dddcd0"/>
+<text x="116" y="514" font-size="22" class="blue">前置（同汉语）</text>
+<rect x="116" y="530" width="96" height="38" rx="19" fill="#e4e8ee"/><text x="164" y="556" font-size="19" text-anchor="middle" class="blue">名词</text>
+<rect x="224" y="530" width="96" height="38" rx="19" fill="#e4e8ee"/><text x="272" y="556" font-size="19" text-anchor="middle" class="blue">代词</text>
+<rect x="332" y="530" width="96" height="38" rx="19" fill="#e4e8ee"/><text x="380" y="556" font-size="19" text-anchor="middle" class="blue">数词</text>
+<rect x="440" y="530" width="110" height="38" rx="19" fill="#e4e8ee"/><text x="495" y="556" font-size="19" text-anchor="middle" class="blue">形容词</text>
+<text x="116" y="608" font-size="20" class="mono">the television set　my radio　two sisters　a good book</text>
+
+<rect x="700" y="476" width="610" height="186" rx="5" fill="#f5f4ed" stroke="#dddcd0"/>
+<text x="726" y="514" font-size="22" class="sage">后置（异汉语）</text>
+<rect x="726" y="530" width="96" height="38" rx="19" fill="#e2e8df"/><text x="774" y="556" font-size="19" text-anchor="middle" class="sage">副词</text>
+<rect x="834" y="530" width="96" height="38" rx="19" fill="#e2e8df"/><text x="882" y="556" font-size="19" text-anchor="middle" class="sage">词组</text>
+<rect x="942" y="530" width="96" height="38" rx="19" fill="#e2e8df"/><text x="990" y="556" font-size="19" text-anchor="middle" class="sage">从句</text>
+<text x="726" y="604" font-size="20" class="mono">the pen here　the map on the wall</text>
+<text x="726" y="636" font-size="20" class="mono">a map of China　the book which you want</text>
+<text x="90" y="692" font-size="20" class="muted">判断看位置和功能：贴在中心词前的多是前置，跟在中心词后、能译成“……的”的是后置。</text>
+
+<!-- ③ 状语 -->
+<rect x="60" y="726" width="1280" height="250" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="90" y="772" font-size="24" class="blue">③ 状语：最特殊，不能全按汉语比</text>
+<rect x="90" y="796" width="170" height="54" rx="5" fill="#e2e8df"/><text x="175" y="830" font-size="21" text-anchor="middle" class="sage">程度 very</text>
+<rect x="330" y="796" width="190" height="54" rx="5" fill="#e2e8df"/><text x="425" y="830" font-size="21" text-anchor="middle" class="sage">方式 hard</text>
+<rect x="590" y="796" width="180" height="54" rx="5" fill="#e2e8df"/><text x="680" y="830" font-size="21" text-anchor="middle" class="sage">地点 there</text>
+<rect x="840" y="796" width="220" height="54" rx="5" fill="#e2e8df"/><text x="950" y="830" font-size="21" text-anchor="middle" class="sage">时间 yesterday</text>
+<path d="M266 823H320M526 823H580M776 823H830" stroke="#8e9785" stroke-width="2"/>
+<path d="M318 817l10 6-10 6M578 817l10 6-10 6M828 817l10 6-10 6" fill="#8e9785"/>
+<text x="1085" y="830" font-size="20" class="blue">放在动词或宾语后</text>
+<text x="90" y="896" font-size="21" class="mono">We worked very hard there yesterday.　（英语：程度→方式→地点→时间）</text>
+<text x="90" y="940" font-size="21" class="muted">汉语习惯：昨天 我们 在那里 很努力地 工作。　—— 顺序几乎全反过来。</text>
+</svg>

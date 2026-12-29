@@ -1,0 +1,1087 @@
+{
+  "id": "english-basic-rules",
+  "title": "英语的基本规律",
+  "cover_title": "英语的\n基本规律",
+  "author": "王克谦",
+  "description": "一本 1985 年的实用英语语法口诀书：39 条七言韵语，讲透词类、语序、词形、动词与句子；书后附练习题解答和三篇附录。\n按原书目录逐条整理，每条配口诀、例句、易错与速查图解。",
+  "category": "英语 / 语法口诀",
+  "source_pdf": "/Users/billson/Downloads/英语的基本规律(1).pdf",
+  "source_total_pages": 310,
+  "cover_asset": "cover.svg",
+  "cover_alt": "《英语的基本规律》读书笔记封面示意",
+  "reading_progress": "全书 39 条、练习题解答与附录均已整理",
+  "parts": [
+    {
+      "title": "第1—2条 · 词类与句子成分",
+      "note_id": "ebr-01-02-word-classes-elements",
+      "status": "已整理 1 篇 · PDF 第8—14页"
+    },
+    {
+      "title": "第3—9条 · 语序与位置",
+      "note_id": "ebr-03-word-order",
+      "status": "已整理 9 篇 · PDF 第15—116页"
+    },
+    {
+      "title": "第10—15条 · 词形变化",
+      "note_id": "ebr-10-11-word-forms",
+      "status": "已整理 3 篇 · PDF 第117—136页"
+    },
+    {
+      "title": "第16—25条 · 动词",
+      "note_id": "ebr-16-verb-forms",
+      "status": "已整理 9 篇 · PDF 第137—164页"
+    },
+    {
+      "title": "第26—39条 · 句子",
+      "note_id": "ebr-26-27-sentence-kinds-negative",
+      "status": "已整理 14 篇 · PDF 第165—251页"
+    },
+    {
+      "title": "练习题解答",
+      "note_id": "ebr-answers-1",
+      "status": "已整理 4 篇 · PDF 第252—274页"
+    },
+    {
+      "title": "附录Ⅰ · 加注阅读材料",
+      "note_id": "ebr-appendix-1a",
+      "status": "已整理 2 篇 · 12 篇选文 · PDF 第275—292页"
+    },
+    {
+      "title": "附录Ⅱ · 书写标点",
+      "note_id": "ebr-appendix-2a",
+      "status": "已整理 2 篇 · PDF 第293—303页"
+    },
+    {
+      "title": "附录Ⅲ · 信柬格式（含后记与补遗）",
+      "note_id": "ebr-appendix-3",
+      "status": "已整理 1 篇 · PDF 第304—309页"
+    }
+  ],
+  "notes": [
+    {
+      "id": "ebr-overview",
+      "file": "notes/00-overview.md",
+      "title": "全书概览：三十九条口诀，搭起英语的骨架",
+      "label": "全书概览",
+      "display_title": "三十九条口诀\n搭起英语的骨架",
+      "summary": "全书地图 · 五条主线 · 本版笔记怎么读",
+      "reading_boundary": "依据目录、前言、正文 39 条、练习题解答与附录全文综合；PDF 第 5—309 页。原书为 1985 年光明日报出版社版。",
+      "source_ranges": [
+        {
+          "section": "目录",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "section": "前言",
+          "pdf_pages": [
+            5,
+            5
+          ]
+        },
+        {
+          "section": "39 条正文",
+          "pdf_pages": [
+            8,
+            251
+          ]
+        },
+        {
+          "section": "练习题解答",
+          "pdf_pages": [
+            252,
+            274
+          ]
+        },
+        {
+          "section": "附录",
+          "pdf_pages": [
+            275,
+            309
+          ]
+        }
+      ],
+      "status": "全书 39 条、练习题解答与附录均已整理",
+      "version": 1
+    },
+    {
+      "id": "ebr-01-02-word-classes-elements",
+      "file": "notes/01-02-word-classes-elements.md",
+      "title": "第1—2条：英语的词类与句子的成分",
+      "label": "第1—2条",
+      "display_title": "十种词类\n六种成分",
+      "summary": "六实四虚 · 主谓宾表定状 · 同位语、插入语、宾补",
+      "reading_boundary": "已读第1—2条",
+      "source_ranges": [
+        {
+          "section": "第1条 英语的词类",
+          "pdf_pages": [
+            8,
+            11
+          ]
+        },
+        {
+          "section": "第2条 句子的成分",
+          "pdf_pages": [
+            12,
+            14
+          ]
+        }
+      ],
+      "status": "已读第1—2条",
+      "version": 1
+    },
+    {
+      "id": "ebr-03-word-order",
+      "file": "notes/03-word-order.md",
+      "title": "第3条：语序——先同后异，状语最难",
+      "label": "第3条",
+      "display_title": "先记相同\n再记不同",
+      "summary": "主干同汉语 · 定语四前七后 · 状语顺序单独记",
+      "reading_boundary": "已读第3条",
+      "source_ranges": [
+        {
+          "section": "第3条 语序",
+          "pdf_pages": [
+            15,
+            20
+          ]
+        }
+      ],
+      "status": "已读第3条",
+      "version": 1
+    },
+    {
+      "id": "ebr-04-05-constituents-there-be",
+      "file": "notes/04-05-constituents-there-be.md",
+      "title": "第4—5条：成分由什么词充当，there be 怎样用",
+      "label": "第4—5条",
+      "display_title": "谁当成分\nthere be 放前",
+      "summary": "名代动副数形各司何职 · there be 的位置与用法",
+      "reading_boundary": "已读第4—5条",
+      "source_ranges": [
+        {
+          "section": "第4条 句子成分的用词",
+          "pdf_pages": [
+            21,
+            25
+          ]
+        },
+        {
+          "section": "第5条 there be 的位置和用法",
+          "pdf_pages": [
+            26,
+            28
+          ]
+        }
+      ],
+      "status": "已读第4—5条",
+      "version": 1
+    },
+    {
+      "id": "ebr-06-attributes",
+      "file": "notes/06-attributes.md",
+      "title": "第6条：定语的位置——前四后三，还有一串细节",
+      "label": "第6条",
+      "display_title": "定语前四后三\n细节另记",
+      "summary": "四类前置 · 三类后置 · 长定语与特殊位置",
+      "reading_boundary": "已读第6条",
+      "source_ranges": [
+        {
+          "section": "第6条 定语的位置",
+          "pdf_pages": [
+            29,
+            34
+          ]
+        }
+      ],
+      "status": "已读第6条",
+      "version": 1
+    },
+    {
+      "id": "ebr-07-adverbials-1",
+      "file": "notes/07-adverbials-1.md",
+      "title": "第7条（上）：状语的位置——三条基本规则",
+      "label": "第7条（上）",
+      "display_title": "状语放哪儿\n三条基本规则",
+      "summary": "方式—地点—时间 · 程度在前 · enough 后置 · too/either/yet 句末",
+      "reading_boundary": "已读第7条 PDF 35—40",
+      "source_ranges": [
+        {
+          "section": "第7条 状语的位置（上）",
+          "pdf_pages": [
+            35,
+            40
+          ]
+        }
+      ],
+      "status": "已读第7条 PDF 35—40",
+      "version": 1
+    },
+    {
+      "id": "ebr-07-adverbials-2",
+      "file": "notes/07-adverbials-2.md",
+      "title": "第7条（下）：状语的位置——小词的特殊用法",
+      "label": "第7条（下）",
+      "display_title": "状语的位置\n小词的例外",
+      "summary": "频度副词与特殊位置 · already/again · 从句与词组作状语",
+      "reading_boundary": "已读第7条 PDF 41—45",
+      "source_ranges": [
+        {
+          "section": "第7条 状语的位置（下）",
+          "pdf_pages": [
+            41,
+            45
+          ]
+        }
+      ],
+      "status": "已读第7条 PDF 41—45",
+      "version": 1
+    },
+    {
+      "id": "ebr-08-articles",
+      "file": "notes/08-articles.md",
+      "title": "第8条：冠词的用法——加不加、加哪个",
+      "label": "第8条",
+      "display_title": "冠词加不加\n加哪个",
+      "summary": "a/an/the 的基本义 · 零冠词 · 固定搭配",
+      "reading_boundary": "已读第8条",
+      "source_ranges": [
+        {
+          "section": "第8条 冠词的用法",
+          "pdf_pages": [
+            46,
+            54
+          ]
+        }
+      ],
+      "status": "已读第8条",
+      "version": 1
+    },
+    {
+      "id": "ebr-09-prepositions-1",
+      "file": "notes/09-prepositions-1.md",
+      "title": "第9条（一）：介词的基本义与一词多义",
+      "label": "第9条（一）",
+      "display_title": "介词的基本义\n与一词多义",
+      "summary": "in/on/at/to/for 的空间与时间基本用法",
+      "reading_boundary": "已读第9条 PDF 55—61",
+      "source_ranges": [
+        {
+          "section": "第9条 介词的用法（一）",
+          "pdf_pages": [
+            55,
+            61
+          ]
+        }
+      ],
+      "status": "已读第9条 PDF 55—61",
+      "version": 1
+    },
+    {
+      "id": "ebr-09-prepositions-2",
+      "file": "notes/09-prepositions-2.md",
+      "title": "第9条（二）：介词的搭配、移位与省略",
+      "label": "第9条（二）",
+      "display_title": "介词的搭配\n移位与省略",
+      "summary": "动词、形容词 + 介词 · 介词后置 · 介词何时可省",
+      "reading_boundary": "已读第9条 PDF 62—67",
+      "source_ranges": [
+        {
+          "section": "第9条 介词的用法（二）",
+          "pdf_pages": [
+            62,
+            67
+          ]
+        }
+      ],
+      "status": "已读第9条 PDF 62—67",
+      "version": 1
+    },
+    {
+      "id": "ebr-09-prepositions-3",
+      "file": "notes/09-prepositions-3.md",
+      "title": "第9条（三）：60道介词填空的考点地图",
+      "label": "第9条（三）",
+      "display_title": "60 道介词填空\n考点地图",
+      "summary": "按介词归类 · 高频搭配 · 易错点",
+      "reading_boundary": "已读第9条 PDF 68—74",
+      "source_ranges": [
+        {
+          "section": "第9条 介词的用法（三）",
+          "pdf_pages": [
+            68,
+            74
+          ]
+        }
+      ],
+      "status": "已读第9条 PDF 68—74",
+      "version": 1
+    },
+    {
+      "id": "ebr-10-11-word-forms",
+      "file": "notes/10-11-word-forms.md",
+      "title": "第10—11条：词形变化总览与构词法",
+      "label": "第10—11条",
+      "display_title": "词形总览\n与构词法",
+      "summary": "代词表 · 派生、合成、转化",
+      "reading_boundary": "已读第10—11条",
+      "source_ranges": [
+        {
+          "section": "第10条 英语的词形变化",
+          "pdf_pages": [
+            75,
+            78
+          ]
+        },
+        {
+          "section": "第11条 构词法",
+          "pdf_pages": [
+            79,
+            83
+          ]
+        }
+      ],
+      "status": "已读第10—11条",
+      "version": 1
+    },
+    {
+      "id": "ebr-12-13-plurals-possessives",
+      "file": "notes/12-13-plurals-possessives.md",
+      "title": "第12—13条：名词变复数与名词所有格",
+      "label": "第12—13条",
+      "display_title": "名词变复数\n与所有格",
+      "summary": "规则复数 · 不规则复数 · 's 与 of 所有格",
+      "reading_boundary": "已读第12—13条",
+      "source_ranges": [
+        {
+          "section": "第12条 名词变复数",
+          "pdf_pages": [
+            84,
+            88
+          ]
+        },
+        {
+          "section": "第13条 名词的所有格",
+          "pdf_pages": [
+            89,
+            91
+          ]
+        }
+      ],
+      "status": "已读第12—13条",
+      "version": 1
+    },
+    {
+      "id": "ebr-14-15-comparison",
+      "file": "notes/14-15-comparison.md",
+      "title": "第14—15条：形容词与副词的变级和用法",
+      "label": "第14—15条",
+      "display_title": "形容词副词的级\n怎么变怎么用",
+      "summary": "原级、比较级、最高级 · 变化规则 · 比较句型",
+      "reading_boundary": "已读第14—15条",
+      "source_ranges": [
+        {
+          "section": "第14条 形容词和副词变级",
+          "pdf_pages": [
+            92,
+            95
+          ]
+        },
+        {
+          "section": "第15条 形容词和副词级的用法",
+          "pdf_pages": [
+            96,
+            100
+          ]
+        }
+      ],
+      "status": "已读第14—15条",
+      "version": 1
+    },
+    {
+      "id": "ebr-16-verb-forms",
+      "file": "notes/16-verb-forms.md",
+      "title": "第16条：动词的五种形式与不规则表",
+      "label": "第16条",
+      "display_title": "动词五种形式\n与不规则表",
+      "summary": "原形 · 过去式 · 过去分词 · 现在分词 · 第三人称单数",
+      "reading_boundary": "已读第16条",
+      "source_ranges": [
+        {
+          "section": "第16条 动词形式的变化",
+          "pdf_pages": [
+            101,
+            109
+          ]
+        }
+      ],
+      "status": "已读第16条",
+      "version": 1
+    },
+    {
+      "id": "ebr-17-subject-verb-agreement",
+      "file": "notes/17-subject-verb-agreement.md",
+      "title": "第17条：主语和谓语的配合",
+      "label": "第17条",
+      "display_title": "主语和谓语\n怎样配合",
+      "summary": "三单、就近、就远、集合名词与特殊主语",
+      "reading_boundary": "已读第17条",
+      "source_ranges": [
+        {
+          "section": "第17条 主语和谓语的配合",
+          "pdf_pages": [
+            110,
+            116
+          ]
+        }
+      ],
+      "status": "已读第17条",
+      "version": 1
+    },
+    {
+      "id": "ebr-18-voice",
+      "file": "notes/18-voice.md",
+      "title": "第18条：动词的语态变化——主动怎样改被动",
+      "label": "第18条",
+      "display_title": "主动怎样\n改被动",
+      "summary": "各时态的被动 · 双宾、复合宾、短语动词的被动",
+      "reading_boundary": "已读第18条",
+      "source_ranges": [
+        {
+          "section": "第18条 动词的语态变化",
+          "pdf_pages": [
+            117,
+            120
+          ]
+        }
+      ],
+      "status": "已读第18条",
+      "version": 1
+    },
+    {
+      "id": "ebr-19-modal-verbs",
+      "file": "notes/19-modal-verbs.md",
+      "title": "第19条：情态动词——含义、时态与替代词组",
+      "label": "第19条",
+      "display_title": "情态动词\n含义、时态与替代",
+      "summary": "can/may/must/shall/will/need/dare/ought to",
+      "reading_boundary": "已读第19条",
+      "source_ranges": [
+        {
+          "section": "第19条 情态动词",
+          "pdf_pages": [
+            121,
+            128
+          ]
+        }
+      ],
+      "status": "已读第19条",
+      "version": 1
+    },
+    {
+      "id": "ebr-20-22-going-to-have-got-used-to",
+      "file": "notes/20-22-going-to-have-got-used-to.md",
+      "title": "第20—22条：be going to、have got 与 used to",
+      "label": "第20—22条",
+      "display_title": "be going to\nhave got / used to",
+      "summary": "打算与预测 · 拥有的两种说法 · used to 与 be used to",
+      "reading_boundary": "已读第20—22条",
+      "source_ranges": [
+        {
+          "section": "第20条 be going to 的用法",
+          "pdf_pages": [
+            129,
+            131
+          ]
+        },
+        {
+          "section": "第21条 have+got",
+          "pdf_pages": [
+            132,
+            133
+          ]
+        },
+        {
+          "section": "第22条 be used to 和 used to",
+          "pdf_pages": [
+            134,
+            136
+          ]
+        }
+      ],
+      "status": "已读第20—22条",
+      "version": 1
+    },
+    {
+      "id": "ebr-23-nonfinite-1-infinitive",
+      "file": "notes/23-nonfinite-1-infinitive.md",
+      "title": "第23条（一）：非谓语动词之不定式",
+      "label": "第23条（一）",
+      "display_title": "非谓语①\n不定式",
+      "summary": "不定式的形式、成分与省略 to 的情况",
+      "reading_boundary": "已读第23条 PDF 137—144",
+      "source_ranges": [
+        {
+          "section": "第23条 非谓语动词（一）不定式",
+          "pdf_pages": [
+            137,
+            144
+          ]
+        }
+      ],
+      "status": "已读第23条 PDF 137—144",
+      "version": 1
+    },
+    {
+      "id": "ebr-23-nonfinite-2-participles",
+      "file": "notes/23-nonfinite-2-participles.md",
+      "title": "第23条（二）：非谓语动词之分词",
+      "label": "第23条（二）",
+      "display_title": "非谓语②\n分词",
+      "summary": "现在分词与过去分词 · 作定状补表 · 独立主格",
+      "reading_boundary": "已读第23条 PDF 145—149",
+      "source_ranges": [
+        {
+          "section": "第23条 非谓语动词（二）分词",
+          "pdf_pages": [
+            145,
+            149
+          ]
+        }
+      ],
+      "status": "已读第23条 PDF 145—149",
+      "version": 1
+    },
+    {
+      "id": "ebr-23-nonfinite-3-gerunds",
+      "file": "notes/23-nonfinite-3-gerunds.md",
+      "title": "第23条（三）：动名词，以及动名词与不定式的选择",
+      "label": "第23条（三）",
+      "display_title": "非谓语③\n动名词",
+      "summary": "动名词作主宾表定 · 动名词与不定式之别",
+      "reading_boundary": "已读第23条 PDF 150—159",
+      "source_ranges": [
+        {
+          "section": "第23条 非谓语动词（三）动名词",
+          "pdf_pages": [
+            150,
+            159
+          ]
+        }
+      ],
+      "status": "已读第23条 PDF 150—159",
+      "version": 1
+    },
+    {
+      "id": "ebr-24-25-be-to-have-done",
+      "file": "notes/24-25-be-to-have-done.md",
+      "title": "第24—25条：be + 不定式，have/get + 宾语 + 过去分词",
+      "label": "第24—25条",
+      "display_title": "be to 与\nhave sth. done",
+      "summary": "按安排、命令、可能 · 请人做事与自身遭遇",
+      "reading_boundary": "已读第24—25条",
+      "source_ranges": [
+        {
+          "section": "第24条 be+不定式",
+          "pdf_pages": [
+            160,
+            161
+          ]
+        },
+        {
+          "section": "第25条 have/get+宾语+过去分词",
+          "pdf_pages": [
+            162,
+            164
+          ]
+        }
+      ],
+      "status": "已读第24—25条",
+      "version": 1
+    },
+    {
+      "id": "ebr-26-27-sentence-kinds-negative",
+      "file": "notes/26-27-sentence-kinds-negative.md",
+      "title": "第26—27条：句子的种类与肯定句变否定句",
+      "label": "第26—27条",
+      "display_title": "四类句子\n否定加 not",
+      "summary": "陈述、祈使、感叹、疑问 · 否定三条路线 · no + 名词",
+      "reading_boundary": "已读第26—27条",
+      "source_ranges": [
+        {
+          "section": "第26条 句子的种类",
+          "pdf_pages": [
+            165,
+            168
+          ]
+        },
+        {
+          "section": "第27条 肯定句变否定句",
+          "pdf_pages": [
+            169,
+            172
+          ]
+        }
+      ],
+      "status": "已读第26—27条",
+      "version": 1
+    },
+    {
+      "id": "ebr-28-general-questions",
+      "file": "notes/28-general-questions.md",
+      "title": "第28条：肯定句变一般疑问句",
+      "label": "第28条",
+      "display_title": "一般疑问句\n怎么变",
+      "summary": "be、助动词、情态动词提前 · do 路线 · 答语的 Yes/No",
+      "reading_boundary": "已读第28条",
+      "source_ranges": [
+        {
+          "section": "第28条 肯定句变一般疑问句",
+          "pdf_pages": [
+            173,
+            179
+          ]
+        }
+      ],
+      "status": "已读第28条",
+      "version": 1
+    },
+    {
+      "id": "ebr-29-30-wh-exclamatory",
+      "file": "notes/29-30-wh-exclamatory.md",
+      "title": "第29—30条：特殊疑问句与感叹句",
+      "label": "第29—30条",
+      "display_title": "特殊疑问句\n与感叹句",
+      "summary": "疑问词的选择与语序 · How 与 What 感叹句",
+      "reading_boundary": "已读第29—30条",
+      "source_ranges": [
+        {
+          "section": "第29条 特殊疑问句的结构",
+          "pdf_pages": [
+            180,
+            183
+          ]
+        },
+        {
+          "section": "第30条 感叹句",
+          "pdf_pages": [
+            184,
+            186
+          ]
+        }
+      ],
+      "status": "已读第29—30条",
+      "version": 1
+    },
+    {
+      "id": "ebr-31-tag-questions",
+      "file": "notes/31-tag-questions.md",
+      "title": "第31条：反意疑问句——陈述加反问，No 反而是同意",
+      "label": "第31条",
+      "display_title": "反意疑问句\nNo 反而是同意",
+      "summary": "陈述与反问的搭配 · 特殊主语 · 答语怎么译",
+      "reading_boundary": "已读第31条",
+      "source_ranges": [
+        {
+          "section": "第31条 反意疑问句",
+          "pdf_pages": [
+            187,
+            190
+          ]
+        }
+      ],
+      "status": "已读第31条",
+      "version": 1
+    },
+    {
+      "id": "ebr-32-clauses-1",
+      "file": "notes/32-clauses-1.md",
+      "title": "第32条（一）：从句总纲、名词性从句与定语从句",
+      "label": "第32条（一）",
+      "display_title": "从句总纲\n名从与定从",
+      "summary": "名词性从句五种成分 · 定语从句与限定/非限定 · 联词分类",
+      "reading_boundary": "已读第32条 PDF 191—196",
+      "source_ranges": [
+        {
+          "section": "第32条 从句（一）",
+          "pdf_pages": [
+            191,
+            196
+          ]
+        }
+      ],
+      "status": "已读第32条 PDF 191—196",
+      "version": 1
+    },
+    {
+      "id": "ebr-32-clauses-2",
+      "file": "notes/32-clauses-2.md",
+      "title": "第32条（二）：定语从句联词的选择、从句时态与40题练习",
+      "label": "第32条（二）",
+      "display_title": "定语从句联词\n时态与练习",
+      "summary": "which/that/who/whom/whose/as · 主谓一致 · 40 题",
+      "reading_boundary": "已读第32条 PDF 197—202",
+      "source_ranges": [
+        {
+          "section": "第32条 从句（二）",
+          "pdf_pages": [
+            197,
+            202
+          ]
+        }
+      ],
+      "status": "已读第32条 PDF 197—202",
+      "version": 1
+    },
+    {
+      "id": "ebr-33-omission-of-conjunctions",
+      "file": "notes/33-omission-of-conjunctions.md",
+      "title": "第33条：从句联词的省略——什么时候可以不说 that/which",
+      "label": "第33条",
+      "display_title": "联词省略\n何时可不言",
+      "summary": "宾语从句省 that · 定语从句省 which/that · 不能省的情形",
+      "reading_boundary": "已读第33条",
+      "source_ranges": [
+        {
+          "section": "第33条 从句联词的省略",
+          "pdf_pages": [
+            203,
+            206
+          ]
+        }
+      ],
+      "status": "已读第33条",
+      "version": 1
+    },
+    {
+      "id": "ebr-34-direct-indirect-speech",
+      "file": "notes/34-direct-indirect-speech.md",
+      "title": "第34条：直接引语变间接引语——四种句型、时态与指代",
+      "label": "第34条",
+      "display_title": "直接引语\n变间接引语",
+      "summary": "四种句型转换 · 时态后移 · 人称与时间地点指代",
+      "reading_boundary": "已读第34条",
+      "source_ranges": [
+        {
+          "section": "第34条 直接引语变间接引语",
+          "pdf_pages": [
+            207,
+            214
+          ]
+        }
+      ],
+      "status": "已读第34条",
+      "version": 1
+    },
+    {
+      "id": "ebr-35-36-it-ellipsis",
+      "file": "notes/35-36-it-ellipsis.md",
+      "title": "第35—36条：It 的用法与简略句",
+      "label": "第35—36条",
+      "display_title": "It 的用法\n与简略句",
+      "summary": "形式主语/形式宾语 · 强调句 · 简略答语与并列省略",
+      "reading_boundary": "已读第35—36条",
+      "source_ranges": [
+        {
+          "section": "第35条 It 在句子中的作用",
+          "pdf_pages": [
+            215,
+            218
+          ]
+        },
+        {
+          "section": "第36条 简略句",
+          "pdf_pages": [
+            219,
+            224
+          ]
+        }
+      ],
+      "status": "已读第35—36条",
+      "version": 1
+    },
+    {
+      "id": "ebr-37-inversion",
+      "file": "notes/37-inversion.md",
+      "title": "第37条：倒装句——表状提前、虚拟省 if 与祝愿",
+      "label": "第37条",
+      "display_title": "倒装句\n何时倒倒多少",
+      "summary": "表状提前看主语 · 助词只提第一个 · 必倒四类",
+      "reading_boundary": "已读第37条",
+      "source_ranges": [
+        {
+          "section": "第37条 倒装句",
+          "pdf_pages": [
+            225,
+            230
+          ]
+        }
+      ],
+      "status": "已读第37条",
+      "version": 1
+    },
+    {
+      "id": "ebr-38-tenses-1",
+      "file": "notes/38-tenses-1.md",
+      "title": "第38条（一）：十六种时态总表与一般时、完成时（上）",
+      "label": "第38条（一）",
+      "display_title": "十六时态总表\n一般时与完成时",
+      "summary": "四种时间×四种形式 · 四种一般时 · 现在完成与过去完成",
+      "reading_boundary": "已读第38条 PDF 231—235",
+      "source_ranges": [
+        {
+          "section": "第38条 动词的时态（一）",
+          "pdf_pages": [
+            231,
+            235
+          ]
+        }
+      ],
+      "status": "已读第38条 PDF 231—235",
+      "version": 1
+    },
+    {
+      "id": "ebr-38-tenses-2",
+      "file": "notes/38-tenses-2.md",
+      "title": "第38条（二）：完成时（下）与进行时八种",
+      "label": "第38条（二）",
+      "display_title": "将来完成\n与进行时八种",
+      "summary": "将来完成、过去将来完成 · 进行时四种 · 完成进行时四种",
+      "reading_boundary": "已读第38条 PDF 236—240",
+      "source_ranges": [
+        {
+          "section": "第38条 动词的时态（二）",
+          "pdf_pages": [
+            236,
+            240
+          ]
+        }
+      ],
+      "status": "已读第38条 PDF 236—240",
+      "version": 1
+    },
+    {
+      "id": "ebr-38-tenses-3",
+      "file": "notes/38-tenses-3.md",
+      "title": "第38条（三）：时态附注——七个高频考点与62题练习",
+      "label": "第38条（三）",
+      "display_title": "时态附注\n62 题练习",
+      "summary": "七个高频考点 · 时态呼应 · 不用进行时的动词",
+      "reading_boundary": "已读第38条 PDF 241—248",
+      "source_ranges": [
+        {
+          "section": "第38条 动词的时态（三）附注与练习",
+          "pdf_pages": [
+            241,
+            248
+          ]
+        }
+      ],
+      "status": "已读第38条 PDF 241—248",
+      "version": 1
+    },
+    {
+      "id": "ebr-39-subjunctive-mood",
+      "file": "notes/39-subjunctive-mood.md",
+      "title": "第39条：虚拟语气——想象、祝愿、让步与希望",
+      "label": "第39条",
+      "display_title": "虚拟语气\n想象与祝愿",
+      "summary": "与现在、过去、将来相反 · wish、as if、should 型",
+      "reading_boundary": "已读第39条",
+      "source_ranges": [
+        {
+          "section": "第39条 虚拟语气",
+          "pdf_pages": [
+            249,
+            251
+          ]
+        }
+      ],
+      "status": "已读第39条",
+      "version": 1
+    },
+    {
+      "id": "ebr-answers-1",
+      "file": "notes/40-answers-1.md",
+      "title": "练习题解答（一）：第1—11条练习核对速查",
+      "label": "答案（一）",
+      "display_title": "第1—11条\n练习核对",
+      "summary": "词类与成分标注 · 语序组句 · 冠词与介词填空",
+      "reading_boundary": "已读练习题解答 PDF 252—257",
+      "source_ranges": [
+        {
+          "section": "练习题解答（一）",
+          "pdf_pages": [
+            252,
+            257
+          ]
+        }
+      ],
+      "status": "已读练习题解答 PDF 252—257",
+      "version": 1
+    },
+    {
+      "id": "ebr-answers-2",
+      "file": "notes/41-answers-2.md",
+      "title": "练习题解答（二）：第11—23条练习核对速查",
+      "label": "答案（二）",
+      "display_title": "第11—23条\n练习核对",
+      "summary": "构词、复数、所有格、比较级 · 动词形式与语态",
+      "reading_boundary": "已读练习题解答 PDF 258—263",
+      "source_ranges": [
+        {
+          "section": "练习题解答（二）",
+          "pdf_pages": [
+            258,
+            263
+          ]
+        }
+      ],
+      "status": "已读练习题解答 PDF 258—263",
+      "version": 1
+    },
+    {
+      "id": "ebr-answers-3",
+      "file": "notes/42-answers-3.md",
+      "title": "练习题解答（三）：第23—32条练习核对速查",
+      "label": "答案（三）",
+      "display_title": "第23—32条\n练习核对",
+      "summary": "非谓语、句子转换、从句成分判定",
+      "reading_boundary": "已读练习题解答 PDF 264—269",
+      "source_ranges": [
+        {
+          "section": "练习题解答（三）",
+          "pdf_pages": [
+            264,
+            269
+          ]
+        }
+      ],
+      "status": "已读练习题解答 PDF 264—269",
+      "version": 1
+    },
+    {
+      "id": "ebr-answers-4",
+      "file": "notes/43-answers-4.md",
+      "title": "练习题解答（四）：第32条收尾至第39条核对速查",
+      "label": "答案（四）",
+      "display_title": "第32—39条\n练习核对",
+      "summary": "从句收尾 · 引语改写 · it/省略/倒装 · 时态填空 · 虚拟判断",
+      "reading_boundary": "已读练习题解答 PDF 270—274",
+      "source_ranges": [
+        {
+          "section": "练习题解答（四）",
+          "pdf_pages": [
+            270,
+            274
+          ]
+        }
+      ],
+      "status": "已读练习题解答 PDF 270—274",
+      "version": 1
+    },
+    {
+      "id": "ebr-appendix-1a",
+      "file": "notes/44-appendix-1a.md",
+      "title": "附录Ⅰ·加注阅读材料（上）：第1—6篇",
+      "label": "附录Ⅰ（上）",
+      "display_title": "加注阅读\n第1—6篇",
+      "summary": "车胎变硬 · 幼兽玩耍 · 正午寂静 · 加州春景 · 成功生于奋斗 · 蚂蚁社会",
+      "reading_boundary": "已读附录Ⅰ PDF 275—282",
+      "source_ranges": [
+        {
+          "section": "附录Ⅰ（上）",
+          "pdf_pages": [
+            275,
+            282
+          ]
+        }
+      ],
+      "status": "已读附录Ⅰ PDF 275—282",
+      "version": 1
+    },
+    {
+      "id": "ebr-appendix-1b",
+      "file": "notes/45-appendix-1b.md",
+      "title": "附录Ⅰ·加注阅读材料（下）：第7—12篇",
+      "label": "附录Ⅰ（下）",
+      "display_title": "加注阅读\n第7—12篇",
+      "summary": "河边到城市 · 劳动者的面孔 · 猫的语言 · 湖冰下的斧子 · 男孩要学习 · 老马“火药”",
+      "reading_boundary": "已读附录Ⅰ PDF 283—292",
+      "source_ranges": [
+        {
+          "section": "附录Ⅰ（下）",
+          "pdf_pages": [
+            283,
+            292
+          ]
+        }
+      ],
+      "status": "已读附录Ⅰ PDF 283—292",
+      "version": 1
+    },
+    {
+      "id": "ebr-appendix-2a",
+      "file": "notes/46-appendix-2a.md",
+      "title": "附录Ⅱ·书写标点（上）：大小写、斜体与前半标点",
+      "label": "附录Ⅱ（上）",
+      "display_title": "大写、斜体\n与前半标点",
+      "summary": "九条大写规则 · 斜体 · 句点、问号、惊叹号、逗号",
+      "reading_boundary": "已读附录Ⅱ PDF 293—298",
+      "source_ranges": [
+        {
+          "section": "附录Ⅱ（上）",
+          "pdf_pages": [
+            293,
+            298
+          ]
+        }
+      ],
+      "status": "已读附录Ⅱ PDF 293—298",
+      "version": 1
+    },
+    {
+      "id": "ebr-appendix-2b",
+      "file": "notes/47-appendix-2b.md",
+      "title": "附录Ⅱ·书写标点（下）：分号到星号",
+      "label": "附录Ⅱ（下）",
+      "display_title": "分号到星号\n标点全表",
+      "summary": "分号、冒号、破折号、括号、引号、省字号、联词号、删节号、星号",
+      "reading_boundary": "已读附录Ⅱ PDF 299—303",
+      "source_ranges": [
+        {
+          "section": "附录Ⅱ（下）",
+          "pdf_pages": [
+            299,
+            303
+          ]
+        }
+      ],
+      "status": "已读附录Ⅱ PDF 299—303",
+      "version": 1
+    },
+    {
+      "id": "ebr-appendix-3",
+      "file": "notes/48-appendix-3.md",
+      "title": "附录Ⅲ·信柬格式、后记与补遗",
+      "label": "附录Ⅲ",
+      "display_title": "信柬格式\n后记与补遗",
+      "summary": "书信七个部分 · 信封 · 请柬与回柬 · 后记 · 两条补遗",
+      "reading_boundary": "已读附录Ⅲ及全书末页 PDF 304—309",
+      "source_ranges": [
+        {
+          "section": "附录Ⅲ",
+          "pdf_pages": [
+            304,
+            309
+          ]
+        }
+      ],
+      "status": "已读附录Ⅲ及全书末页 PDF 304—309",
+      "version": 1
+    }
+  ]
+}

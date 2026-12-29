@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 960" role="img" aria-labelledby="title desc">
+<title id="title">全书阅读地图：五部分共 39 条，加上练习题解答与三个附录</title>
+<desc id="desc">按原书目录顺序排列：第1—2条词类与句子成分；第3—9条语序与位置；第10—15条词形变化；第16—25条动词；第26—39条句子。其后是练习题解答与附录Ⅰ、Ⅱ、Ⅲ。</desc>
+<defs><style>text{font-family:"Songti SC","STSong","PingFang SC",serif;fill:#24241f}.blue{fill:#1b365d}.muted{fill:#77766e}.sage{fill:#5f6b57}.wt{fill:#faf9f5}.sub{fill:#c3d0df}.body{fill:#3a3a35}.mono{font-family:"Georgia","Times New Roman",serif}</style></defs>
+<rect width="100%" height="100%" fill="#f5f4ed"/>
+<text x="60" y="62" font-size="20" class="blue">英语的基本规律 / 全书概览</text>
+<text x="60" y="120" font-size="39">39 条口诀，五段路，再加答案与附录</text>
+<text x="1340" y="120" font-size="20" class="muted" text-anchor="end">按原书目录顺序 · 横轴不是时间</text>
+<rect x="60" y="150" width="244" height="430" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<path d="M66 150h232a6 6 0 0 1 6 6v82h-244a6 6 0 0 1 -6 -6z" fill="#1b365d"/>
+<text x="80" y="176" font-size="15" class="sub">第一部分</text>
+<text x="284" y="176" font-size="15" class="sub" text-anchor="end">第1—2条</text>
+<text x="80" y="216" font-size="23" class="wt">词类与句子成分</text>
+<text x="80" y="276" font-size="18" class="body">十种词类：名、代、形、</text>
+<text x="80" y="309" font-size="18" class="body">数、动、副、冠、介、</text>
+<text x="80" y="342" font-size="18" class="body">连、叹；六实四虚</text>
+<text x="80" y="375" font-size="18" class="body">先找谓语，再问谁、什么</text>
+<rect x="319" y="150" width="244" height="430" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<path d="M325 150h232a6 6 0 0 1 6 6v82h-244a6 6 0 0 1 -6 -6z" fill="#1b365d"/>
+<text x="339" y="176" font-size="15" class="sub">第二部分</text>
+<text x="543" y="176" font-size="15" class="sub" text-anchor="end">第3—9条</text>
+<text x="339" y="216" font-size="23" class="wt">语序与位置</text>
+<text x="339" y="276" font-size="18" class="body">语序：主干同汉语，</text>
+<text x="339" y="309" font-size="18" class="body">定语、状语另记</text>
+<text x="339" y="342" font-size="18" class="body">定语：四类前置，</text>
+<text x="339" y="375" font-size="18" class="body">三类后置</text>
+<text x="339" y="408" font-size="18" class="body">状语三条基本规则；</text>
+<text x="339" y="441" font-size="18" class="body">冠词与介词用法</text>
+<rect x="578" y="150" width="244" height="430" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<path d="M584 150h232a6 6 0 0 1 6 6v82h-244a6 6 0 0 1 -6 -6z" fill="#1b365d"/>
+<text x="598" y="176" font-size="15" class="sub">第三部分</text>
+<text x="802" y="176" font-size="15" class="sub" text-anchor="end">第10—15条</text>
+<text x="598" y="216" font-size="23" class="wt">词形变化</text>
+<text x="598" y="276" font-size="18" class="body">代词表与构词法</text>
+<text x="598" y="309" font-size="18" class="body">名词复数、所有格</text>
+<text x="598" y="342" font-size="18" class="body">形容词、副词的级：</text>
+<text x="598" y="375" font-size="18" class="body">变化规则与用法</text>
+<rect x="837" y="150" width="244" height="430" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<path d="M843 150h232a6 6 0 0 1 6 6v82h-244a6 6 0 0 1 -6 -6z" fill="#1b365d"/>
+<text x="857" y="176" font-size="15" class="sub">第四部分</text>
+<text x="1061" y="176" font-size="15" class="sub" text-anchor="end">第16—25条</text>
+<text x="857" y="216" font-size="23" class="wt">动词</text>
+<text x="857" y="276" font-size="18" class="body">动词形式的变化</text>
+<text x="857" y="309" font-size="18" class="body">主谓一致、动词语态</text>
+<text x="857" y="342" font-size="18" class="body">情态动词与固定结构</text>
+<text x="857" y="375" font-size="18" class="body">非谓语：不定式、</text>
+<text x="857" y="408" font-size="18" class="body">分词、动名词</text>
+<text x="857" y="441" font-size="18" class="body">be to、have sth. done</text>
+<rect x="1096" y="150" width="244" height="430" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<path d="M1102 150h232a6 6 0 0 1 6 6v82h-244a6 6 0 0 1 -6 -6z" fill="#1b365d"/>
+<text x="1116" y="176" font-size="15" class="sub">第五部分</text>
+<text x="1320" y="176" font-size="15" class="sub" text-anchor="end">第26—39条</text>
+<text x="1116" y="216" font-size="23" class="wt">句子</text>
+<text x="1116" y="276" font-size="18" class="body">四类句子与三种转换</text>
+<text x="1116" y="309" font-size="18" class="body">从句、联词省略</text>
+<text x="1116" y="342" font-size="18" class="body">引语、it、省略</text>
+<text x="1116" y="375" font-size="18" class="body">倒装、时态与虚拟</text>
+<text x="80" y="562" font-size="15" class="muted">1 篇笔记 · PDF 8—14</text>
+<text x="339" y="562" font-size="15" class="muted">9 篇笔记 · PDF 15—116</text>
+<text x="598" y="562" font-size="15" class="muted">3 篇笔记 · PDF 117—136</text>
+<text x="857" y="562" font-size="15" class="muted">9 篇笔记 · PDF 137—164</text>
+<text x="1116" y="562" font-size="15" class="muted">14 篇笔记 · PDF 165—251</text>
+<text x="60" y="622" font-size="22" class="blue">把规律放回使用：练习与附录</text>
+<rect x="60" y="640" width="416" height="122" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="84" y="678" font-size="21" class="blue">练习题解答</text>
+<text x="84" y="712" font-size="18" class="body">39 条逐条配练习；答案按条速查。</text>
+<text x="84" y="742" font-size="15" class="muted">4 篇 · PDF 252—274</text>
+<rect x="492" y="640" width="416" height="122" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="516" y="678" font-size="21" class="blue">附录Ⅰ · 加注阅读材料</text>
+<text x="516" y="712" font-size="18" class="body">12 篇英美短文与注释，综合演练。</text>
+<text x="516" y="742" font-size="15" class="muted">2 篇 · PDF 275—292</text>
+<rect x="928" y="640" width="412" height="122" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="952" y="678" font-size="21" class="blue">附录Ⅱ 书写标点 · 附录Ⅲ 信柬格式</text>
+<text x="952" y="712" font-size="18" class="body">大写、斜体、标点；书信、信封、请柬。</text>
+<text x="952" y="742" font-size="15" class="muted">3 篇 · PDF 293—309</text>
+<rect x="60" y="790" width="1280" height="140" rx="6" fill="#faf9f5" stroke="#dddcd0"/>
+<text x="90" y="834" font-size="21" class="blue">① 先背口诀</text>
+<text x="90" y="866" font-size="18" class="body">每条开头几句韵文是全条骨架；</text>
+<text x="90" y="894" font-size="18" class="body">先背下来，再看附注补细节。</text>
+<text x="510" y="834" font-size="21" class="blue">② 看例句与图解</text>
+<text x="510" y="866" font-size="18" class="body">口诀还原到原书例句；每篇的图解</text>
+<text x="510" y="894" font-size="18" class="body">用来速查位置、分类与转换路线。</text>
+<text x="930" y="834" font-size="21" class="blue">③ 做练习核对</text>
+<text x="930" y="866" font-size="18" class="body">每条都配练习，做完对照解答；</text>
+<text x="930" y="894" font-size="18" class="body">附录Ⅰ再用 12 篇短文综合演练。</text>
+</svg>
