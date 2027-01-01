@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CN,Microsoft YaHei,43,&H00EBFAFF,&H000000FF,&H00151025,&H800C0916,-1,0,0,0,100,100,0,0,1,2.6,1.2,2,10,10,239,1
+Style: EN,Arial,31,&H00FFFFFF,&H000000FF,&H00151025,&H800C0916,-1,0,0,0,100,100,0,0,1,2,1,2,10,10,202,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.58,CN,,0,0,0,,我叫饶皮克，叫我大咪也行！
+Dialogue: 0,0:00:00.00,0:00:02.58,EN,,0,0,0,,I’m Rao Pike. Call me Dami!
+Dialogue: 0,0:00:02.66,0:00:05.18,CN,,0,0,0,,这是小咪，我们都来自深圳。
+Dialogue: 0,0:00:02.66,0:00:05.18,EN,,0,0,0,,This is Mimi. We’re from Shenzhen.
+Dialogue: 0,0:00:05.42,0:00:07.21,CN,,0,0,0,,我是灵境使者。
+Dialogue: 0,0:00:05.42,0:00:07.21,EN,,0,0,0,,I’m a messenger from the Spirit Realm.
+Dialogue: 0,0:00:07.39,0:00:09.36,CN,,0,0,0,,以后，我讲故事给你听。
+Dialogue: 0,0:00:07.39,0:00:09.36,EN,,0,0,0,,I’ll tell you my stories.
+Dialogue: 0,0:00:09.56,0:00:12.72,CN,,0,0,0,,2027，祝大家万事顺意！
+Dialogue: 0,0:00:09.56,0:00:12.72,EN,,0,0,0,,All the best in 2027!
+Dialogue: 0,0:00:12.86,0:00:14.50,CN,,0,0,0,,开心，好运！
+Dialogue: 0,0:00:12.86,0:00:14.50,EN,,0,0,0,,Joy and good luck!

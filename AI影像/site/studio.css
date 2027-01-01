@@ -75,3 +75,54 @@ main.shell { padding: 28px 0 64px; }
 @media (max-width: 550px) {
   .workflow { grid-template-columns: 1fr; gap: 10px; }
 }
+
+@media (max-width: 440px) {
+  .topbar .topbar-inner { width: calc(100% - 24px); gap: 7px; }
+  .topbar a { padding-inline: 0; font-size: 17px; }
+  .topbar .home-link { font-size: 12px; }
+}
+
+.portraits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 18px; max-width: 850px; }
+.portraits a { background: var(--surface); border: 1px solid var(--line); padding-bottom: 14px; }
+.portraits a:hover { border-color: var(--accent); color: var(--accent); }
+.portraits img { display: block; width: 100%; height: auto; margin-bottom: 14px; }
+.portraits h3, .portraits p { margin: 0 16px; }
+.portraits small, .portraits p { color: var(--muted); font: 14px/1.7 var(--ui); }
+@media (max-width: 560px) { .portraits { grid-template-columns: 1fr; } }
+
+/* 灵境 · 首集 */
+.episode,.feature { margin:18px 0 36px; line-height:1.8; }
+.folio { font:600 13px/1.6 var(--ui); color:var(--accent); letter-spacing:.08em; margin-bottom:14px; }
+.feature,.pair,.duo,.board,.strip,.cue { display:grid; gap:24px; }
+.feature,.pair { grid-template-columns: 32% 1fr; align-items:center; }
+.feature { background:var(--night); color:var(--light); margin-top:0; }
+.feature .folio,.feature .routes a { color:#fac599; }
+.feature>div { padding:24px; }
+.art,.art img { display:block; width:100%; cursor:zoom-in; }
+.feature .art,.feature img { height:100%; max-height:270px; object-fit:cover; object-position:50% 43%; }
+.routes { display:flex; gap:12px 22px; flex-wrap:wrap; margin:18px 0; }
+.routes a,summary { color:var(--accent); font-size:15px; font-weight:600; cursor:pointer; }
+.routes a { border-bottom:1px solid; }
+.routes a:hover,summary:hover { opacity:.72; }
+.duo,.board { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.board { align-items:start; gap:4%; }
+.episode h3 { margin:12px 0; }
+.episode p { color:var(--muted); margin:6px 0 12px; }
+.episode details,.beat,.cue { border-top:1px solid var(--line); padding:14px 0; }
+.episode details { margin-top:14px; }
+.episode details p { white-space:pre-line; overflow-wrap:anywhere; max-width:75ch; }
+summary { padding:4px 0; }
+details[open] summary { margin-bottom:16px; }
+.beat strong { color:var(--accent); font:600 17px/1.5 var(--serif); }
+.strip { grid-template-columns:repeat(5,1fr); gap:14px; margin-top:18px; }
+.strip b { display:block; margin-top:8px; font-size:14px; }
+.cue { grid-template-columns:230px 1fr; }
+.cue small { color:var(--accent); font-variant-numeric:tabular-nums; }
+.cue p { margin:0; }
+@media(max-width:760px) {
+  .feature,.duo,.pair,.board,.cue { grid-template-columns:1fr; gap:12px; }
+  .feature>div { padding:10px 20px; }
+  .feature img { height:180px; }
+  .strip { grid-template-columns:repeat(2,1fr); }
+  .pair .art { max-width:340px; margin:auto; }
+}
