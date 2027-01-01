@@ -4,3 +4,12 @@ dist/
 ledger-private/
 .env
 .env.*
+
+# Local video exports
+/AI影像/videos-local/
+/AI影像/**/*.mp4
+/AI影像/**/*.mov
+/AI影像/**/*.webm
+/AI影像/**/*.mkv
+/AI影像/**/*.avi
+/AI影像/**/*.m4v
